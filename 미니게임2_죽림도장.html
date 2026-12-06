@@ -1,0 +1,2012 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f6e9"><title>죽림도장 · 한자 대나무 베기</title><style>
+*{box-sizing:border-box}html{color-scheme:light}body{margin:0;background:#f6f6e9;color:#263329;font-family:"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;min-height:100svh}main{max-width:1530px;margin:0 auto;padding:0 clamp(16px,4.2vw,70px) 32px}button{font:inherit;cursor:pointer;touch-action:manipulation;color:inherit}button:disabled{cursor:default}button:focus-visible,summary:focus-visible{outline:3px solid #ad442f;outline-offset:3px}header,.heading,.tools,.levels,.quizhead,footer,.stage-top,.brand,.levelbox{display:flex;align-items:center}header,.heading,.quizhead,footer,.stage-top{justify-content:space-between}header{height:74px;border-bottom:1px solid #cbd0b5}.brand{gap:10px;font-size:23px;font-weight:850;letter-spacing:-.055em}.seal{background:#bf4039;color:#fff4df;display:grid;place-items:center;width:36px;height:36px;border-radius:10px 3px 9px 3px;font:26px "Yu Mincho",serif;transform:rotate(-4deg)}.tools{gap:7px}.tools button,.exit{background:transparent;border:1px solid #a9b39b;border-radius:7px;padding:8px 12px;font-weight:650;font-size:14px}.tools button:hover,.exit:hover{background:#e6ecd7}.tools b{background:#dfe8c6;color:#354d29;padding:1px 6px;border-radius:5px}.heading{gap:15px;padding:clamp(20px,2.8vw,39px) 0 21px;align-items:flex-end}h1{margin:0;font-size:clamp(34px,3.7vw,56px);line-height:1.12;font-weight:900;letter-spacing:-.08em}.heading p{margin:10px 0 0;color:#4e5c4b;font-size:16px}.levelbox{gap:10px}.levelbox small{font-size:13px;font-weight:700;color:#53644f;white-space:nowrap}.levels{gap:3px;padding:3px;background:#e4e9d6;border-radius:10px}.levels button{border:0;background:transparent;border-radius:7px;padding:9px 15px;font-size:15px;font-weight:800}.levels button[aria-pressed=true]{color:white;background:#345936}.arena{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(340px,1fr);border:1px solid #acb79c;border-radius:15px;overflow:hidden;background:#fffcf1;box-shadow:0 5px 0 #dae0c9}.stage{position:relative;isolation:isolate;min-height:clamp(440px,39vw,570px);overflow:hidden;background:#b9d595}.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:manipulation}.stage-top,.cut-count,.weapon-tag{position:absolute;z-index:2;pointer-events:none}.stage-top{top:14px;left:15px;right:15px;font-size:13px;font-weight:700}.stage-top span,.weapon-tag,.cut-count{border-radius:7px;border:1px solid #fcffdb7a;background:#203f30e0;color:#f9ffe9;padding:7px 10px}.field{display:flex;align-items:center;gap:7px}.field i{width:7px;height:7px;border-radius:9px;background:#cce976}.cut-count{bottom:15px;left:15px;display:flex;align-items:baseline;gap:5px}.cut-count span,.cut-count small{font-size:12px}.cut-count strong{font-size:26px;line-height:1;font-variant-numeric:tabular-nums}.weapon-tag{right:15px;bottom:15px;font-size:13px}.quiz{padding:clamp(20px,2.4vw,38px);border-left:1px solid #acb79c;display:flex;flex-direction:column}.quizhead{font-weight:800;font-size:14px;color:#435e42}.quizhead span:last-child{color:#60715c;font-variant-numeric:tabular-nums}.track{background:#e1e4cf;height:5px;border-radius:5px;overflow:hidden;margin:12px 0 0}.track div{background:#739a48;height:100%;transition:width .2s}.prompt{padding:clamp(23px,3vw,44px) 0 24px;border-bottom:1px solid #d9dbc5}.prompt small,.compare small{font-size:13px;font-weight:750;color:#58694f}.prompt h2,#feedback h2,#end h2{line-height:1.4;word-break:keep-all;letter-spacing:-.05em}.prompt h2{font-size:clamp(24px,2.2vw,34px);margin:8px 0 12px}.jp,.sample,#noteJp{font-family:"Yu Mincho","Hiragino Mincho ProN",serif}.jp{font-size:clamp(22px,2vw,31px);line-height:1.6;overflow-wrap:anywhere}.blank{display:inline-block;text-align:center;background:#f5e6b2;color:#87562b;border-bottom:2px solid #ae773c;min-width:1.13em;line-height:1.18}.instruction{font-size:15px;margin:18px 0 10px;font-weight:650}.choices,.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px}.choices button{display:flex;align-items:center;justify-content:center;gap:13px;min-height:83px;border:1px solid #a7b792;border-bottom:3px solid #9baa87;background:#eef3dd;border-radius:9px}.choices button:hover:enabled,.choices button.correct{background:#dcebbd}.choices b{font:42px "Yu Mincho",serif}.choices small{font:700 14px system-ui;border:1px solid #a7b792;border-radius:4px;padding:1px 5px;color:#506943}#status{font-size:14px;color:#386039;font-weight:700;padding-top:8px;line-height:1.5}footer{font-size:13px;color:#61705b;margin-top:15px;gap:10px}kbd{border:1px solid #b4bba4;border-radius:3px;padding:0 4px}#feedback h2,#end h2{font-size:23px;margin:15px 0 12px}.compare>div{display:grid;align-content:center;justify-items:center;text-align:center;border-radius:9px;padding:7px}.correctTile{color:#215638;background:#e3efcd;border:2px solid #699353}.wrongTile{color:#77594e;background:#f1e8de}.correctTile b{font:700 56px "Yu Mincho",serif}.wrongTile b{font:34px "Yu Mincho",serif}.compare span{font-size:14px}.readline{margin:12px 0 6px;font-size:14px;line-height:1.6;font-weight:650}.sample{font-size:20px;margin:3px 0}.kana{margin:3px 0 11px;font-size:14px;color:#58684f}.primary,.again{background:#345936;color:white;border:0;border-radius:8px;padding:12px 18px;font-weight:700;width:100%}.primary:hover,.again:hover{background:#426e43}.exit{align-self:flex-start;margin-top:10px}#lastNote{margin-top:14px;border:1px solid #c4ccb4;border-radius:9px;background:#fdfcf2;padding:11px 15px;font-size:14px}summary{cursor:pointer;font-weight:700}summary span{font-weight:400;margin-left:8px}.noteBody{display:grid;gap:5px;padding-top:13px}.noteBody strong{color:#2b633d;font-size:20px}.noteBody span{line-height:1.5}dialog{position:fixed;inset:0;margin:auto;padding:0;width:min(430px,calc(100% - 32px));border:2px solid #7a925e;border-radius:16px;color:#243b2e;background:#fff9e9;box-shadow:0 16px 60px #162b1d75}dialog::backdrop{background:#15291cc2}.reward-inner{text-align:center;padding:26px}.reward-inner>p:first-child{color:#627e42;font-weight:750}.reward-inner h2{font-size:26px;margin:6px 0}.reward-inner #rewardCopy{font-size:15px;line-height:1.7}.reward-inner .again{margin-top:8px}#bladeArt{filter:drop-shadow(0 1px 2px #6a7054)}[hidden]{display:none!important}
+@media(max-width:760px){main{padding:0 12px 20px}header{height:56px}.brand{font-size:20px}.seal{width:31px;height:31px;font-size:23px}.tools button{font-size:13px;padding:6px 8px}.heading{display:block;padding:18px 0 12px}.heading p{font-size:14px;margin:6px 0 11px}.levelbox{justify-content:space-between}.levels button{padding:6px 15px}.arena{grid-template-columns:1fr}.stage{min-height:0;height:clamp(210px,52vw,335px)}.quiz{padding:16px 17px 10px;border-left:0;border-top:1px solid #acb79c}.stage-top{top:7px;left:8px;right:8px}.cut-count,.weapon-tag{bottom:7px}.cut-count{left:8px}.weapon-tag{right:8px}.stage-top span,.weapon-tag,.cut-count{padding:4px 6px;font-size:12px}.cut-count strong{font-size:19px}.prompt{padding:12px 0}.prompt h2{margin:4px 0 6px;font-size:23px}.instruction{margin:12px 0 7px}.choices button{min-height:55px}.choices b{font-size:32px}.track{margin-top:7px}footer{font-size:12px}.correctTile b{font-size:45px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+</style></head>
+<body><main>
+<header><div class="brand"><span class="seal" lang="ja">竹</span><span>죽림도장</span></div><nav class="tools" aria-label="수련 도구"><button id="notebook">오답 복습 <b id="mistakesCount">0</b></button><button id="sound" aria-pressed="false">효과음 꺼짐</button></nav></header>
+<div class="heading"><div><h1>한자 대나무 베기</h1><p>한국어 뜻을 읽고, 알맞은 한자가 걸린 대나무를 베세요.</p></div><div class="levelbox"><small>시작 급수</small><div class="levels" role="group" aria-label="시작 급수 선택"><button data-level="N5">N5</button><button data-level="N4">N4</button><button data-level="N3">N3</button></div></div></div>
+<div class="arena">
+<section class="stage" aria-label="3D 대나무 훈련장"><canvas id="scene" aria-label="밝은 대나무 숲에서 붉은 머리띠와 흰 복면을 쓴 닌자가 한자 패를 향해 서 있습니다." role="img"></canvas>
+<div class="stage-top"><span class="field"><i></i> 죽림 훈련장</span><span id="record">최고 기록 0</span></div>
+<div class="cut-count"><span>베어낸 대나무</span><strong id="score">00</strong><small>그루</small></div><div class="weapon-tag" id="weapon">기본 카타나</div></section>
+<section class="quiz" aria-label="한자 문제"><div class="quizhead"><span id="phase"></span><span id="progress"></span></div><div class="track"><div id="bar"></div></div>
+<div id="question"><div class="prompt"><small>예문 해석</small><h2 id="ko"></h2><div class="jp" id="jp" lang="ja"></div></div><p class="instruction">빈칸에 들어갈 한자는?</p>
+<div class="choices"><button id="choice1"><small>1</small><b lang="ja"></b></button><button id="choice2"><small>2</small><b lang="ja"></b></button></div></div>
+<div id="feedback" hidden><h2 id="feedbackTitle" tabindex="-1">정답을 확인하세요</h2><div class="compare"><div class="correctTile"><small>정답 한자</small><b id="right" lang="ja"></b><span id="rightMeaning"></span></div><div class="wrongTile"><small>내가 고른 한자</small><b id="wrong" lang="ja"></b><span id="wrongMeaning"></span></div></div><p class="readline" id="answerRead"></p><p class="sample" id="answerSentence" lang="ja"></p><p class="kana" id="answerKana" lang="ja"></p><button class="primary" id="retry">이 문제 다시 풀기</button></div>
+<div id="end" hidden><h2 id="endTitle" tabindex="-1"></h2><p id="endCopy"></p><button class="primary" id="endAction"></button></div>
+<div id="status" role="status" aria-live="polite"></div><button class="exit" id="exitReview" hidden>복습 나가기</button></section></div>
+<footer><span><kbd>1</kbd> <kbd>2</kbd> 키 또는 대나무의 한자 패를 눌러 선택</span><span>문제 출처 · P_한자</span></footer>
+<details id="lastNote" hidden><summary>직전 문제 해설 <span id="noteName"></span></summary><div class="noteBody"><strong id="noteWord" lang="ja"></strong><span id="noteRead"></span><span id="noteJp" lang="ja"></span><span id="noteKana" lang="ja"></span><span id="noteKo"></span></div></details>
+</main><dialog id="milestone" aria-labelledby="rewardTitle" aria-describedby="rewardCopy"><div class="reward-inner"><p id="rewardKicker"></p>
+<svg id="bladeArt" viewBox="0 0 390 100" role="img" aria-label="새로 해금한 카타나" style="width:100%;max-width:370px"><defs><linearGradient id="steel" x2="1" y2="0"><stop id="colorA"/><stop id="colorB" offset=".50"/><stop id="colorC" offset="1"/></linearGradient></defs><g transform="rotate(-8 190 55)"><path d="M87 52 Q228 57 358 34 Q343 52 290 58 Q195 71 88 66Z" fill="url(#steel)" stroke="#ffefbc" stroke-width="1.4"/><path d="M89 64 Q280 71 355 37" fill="none" stroke="#ffffed" stroke-width="2"/><path d="M23 54 L86 53 L87 66 L22 67 Q17 60 23 54Z" fill="#172b2a" stroke="#cbb27a" stroke-width="2"/><path d="m28 55 8 10 7-11 8 11 7-11 8 11 7-11 7 10" fill="none" stroke="#d7bc83" stroke-width="3"/><ellipse cx="87" cy="59" rx="4" ry="13" fill="#cba35f"/></g></svg>
+<h2 id="rewardTitle"></h2><p id="rewardCopy"></p><button id="continue" class="again">수련 계속하기</button></div></dialog><script>
+window.QUESTIONS = {
+ "N5": [
+  {
+   "id": 1,
+   "kanji": "人",
+   "other": "入",
+   "jp": "人がいます。",
+   "ko": "사람이 있습니다.",
+   "meaning": "사람",
+   "otherMeaning": "들어가다",
+   "kun": "ひと",
+   "on": "ジン・ニン",
+   "kana": "ひとがいます。"
+  },
+  {
+   "id": 2,
+   "kanji": "入",
+   "other": "人",
+   "jp": "部屋に入ります。",
+   "ko": "방에 들어갑니다.",
+   "meaning": "들어가다, 넣다",
+   "otherMeaning": "사람",
+   "kun": "はいる・いれる",
+   "on": "ニュウ",
+   "kana": "へやにはいります。"
+  },
+  {
+   "id": 3,
+   "kanji": "大",
+   "other": "太",
+   "jp": "大きい犬です。",
+   "ko": "큰 개입니다.",
+   "meaning": "크다",
+   "otherMeaning": "굵다, 지나치다",
+   "kun": "おおきい",
+   "on": "ダイ・タイ",
+   "kana": "おおきいいぬです。"
+  },
+  {
+   "id": 4,
+   "kanji": "太",
+   "other": "大",
+   "jp": "太い木があります。",
+   "ko": "굵은 나무가 있습니다.",
+   "meaning": "굵다, 두껍다",
+   "otherMeaning": "크다",
+   "kun": "ふとい",
+   "on": "タイ",
+   "kana": "ふといきがあります。"
+  },
+  {
+   "id": 5,
+   "kanji": "犬",
+   "other": "大",
+   "jp": "犬が走っています。",
+   "ko": "개가 달리고 있습니다.",
+   "meaning": "개",
+   "otherMeaning": "크다",
+   "kun": "いぬ",
+   "on": "ケン",
+   "kana": "いぬがはしっています。"
+  },
+  {
+   "id": 6,
+   "kanji": "天",
+   "other": "犬",
+   "jp": "今日は天気がいいです。",
+   "ko": "오늘은 날씨가 좋습니다.",
+   "meaning": "하늘",
+   "otherMeaning": "개",
+   "kun": "あめ・あま",
+   "on": "テン",
+   "kana": "きょうはてんきがいいです。"
+  },
+  {
+   "id": 7,
+   "kanji": "土",
+   "other": "士",
+   "jp": "土の上に花があります。",
+   "ko": "흙 위에 꽃이 있습니다.",
+   "meaning": "흙",
+   "otherMeaning": "선비",
+   "kun": "つち",
+   "on": "ド・ト",
+   "kana": "つちのうえにはながあります。"
+  },
+  {
+   "id": 8,
+   "kanji": "士",
+   "other": "土",
+   "jp": "士のような人です。",
+   "ko": "무사 같은 사람입니다.",
+   "meaning": "무사, 선비",
+   "otherMeaning": "흙",
+   "kun": "さむらい",
+   "on": "シ",
+   "kana": "さむらいのようなひとです。"
+  },
+  {
+   "id": 9,
+   "kanji": "王",
+   "other": "玉",
+   "jp": "王さまがいます。",
+   "ko": "왕이 있습니다.",
+   "meaning": "왕",
+   "otherMeaning": "구슬",
+   "kun": "",
+   "on": "オウ",
+   "kana": "おうさまがいます。"
+  },
+  {
+   "id": 10,
+   "kanji": "玉",
+   "other": "王",
+   "jp": "きれいな玉です。",
+   "ko": "아름다운 구슬입니다.",
+   "meaning": "구슬, 보석",
+   "otherMeaning": "왕",
+   "kun": "たま",
+   "on": "ギョク",
+   "kana": "きれいなたまです。"
+  },
+  {
+   "id": 11,
+   "kanji": "日",
+   "other": "目",
+   "jp": "日曜日に休みます。",
+   "ko": "일요일에 쉽니다.",
+   "meaning": "날, 해",
+   "otherMeaning": "눈",
+   "kun": "ひ・か",
+   "on": "ニチ・ジツ",
+   "kana": "にちようびにやすみます。"
+  },
+  {
+   "id": 12,
+   "kanji": "目",
+   "other": "日",
+   "jp": "目が大きいです。",
+   "ko": "눈이 큽니다.",
+   "meaning": "눈",
+   "otherMeaning": "날, 해",
+   "kun": "め",
+   "on": "モク",
+   "kana": "めがおおきいです。"
+  },
+  {
+   "id": 13,
+   "kanji": "白",
+   "other": "百",
+   "jp": "白い猫がいます。",
+   "ko": "흰 고양이가 있습니다.",
+   "meaning": "희다",
+   "otherMeaning": "백",
+   "kun": "しろい",
+   "on": "ハク・ビャク",
+   "kana": "しろいねこがいます。"
+  },
+  {
+   "id": 14,
+   "kanji": "百",
+   "other": "白",
+   "jp": "百円あります。",
+   "ko": "100엔이 있습니다.",
+   "meaning": "백",
+   "otherMeaning": "희다",
+   "kun": "",
+   "on": "ヒャク",
+   "kana": "ひゃくえんあります。"
+  },
+  {
+   "id": 15,
+   "kanji": "木",
+   "other": "本",
+   "jp": "木の下で休みます。",
+   "ko": "나무 아래에서 쉽니다.",
+   "meaning": "나무",
+   "otherMeaning": "책, 근본",
+   "kun": "き",
+   "on": "モク・ボク",
+   "kana": "きのしたでやすみます。"
+  },
+  {
+   "id": 16,
+   "kanji": "本",
+   "other": "木",
+   "jp": "本を読みます。",
+   "ko": "책을 읽습니다.",
+   "meaning": "책, 근본",
+   "otherMeaning": "나무",
+   "kun": "もと",
+   "on": "ホン",
+   "kana": "ほんをよみます。"
+  },
+  {
+   "id": 17,
+   "kanji": "末",
+   "other": "未",
+   "jp": "週末は休みます。",
+   "ko": "주말에는 쉽니다.",
+   "meaning": "끝, 마지막",
+   "otherMeaning": "아직",
+   "kun": "すえ",
+   "on": "マツ",
+   "kana": "しゅうまつはやすみます。"
+  },
+  {
+   "id": 18,
+   "kanji": "未",
+   "other": "末",
+   "jp": "未だ食べていません。",
+   "ko": "아직 먹지 않았습니다.",
+   "meaning": "아직",
+   "otherMeaning": "끝",
+   "kun": "まだ",
+   "on": "ミ",
+   "kana": "まだたべていません。"
+  },
+  {
+   "id": 19,
+   "kanji": "千",
+   "other": "干",
+   "jp": "千円です。",
+   "ko": "1000엔입니다.",
+   "meaning": "천",
+   "otherMeaning": "방패, 말리다",
+   "kun": "ち",
+   "on": "セン",
+   "kana": "せんえんです。"
+  },
+  {
+   "id": 20,
+   "kanji": "牛",
+   "other": "午",
+   "jp": "牛がいます。",
+   "ko": "소가 있습니다.",
+   "meaning": "소",
+   "otherMeaning": "정오",
+   "kun": "うし",
+   "on": "ギュウ",
+   "kana": "うしがいます。"
+  },
+  {
+   "id": 21,
+   "kanji": "午",
+   "other": "牛",
+   "jp": "午後三時です。",
+   "ko": "오후 3시입니다.",
+   "meaning": "정오, 낮",
+   "otherMeaning": "소",
+   "kun": "うま",
+   "on": "ゴ",
+   "kana": "ごごさんじです。"
+  },
+  {
+   "id": 22,
+   "kanji": "口",
+   "other": "回",
+   "jp": "口を開けます。",
+   "ko": "입을 엽니다.",
+   "meaning": "입",
+   "otherMeaning": "돌다, 회",
+   "kun": "くち",
+   "on": "コウ・ク",
+   "kana": "くちをあけます。"
+  },
+  {
+   "id": 23,
+   "kanji": "田",
+   "other": "由",
+   "jp": "田んぼがあります。",
+   "ko": "논이 있습니다.",
+   "meaning": "논",
+   "otherMeaning": "이유",
+   "kun": "た",
+   "on": "デン",
+   "kana": "たんぼがあります。"
+  },
+  {
+   "id": 24,
+   "kanji": "力",
+   "other": "刀",
+   "jp": "力があります。",
+   "ko": "힘이 있습니다.",
+   "meaning": "힘",
+   "otherMeaning": "칼",
+   "kun": "ちから",
+   "on": "リョク・リキ",
+   "kana": "ちからがあります。"
+  },
+  {
+   "id": 25,
+   "kanji": "小",
+   "other": "少",
+   "jp": "小さい犬です。",
+   "ko": "작은 개입니다.",
+   "meaning": "작다",
+   "otherMeaning": "적다",
+   "kun": "ちいさい",
+   "on": "ショウ",
+   "kana": "ちいさいいぬです。"
+  },
+  {
+   "id": 26,
+   "kanji": "少",
+   "other": "小",
+   "jp": "人が少ないです。",
+   "ko": "사람이 적습니다.",
+   "meaning": "적다",
+   "otherMeaning": "작다",
+   "kun": "すくない",
+   "on": "ショウ",
+   "kana": "ひとがすくないです。"
+  },
+  {
+   "id": 27,
+   "kanji": "上",
+   "other": "下",
+   "jp": "上を見てください。",
+   "ko": "위를 봐 주세요.",
+   "meaning": "위, 오르다",
+   "otherMeaning": "아래",
+   "kun": "うえ・あがる",
+   "on": "ジョウ",
+   "kana": "うえをみてください。"
+  },
+  {
+   "id": 28,
+   "kanji": "下",
+   "other": "上",
+   "jp": "下にあります。",
+   "ko": "아래에 있습니다.",
+   "meaning": "아래, 내리다",
+   "otherMeaning": "위",
+   "kun": "した・さがる",
+   "on": "カ・ゲ",
+   "kana": "したにあります。"
+  },
+  {
+   "id": 29,
+   "kanji": "右",
+   "other": "石",
+   "jp": "右に曲がります。",
+   "ko": "오른쪽으로 돕니다.",
+   "meaning": "오른쪽",
+   "otherMeaning": "돌",
+   "kun": "みぎ",
+   "on": "ウ・ユウ",
+   "kana": "みぎにまがります。"
+  },
+  {
+   "id": 30,
+   "kanji": "石",
+   "other": "右",
+   "jp": "石があります。",
+   "ko": "돌이 있습니다.",
+   "meaning": "돌",
+   "otherMeaning": "오른쪽",
+   "kun": "いし",
+   "on": "セキ・シャク",
+   "kana": "いしがあります。"
+  },
+  {
+   "id": 31,
+   "kanji": "月",
+   "other": "用",
+   "jp": "月がきれいです。",
+   "ko": "달이 아름답습니다.",
+   "meaning": "달, 월",
+   "otherMeaning": "사용하다",
+   "kun": "つき",
+   "on": "ゲツ・ガツ",
+   "kana": "つきがきれいです。"
+  },
+  {
+   "id": 32,
+   "kanji": "女",
+   "other": "母",
+   "jp": "女の人です。",
+   "ko": "여자입니다.",
+   "meaning": "여자",
+   "otherMeaning": "어머니",
+   "kun": "おんな",
+   "on": "ジョ",
+   "kana": "おんなのひとです。"
+  },
+  {
+   "id": 33,
+   "kanji": "母",
+   "other": "女",
+   "jp": "母は元気です。",
+   "ko": "어머니는 건강하십니다.",
+   "meaning": "어머니",
+   "otherMeaning": "여자",
+   "kun": "はは",
+   "on": "ボ",
+   "kana": "はははげんきです。"
+  },
+  {
+   "id": 34,
+   "kanji": "子",
+   "other": "字",
+   "jp": "子どもがいます。",
+   "ko": "아이가 있습니다.",
+   "meaning": "아이",
+   "otherMeaning": "글자",
+   "kun": "こ",
+   "on": "シ",
+   "kana": "こどもがいます。"
+  },
+  {
+   "id": 35,
+   "kanji": "字",
+   "other": "子",
+   "jp": "漢字を勉強します。",
+   "ko": "한자를 공부합니다.",
+   "meaning": "글자",
+   "otherMeaning": "아이",
+   "kun": "あざ",
+   "on": "ジ",
+   "kana": "かんじをべんきょうします。"
+  },
+  {
+   "id": 36,
+   "kanji": "山",
+   "other": "出",
+   "jp": "山に登ります。",
+   "ko": "산에 오릅니다.",
+   "meaning": "산",
+   "otherMeaning": "나오다",
+   "kun": "やま",
+   "on": "サン",
+   "kana": "やまにのぼります。"
+  },
+  {
+   "id": 37,
+   "kanji": "出",
+   "other": "山",
+   "jp": "家を出ます。",
+   "ko": "집을 나갑니다.",
+   "meaning": "나오다, 내다",
+   "otherMeaning": "산",
+   "kun": "でる・だす",
+   "on": "シュツ",
+   "kana": "いえをでます。"
+  },
+  {
+   "id": 38,
+   "kanji": "川",
+   "other": "州",
+   "jp": "川で泳ぎます。",
+   "ko": "강에서 수영합니다.",
+   "meaning": "강",
+   "otherMeaning": "주",
+   "kun": "かわ",
+   "on": "セン",
+   "kana": "かわでおよぎます。"
+  },
+  {
+   "id": 39,
+   "kanji": "中",
+   "other": "申",
+   "jp": "箱の中にあります。",
+   "ko": "상자 안에 있습니다.",
+   "meaning": "안, 가운데",
+   "otherMeaning": "말하다, 신청하다",
+   "kun": "なか",
+   "on": "チュウ",
+   "kana": "はこのなかにあります。"
+  },
+  {
+   "id": 40,
+   "kanji": "申",
+   "other": "中",
+   "jp": "名前を申します。",
+   "ko": "이름을 말씀드립니다.",
+   "meaning": "말하다, 신청하다",
+   "otherMeaning": "가운데",
+   "kun": "もうす",
+   "on": "シン",
+   "kana": "なまえをもうします。"
+  },
+  {
+   "id": 41,
+   "kanji": "夕",
+   "other": "多",
+   "jp": "夕ご飯を食べます。",
+   "ko": "저녁밥을 먹습니다.",
+   "meaning": "저녁",
+   "otherMeaning": "많다",
+   "kun": "ゆう",
+   "on": "セキ",
+   "kana": "ゆうごはんをたべます。"
+  },
+  {
+   "id": 42,
+   "kanji": "多",
+   "other": "夕",
+   "jp": "人が多いです。",
+   "ko": "사람이 많습니다.",
+   "meaning": "많다",
+   "otherMeaning": "저녁",
+   "kun": "おおい",
+   "on": "タ",
+   "kana": "ひとがおおいです。"
+  },
+  {
+   "id": 43,
+   "kanji": "九",
+   "other": "丸",
+   "jp": "九時に会います。",
+   "ko": "9시에 만납니다.",
+   "meaning": "아홉",
+   "otherMeaning": "둥글다",
+   "kun": "ここの・ここのつ",
+   "on": "キュウ・ク",
+   "kana": "くじにあいます。"
+  },
+  {
+   "id": 44,
+   "kanji": "丸",
+   "other": "九",
+   "jp": "丸い石です。",
+   "ko": "둥근 돌입니다.",
+   "meaning": "둥글다, 동그라미",
+   "otherMeaning": "아홉",
+   "kun": "まる",
+   "on": "ガン",
+   "kana": "まるいいしです。"
+  },
+  {
+   "id": 45,
+   "kanji": "火",
+   "other": "水",
+   "jp": "火を使います。",
+   "ko": "불을 사용합니다.",
+   "meaning": "불",
+   "otherMeaning": "물",
+   "kun": "ひ",
+   "on": "カ",
+   "kana": "ひをつかいます。"
+  },
+  {
+   "id": 46,
+   "kanji": "水",
+   "other": "火",
+   "jp": "水を飲みます。",
+   "ko": "물을 마십니다.",
+   "meaning": "물",
+   "otherMeaning": "불",
+   "kun": "みず",
+   "on": "スイ",
+   "kana": "みずをのみます。"
+  },
+  {
+   "id": 47,
+   "kanji": "左",
+   "other": "右",
+   "jp": "左に曲がります。",
+   "ko": "왼쪽으로 돕니다.",
+   "meaning": "왼쪽",
+   "otherMeaning": "오른쪽",
+   "kun": "ひだり",
+   "on": "サ",
+   "kana": "ひだりにまがります。"
+  },
+  {
+   "id": 48,
+   "kanji": "父",
+   "other": "交",
+   "jp": "父は会社員です。",
+   "ko": "아버지는 회사원입니다.",
+   "meaning": "아버지",
+   "otherMeaning": "교차하다",
+   "kun": "ちち",
+   "on": "フ",
+   "kana": "ちちはかいしゃいんです。"
+  },
+  {
+   "id": 49,
+   "kanji": "文",
+   "other": "父",
+   "jp": "文を書きます。",
+   "ko": "글을 씁니다.",
+   "meaning": "문장, 글",
+   "otherMeaning": "아버지",
+   "kun": "ふみ",
+   "on": "ブン・モン",
+   "kana": "ぶんをかきます。"
+  },
+  {
+   "id": 50,
+   "kanji": "名",
+   "other": "多",
+   "jp": "名前を書きます。",
+   "ko": "이름을 씁니다.",
+   "meaning": "이름",
+   "otherMeaning": "많다",
+   "kun": "な",
+   "on": "メイ・ミョウ",
+   "kana": "なまえをかきます。"
+  }
+ ],
+ "N4": [
+  {
+   "id": 1,
+   "kanji": "待",
+   "other": "持",
+   "jp": "駅で友達を待ちます。",
+   "ko": "역에서 친구를 기다립니다.",
+   "meaning": "기다리다",
+   "otherMeaning": "가지다",
+   "kun": "まつ",
+   "on": "タイ",
+   "kana": "えきでともだちをまちます。"
+  },
+  {
+   "id": 2,
+   "kanji": "持",
+   "other": "待",
+   "jp": "かばんを持ちます。",
+   "ko": "가방을 듭니다.",
+   "meaning": "가지다, 들다",
+   "otherMeaning": "기다리다",
+   "kun": "もつ",
+   "on": "ジ",
+   "kana": "かばんをもちます。"
+  },
+  {
+   "id": 3,
+   "kanji": "住",
+   "other": "往",
+   "jp": "東京に住んでいます。",
+   "ko": "도쿄에 살고 있습니다.",
+   "meaning": "살다",
+   "otherMeaning": "왕래하다",
+   "kun": "すむ",
+   "on": "ジュウ",
+   "kana": "とうきょうにすんでいます。"
+  },
+  {
+   "id": 4,
+   "kanji": "往",
+   "other": "住",
+   "jp": "学校へ往復します。",
+   "ko": "학교를 왕복합니다.",
+   "meaning": "가다, 왕래하다",
+   "otherMeaning": "살다",
+   "kun": "いく",
+   "on": "オウ",
+   "kana": "がっこうへおうふくします。"
+  },
+  {
+   "id": 5,
+   "kanji": "問",
+   "other": "聞",
+   "jp": "先生に質問します。",
+   "ko": "선생님께 질문합니다.",
+   "meaning": "묻다, 질문",
+   "otherMeaning": "듣다",
+   "kun": "とう",
+   "on": "モン",
+   "kana": "せんせいにしつもんします。"
+  },
+  {
+   "id": 6,
+   "kanji": "聞",
+   "other": "問",
+   "jp": "音楽を聞きます。",
+   "ko": "음악을 듣습니다.",
+   "meaning": "듣다",
+   "otherMeaning": "묻다",
+   "kun": "きく",
+   "on": "ブン・モン",
+   "kana": "おんがくをききます。"
+  },
+  {
+   "id": 7,
+   "kanji": "間",
+   "other": "開",
+   "jp": "休み時間です。",
+   "ko": "쉬는 시간입니다.",
+   "meaning": "사이, 동안",
+   "otherMeaning": "열다",
+   "kun": "あいだ・ま",
+   "on": "カン・ケン",
+   "kana": "やすみじかんです。"
+  },
+  {
+   "id": 8,
+   "kanji": "開",
+   "other": "間",
+   "jp": "ドアを開けます。",
+   "ko": "문을 엽니다.",
+   "meaning": "열다",
+   "otherMeaning": "사이",
+   "kun": "あく・ひらく",
+   "on": "カイ",
+   "kana": "ドアをあけます。"
+  },
+  {
+   "id": 9,
+   "kanji": "映",
+   "other": "英",
+   "jp": "映画を見ます。",
+   "ko": "영화를 봅니다.",
+   "meaning": "비치다, 상영하다",
+   "otherMeaning": "영국, 뛰어나다",
+   "kun": "うつる",
+   "on": "エイ",
+   "kana": "えいがをみます。"
+  },
+  {
+   "id": 10,
+   "kanji": "英",
+   "other": "映",
+   "jp": "英語を勉強します。",
+   "ko": "영어를 공부합니다.",
+   "meaning": "영국, 뛰어나다",
+   "otherMeaning": "비치다",
+   "kun": "はなぶさ",
+   "on": "エイ",
+   "kana": "えいごをべんきょうします。"
+  },
+  {
+   "id": 11,
+   "kanji": "旅",
+   "other": "族",
+   "jp": "日本へ旅行します。",
+   "ko": "일본으로 여행합니다.",
+   "meaning": "여행",
+   "otherMeaning": "가족, 무리",
+   "kun": "たび",
+   "on": "リョ",
+   "kana": "にほんへりょこうします。"
+  },
+  {
+   "id": 12,
+   "kanji": "族",
+   "other": "旅",
+   "jp": "家族と住んでいます。",
+   "ko": "가족과 살고 있습니다.",
+   "meaning": "가족, 무리",
+   "otherMeaning": "여행",
+   "kun": "",
+   "on": "ゾク",
+   "kana": "かぞくとすんでいます。"
+  },
+  {
+   "id": 13,
+   "kanji": "借",
+   "other": "貸",
+   "jp": "本を借ります。",
+   "ko": "책을 빌립니다.",
+   "meaning": "빌리다",
+   "otherMeaning": "빌려주다",
+   "kun": "かりる",
+   "on": "シャク",
+   "kana": "ほんをかります。"
+  },
+  {
+   "id": 14,
+   "kanji": "貸",
+   "other": "借",
+   "jp": "友達にお金を貸します。",
+   "ko": "친구에게 돈을 빌려줍니다.",
+   "meaning": "빌려주다",
+   "otherMeaning": "빌리다",
+   "kun": "かす",
+   "on": "タイ",
+   "kana": "ともだちにおかねをかします。"
+  },
+  {
+   "id": 15,
+   "kanji": "使",
+   "other": "便",
+   "jp": "箸を使います。",
+   "ko": "젓가락을 사용합니다.",
+   "meaning": "사용하다",
+   "otherMeaning": "편리하다, 용변",
+   "kun": "つかう",
+   "on": "シ",
+   "kana": "はしをつかいます。"
+  },
+  {
+   "id": 16,
+   "kanji": "便",
+   "other": "使",
+   "jp": "この道は便利です。",
+   "ko": "이 길은 편리합니다.",
+   "meaning": "편리하다, 우편",
+   "otherMeaning": "사용하다",
+   "kun": "たより",
+   "on": "ベン・ビン",
+   "kana": "このみちはべんりです。"
+  },
+  {
+   "id": 17,
+   "kanji": "洗",
+   "other": "酒",
+   "jp": "手を洗います。",
+   "ko": "손을 씻습니다.",
+   "meaning": "씻다",
+   "otherMeaning": "술",
+   "kun": "あらう",
+   "on": "セン",
+   "kana": "てをあらいます。"
+  },
+  {
+   "id": 18,
+   "kanji": "酒",
+   "other": "洗",
+   "jp": "父はお酒を飲みます。",
+   "ko": "아버지는 술을 마십니다.",
+   "meaning": "술",
+   "otherMeaning": "씻다",
+   "kun": "さけ",
+   "on": "シュ",
+   "kana": "ちちはおさけをのみます。"
+  },
+  {
+   "id": 19,
+   "kanji": "語",
+   "other": "話",
+   "jp": "日本語を話します。",
+   "ko": "일본어를 말합니다.",
+   "meaning": "말, 언어",
+   "otherMeaning": "이야기하다",
+   "kun": "かたる",
+   "on": "ゴ",
+   "kana": "にほんごをはなします。"
+  },
+  {
+   "id": 20,
+   "kanji": "話",
+   "other": "語",
+   "jp": "友達と話します。",
+   "ko": "친구와 이야기합니다.",
+   "meaning": "말하다, 이야기",
+   "otherMeaning": "언어",
+   "kun": "はなす",
+   "on": "ワ",
+   "kana": "ともだちとはなします。"
+  },
+  {
+   "id": 21,
+   "kanji": "海",
+   "other": "毎",
+   "jp": "海で泳ぎます。",
+   "ko": "바다에서 수영합니다.",
+   "meaning": "바다",
+   "otherMeaning": "매번",
+   "kun": "うみ",
+   "on": "カイ",
+   "kana": "うみでおよぎます。"
+  },
+  {
+   "id": 22,
+   "kanji": "毎",
+   "other": "海",
+   "jp": "毎日勉強します。",
+   "ko": "매일 공부합니다.",
+   "meaning": "매번, 매",
+   "otherMeaning": "바다",
+   "kun": "ごと",
+   "on": "マイ",
+   "kana": "まいにちべんきょうします。"
+  },
+  {
+   "id": 23,
+   "kanji": "銀",
+   "other": "鉄",
+   "jp": "銀の指輪です。",
+   "ko": "은반지입니다.",
+   "meaning": "은",
+   "otherMeaning": "철",
+   "kun": "",
+   "on": "ギン",
+   "kana": "ぎんのゆびわです。"
+  },
+  {
+   "id": 24,
+   "kanji": "鉄",
+   "other": "銀",
+   "jp": "鉄の橋です。",
+   "ko": "철로 만든 다리입니다.",
+   "meaning": "철",
+   "otherMeaning": "은",
+   "kun": "",
+   "on": "テツ",
+   "kana": "てつのはしです。"
+  },
+  {
+   "id": 25,
+   "kanji": "姉",
+   "other": "妹",
+   "jp": "姉は学生です。",
+   "ko": "언니는 학생입니다.",
+   "meaning": "언니, 누나",
+   "otherMeaning": "여동생",
+   "kun": "あね",
+   "on": "シ",
+   "kana": "あねはがくせいです。"
+  }
+ ],
+ "N3": [
+  {
+   "id": 1,
+   "kanji": "議",
+   "other": "儀",
+   "jp": "会議に参加します。",
+   "ko": "회의에 참석합니다.",
+   "meaning": "의논, 회의",
+   "otherMeaning": "의식, 예절",
+   "kun": "",
+   "on": "ギ",
+   "kana": "かいぎにさんかします。"
+  },
+  {
+   "id": 2,
+   "kanji": "儀",
+   "other": "議",
+   "jp": "結婚式の儀式です。",
+   "ko": "결혼식 의식입니다.",
+   "meaning": "의식, 예절",
+   "otherMeaning": "의논",
+   "kun": "",
+   "on": "ギ",
+   "kana": "けっこんしきのぎしきです。"
+  },
+  {
+   "id": 3,
+   "kanji": "講",
+   "other": "構",
+   "jp": "講義を聞きます。",
+   "ko": "강의를 듣습니다.",
+   "meaning": "강의, 강연",
+   "otherMeaning": "구조, 짜다",
+   "kun": "",
+   "on": "コウ",
+   "kana": "こうぎをききます。"
+  },
+  {
+   "id": 4,
+   "kanji": "構",
+   "other": "講",
+   "jp": "計画を構成します。",
+   "ko": "계획을 구성합니다.",
+   "meaning": "구조, 짜다",
+   "otherMeaning": "강의",
+   "kun": "かまえる",
+   "on": "コウ",
+   "kana": "けいかくをこうせいします。"
+  },
+  {
+   "id": 5,
+   "kanji": "経",
+   "other": "軽",
+   "jp": "経験があります。",
+   "ko": "경험이 있습니다.",
+   "meaning": "경과하다, 경제",
+   "otherMeaning": "가볍다",
+   "kun": "へる",
+   "on": "ケイ・キョウ",
+   "kana": "けいけんがあります。"
+  },
+  {
+   "id": 6,
+   "kanji": "軽",
+   "other": "経",
+   "jp": "この荷物は軽いです。",
+   "ko": "이 짐은 가볍습니다.",
+   "meaning": "가볍다",
+   "otherMeaning": "경과하다",
+   "kun": "かるい",
+   "on": "ケイ",
+   "kana": "このにもつはかるいです。"
+  },
+  {
+   "id": 7,
+   "kanji": "険",
+   "other": "検",
+   "jp": "険しい山道です。",
+   "ko": "험한 산길입니다.",
+   "meaning": "험하다",
+   "otherMeaning": "검사하다",
+   "kun": "けわしい",
+   "on": "ケン",
+   "kana": "けわしいやまみちです。"
+  },
+  {
+   "id": 8,
+   "kanji": "検",
+   "other": "険",
+   "jp": "荷物を検査します。",
+   "ko": "짐을 검사합니다.",
+   "meaning": "검사하다",
+   "otherMeaning": "험하다",
+   "kun": "しらべる",
+   "on": "ケン",
+   "kana": "にもつをけんさします。"
+  },
+  {
+   "id": 9,
+   "kanji": "増",
+   "other": "憎",
+   "jp": "人口が増えています。",
+   "ko": "인구가 증가하고 있습니다.",
+   "meaning": "늘다, 증가하다",
+   "otherMeaning": "미워하다",
+   "kun": "ふえる・ます",
+   "on": "ゾウ",
+   "kana": "じんこうがふえています。"
+  },
+  {
+   "id": 10,
+   "kanji": "憎",
+   "other": "増",
+   "jp": "人を憎んではいけません。",
+   "ko": "사람을 미워해서는 안 됩니다.",
+   "meaning": "미워하다",
+   "otherMeaning": "늘다",
+   "kun": "にくむ",
+   "on": "ゾウ",
+   "kana": "ひとをにくんではいけません。"
+  },
+  {
+   "id": 11,
+   "kanji": "領",
+   "other": "額",
+   "jp": "領収書をください。",
+   "ko": "영수증을 주세요.",
+   "meaning": "영역, 거느리다",
+   "otherMeaning": "이마, 금액",
+   "kun": "",
+   "on": "リョウ",
+   "kana": "りょうしゅうしょをください。"
+  },
+  {
+   "id": 12,
+   "kanji": "額",
+   "other": "領",
+   "jp": "金額を確認します。",
+   "ko": "금액을 확인합니다.",
+   "meaning": "이마, 금액",
+   "otherMeaning": "영역",
+   "kun": "ひたい",
+   "on": "ガク",
+   "kana": "きんがくをかくにんします。"
+  },
+  {
+   "id": 13,
+   "kanji": "職",
+   "other": "識",
+   "jp": "職場で働きます。",
+   "ko": "직장에서 일합니다.",
+   "meaning": "직업, 직무",
+   "otherMeaning": "지식, 식별",
+   "kun": "",
+   "on": "ショク",
+   "kana": "しょくばではたらきます。"
+  },
+  {
+   "id": 14,
+   "kanji": "識",
+   "other": "職",
+   "jp": "知識を増やします。",
+   "ko": "지식을 늘립니다.",
+   "meaning": "지식, 식별",
+   "otherMeaning": "직업",
+   "kun": "しるす",
+   "on": "シキ",
+   "kana": "ちしきをふやします。"
+  },
+  {
+   "id": 15,
+   "kanji": "満",
+   "other": "漫",
+   "jp": "水が満ちています。",
+   "ko": "물이 가득 차 있습니다.",
+   "meaning": "가득 차다",
+   "otherMeaning": "질질 끌다, 만화",
+   "kun": "みちる",
+   "on": "マン",
+   "kana": "みずがみちています。"
+  },
+  {
+   "id": 16,
+   "kanji": "漫",
+   "other": "満",
+   "jp": "漫画を読みます。",
+   "ko": "만화를 읽습니다.",
+   "meaning": "만화, 되는대로",
+   "otherMeaning": "가득 차다",
+   "kun": "",
+   "on": "マン",
+   "kana": "まんがをよみます。"
+  },
+  {
+   "id": 17,
+   "kanji": "確",
+   "other": "硬",
+   "jp": "確かな情報です。",
+   "ko": "확실한 정보입니다.",
+   "meaning": "확실하다",
+   "otherMeaning": "단단하다",
+   "kun": "たしか",
+   "on": "カク",
+   "kana": "たしかなじょうほうです。"
+  },
+  {
+   "id": 18,
+   "kanji": "硬",
+   "other": "確",
+   "jp": "硬いパンです。",
+   "ko": "딱딱한 빵입니다.",
+   "meaning": "단단하다",
+   "otherMeaning": "확실하다",
+   "kun": "かたい",
+   "on": "コウ",
+   "kana": "かたいパンです。"
+  },
+  {
+   "id": 19,
+   "kanji": "資",
+   "other": "姿",
+   "jp": "資料を準備します。",
+   "ko": "자료를 준비합니다.",
+   "meaning": "자본, 자료",
+   "otherMeaning": "모습",
+   "kun": "",
+   "on": "シ",
+   "kana": "しりょうをじゅんびします。"
+  },
+  {
+   "id": 20,
+   "kanji": "姿",
+   "other": "資",
+   "jp": "彼女の姿が見えます。",
+   "ko": "그녀의 모습이 보입니다.",
+   "meaning": "모습",
+   "otherMeaning": "자본, 자료",
+   "kun": "すがた",
+   "on": "シ",
+   "kana": "かのじょのすがたがみえます。"
+  },
+  {
+   "id": 21,
+   "kanji": "適",
+   "other": "滴",
+   "jp": "自分に適した仕事です。",
+   "ko": "자신에게 적합한 일입니다.",
+   "meaning": "적합하다",
+   "otherMeaning": "물방울",
+   "kun": "",
+   "on": "テキ",
+   "kana": "じぶんにてきしたしごとです。"
+  },
+  {
+   "id": 22,
+   "kanji": "滴",
+   "other": "適",
+   "jp": "水が一滴落ちました。",
+   "ko": "물이 한 방울 떨어졌습니다.",
+   "meaning": "물방울",
+   "otherMeaning": "적합하다",
+   "kun": "しずく",
+   "on": "テキ",
+   "kana": "みずがいってきおちました。"
+  },
+  {
+   "id": 23,
+   "kanji": "複",
+   "other": "腹",
+   "jp": "複雑な問題です。",
+   "ko": "복잡한 문제입니다.",
+   "meaning": "겹치다, 복잡하다",
+   "otherMeaning": "배",
+   "kun": "",
+   "on": "フク",
+   "kana": "ふくざつなもんだいです。"
+  },
+  {
+   "id": 24,
+   "kanji": "腹",
+   "other": "複",
+   "jp": "お腹が痛いです。",
+   "ko": "배가 아픕니다.",
+   "meaning": "배",
+   "otherMeaning": "겹치다",
+   "kun": "はら",
+   "on": "フク",
+   "kana": "おなかがいたいです。"
+  },
+  {
+   "id": 25,
+   "kanji": "輸",
+   "other": "諭",
+   "jp": "車で輸送します。",
+   "ko": "차로 수송합니다.",
+   "meaning": "수송하다, 나르다",
+   "otherMeaning": "타이르다",
+   "kun": "",
+   "on": "ユ",
+   "kana": "くるまでゆそうします。"
+  }
+ ]
+};
+</script>
+<script>
+/* Low-poly training yard, drawn from perspective-projected 3D meshes.
+   World axes are X (right), Y (up), Z (towards the player). */
+(() => {
+  'use strict';
+  const canvas=document.getElementById('scene');
+  if(!canvas) return;
+  const ctx=canvas.getContext('2d');
+  if(!ctx) return;
+  const backdrop=document.createElement('canvas'), quiet=window.matchMedia('(prefers-reduced-motion: reduce)');
+  const TAU=Math.PI*2, HOLD=.024, RECOVER=.85;
+  const hitTimes=[.47,.64], splitSlope=-.14;
+  let onContact=null;
+  const min=Math.min,max=Math.max,clamp=(n,a=0,b=1)=>min(b,max(a,n)),mix=(a,b,k)=>a+(b-a)*k,smooth=k=>k*k*(3-2*k);
+  const V=(x=0,y=0,z=0)=>[x,y,z];
+  const add=(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]],sub=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]],mul=(a,k)=>[a[0]*k,a[1]*k,a[2]*k];
+  const dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+  const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+  const norm=a=>mul(a,1/(Math.hypot(...a)||1)),lerp=(a,b,t)=>a.map((n,i)=>mix(n,b[i],t));
+  const rz=(p,a)=>[p[0]*Math.cos(a)-p[1]*Math.sin(a),p[0]*Math.sin(a)+p[1]*Math.cos(a),p[2]];
+  const ry=(p,a)=>[p[0]*Math.cos(a)+p[2]*Math.sin(a),p[1],-p[0]*Math.sin(a)+p[2]*Math.cos(a)];
+  const id=p=>p;
+  function rng(seed){return()=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296;};}
+  const eye=[0,2.24,6.5],forward=norm(sub([0,1.44,0],eye)),right=norm(cross(forward,[0,1,0])),up=cross(right,forward);
+  const sun=norm([-.58,.95,.63]);
+  let w=0,h=0,dpr=1,focal=1,frame=0,visible=true,mode='ready',start=0,selected=0,hover=-1,tier=0;
+  let choices=[],tagImages=[],hitPolys=[],queue=[];
+  const poles=[.67,1.66], tagY=1.49,tagZ=.56,tw=.79,th=.91;
+  function project(p){
+    const d=sub(p,eye),z=dot(d,forward);
+    return [w*.5+dot(d,right)*focal/z,h*.520-dot(d,up)*focal/z,z];
+  }
+  const shades=new Map(),rgb=new Map();
+  function tint(base,k){
+    const q=Math.round(clamp(k,0,1)*24),key=base+q;
+    if(shades.has(key))return shades.get(key);
+    if(!rgb.has(base))rgb.set(base,[1,3,5].map(i=>parseInt(base.slice(i,i+2),16)));
+    const c=rgb.get(base),l=q/24,shadow=1-l;
+    const out='rgb('+c.map((v,i)=>Math.round(clamp(v*(.635+.365*l)+[0,0,15][i]*shadow+[8,7,0][i]*l,0,255))).join(',')+')';
+    shades.set(key,out);return out;
+  }
+  function face(pts,color,outward=null,lit=true,bias=0){
+    let n=norm(cross(sub(pts[1],pts[0]),sub(pts[2],pts[0])));
+    if(outward&&dot(n,outward)<0)n=mul(n,-1);
+    if(outward&&dot(n,sub(eye,pts[0]))<0)return;
+    const screen=pts.map(project);
+    if(screen.some(p=>p[2]<.12))return;
+    const depth=screen.reduce((s,p)=>s+p[2],0)/screen.length+bias;
+    queue.push({screen,depth,color:lit?tint(color,clamp(dot(n,sun)*.81+.19)):color});
+  }
+  function ellipsoid(c,r,color,slices=12,lats=7,transform=id){
+    const rings=[];
+    for(let a=0;a<=lats;a++){
+      const lat=-Math.PI/2+a*Math.PI/lats, ring=[];
+      for(let s=0;s<slices;s++){
+        const phi=(s+.17)*TAU/slices;
+        ring.push(transform(add(c,[r[0]*Math.cos(lat)*Math.cos(phi),r[1]*Math.sin(lat),r[2]*Math.cos(lat)*Math.sin(phi)])));
+      }
+      rings.push(ring);
+    }
+    const center=transform(c);
+    for(let a=0;a<lats;a++)for(let s=0;s<slices;s++){
+      const j=(s+1)%slices,A=rings[a][s],B=rings[a][j],C=rings[a+1][j],D=rings[a+1][s],out=sub(lerp(B,D,.5),center);
+      if(a>0)face([A,B,D],color,out);
+      if(a<lats-1)face([B,C,D],color,out);
+    }
+  }
+  function tube(a,b,r1,r2,color,sides=8,flatten=1){
+    const axis=norm(sub(b,a)),side=norm(cross(axis,Math.abs(axis[2])<.9?[0,0,1]:[0,1,0])),back=norm(cross(axis,side));
+    const aa=[],bb=[],dirs=[];
+    for(let i=0;i<sides;i++){
+      const theta=(i+.5)*TAU/sides,d=add(mul(side,Math.cos(theta)),mul(back,Math.sin(theta)*flatten));
+      dirs.push(d);aa.push(add(a,mul(d,r1)));bb.push(add(b,mul(d,r2)));
+    }
+    for(let i=0;i<sides;i++){const j=(i+1)%sides;face([aa[i],bb[i],bb[j],aa[j]],color,add(dirs[i],dirs[j]));}
+    face(aa,color,mul(axis,-1));face(bb,color,axis);
+  }
+  function box(c,r,color,transform=id){
+    const pts=[];
+    for(const x of [-1,1])for(const y of [-1,1])for(const z of [-1,1])pts.push(transform(add(c,[r[0]*x,r[1]*y,r[2]*z])));
+    for(const inds of [[0,1,3,2],[4,6,7,5],[0,4,5,1],[2,3,7,6],[0,2,6,4],[1,5,7,3]]){
+      const vs=inds.map(i=>pts[i]);face(vs,color,sub(lerp(vs[0],vs[2],.5),transform(c)));
+    }
+  }
+  function stroke3(pts,color,size,bias=0){
+    const p=pts.map(project);
+    if(p.some(s=>s[2]<.12))return;
+    queue.push({screen:p,depth:p.reduce((a,s)=>a+s[2],0)/p.length+bias,line:color,size});
+  }
+  function paint(g){
+    queue.sort((a,b)=>b.depth-a.depth);
+    for(const f of queue){
+      if(f.draw){f.draw(g);continue;}
+      g.beginPath();g.moveTo(f.screen[0][0],f.screen[0][1]);for(let i=1;i<f.screen.length;i++)g.lineTo(f.screen[i][0],f.screen[i][1]);
+      if(f.line){g.strokeStyle=f.line;g.lineWidth=f.size;g.stroke();}
+      else{g.closePath();g.fillStyle=f.color;g.fill();g.strokeStyle=f.color;g.lineWidth=.42;g.stroke();}
+    }queue=[];
+  }
+  function liftDetail(first,amount){
+    // Thin cloth and ink sit above their supporting mesh at every camera angle.
+    for(let i=first;i<queue.length;i++)queue[i].depth-=amount;
+  }
+  function flat(g,points,color){
+    g.beginPath();points.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]));g.closePath();g.fillStyle=color;g.fill();
+  }
+  function shadow(g,x,z,rx,rz,color){
+    const pts=[];for(let i=0;i<16;i++){const a=i*TAU/16;pts.push(project([x+rx*Math.cos(a),.016,z+rz*Math.sin(a)]));}
+    flat(g,pts,color);
+  }
+  function bamboo(x,z,y,height,r,lean,random,shade){
+    const colors=['#8dbb4d','#a8ca52','#86b847','#b2cc62','#79ad50','#93be5c','#a1bf50'];
+    const col=shade||colors[Math.floor(random()*colors.length)];
+    const segs=Math.max(4,Math.ceil(height/1.05));
+    for(let j=0;j<segs;j++){
+      const k=j/segs,k2=(j+1)/segs;
+      const p=[x+lean*k,y+k*height,z],e=[x+lean*k2,y+k2*height,z];
+      const thick=r*(1-k*.28);
+      tube(p,e,thick,thick*.91,col,7); 
+      if(j!==0)tube(add(p,[0,-.025,0]),add(p,[0,.047,0]),thick*1.13,thick*1.16,'#81934b',7);
+      if(j>1&&j<segs&&random()>.73){
+        const side=random()>.5?1:-1, end=add(p,[side*(.45+random()*.55),.43+random()*.31,-.05]);
+        tube(p,end,.021,.008,'#74974b',5);
+        for(let k=1;k<=5;k++){
+          const root=lerp(p,end,k/5),tip=add(root,[side*(.14+random()*.28),k%2?.17:-.23,random()*.16]);
+          const middle=lerp(root,tip,.5);
+          face([root,add(middle,[0,.035,.06]),tip,add(middle,[0,-.032,-.03])],k%2?'#739d49':'#608a43',null,false);
+        }
+      }
+    }
+  }
+  function landscape(){
+    backdrop.width=Math.round(w*dpr);backdrop.height=Math.round(h*dpr);
+    const g=backdrop.getContext('2d');g.scale(dpr,dpr);
+    const sky=g.createLinearGradient(0,0,0,h*.75);sky.addColorStop(0,'#68b5d0');sky.addColorStop(.65,'#bde6d6');sky.addColorStop(1,'#e8efd2');
+    g.fillStyle=sky;g.fillRect(0,0,w,h);
+    const sunx=w*.70,suny=h*.15,rr=h*.37;
+    const halo=g.createRadialGradient(sunx,suny,0,sunx,suny,rr);halo.addColorStop(0,'rgba(255,239,178,.65)');halo.addColorStop(1,'rgba(255,241,187,0)');
+    g.fillStyle=halo;g.fillRect(0,0,w,h*.64);
+    const random=rng(7341);
+    for(let layer=0;layer<3;layer++){
+      const pts=[[0,h]];
+      for(let i=0;i<=50;i++){const u=i/50;pts.push([u*w,h*(.41+layer*.047+.075*Math.sin(u*10+layer)+.025*Math.cos(u*22-layer)+.021*random())]);}
+      pts.push([w,h]);flat(g,pts,['#a7c9a3','#8cb592','#7fa67d'][layer]);
+    }
+    const horizon=project([0,0,-24])[1];
+    const sand=g.createLinearGradient(0,horizon,0,h);sand.addColorStop(0,'#c7ce89');sand.addColorStop(.35,'#d8c78a');sand.addColorStop(.75,'#e7cd94');sand.addColorStop(1,'#e2be80');
+    g.fillStyle=sand;g.fillRect(0,horizon,w,h-horizon);
+    for(let i=0;i<135;i++){
+      const z=-18+random()*22,x=(random()-.5)*(13-z*.60),size=.03+random()*.18;
+      const c=['#d9bb80','#f0da9e','#c9b67f','#e9d6a8'][i%4];
+      flat(g,[[x,0,z],[x+size*2,0,z+.02],[x+size*.8,0,z+size*.5]].map(project),c);
+    }
+    // Tall shafts and angular strips of light fall across the sandy clearing.
+    for(let i=0;i<30;i++){
+      const side=i%2===0?-1:1,x=side*(2.4+random()*5.2),z=-6+random()*9;
+      const p=[[x,0,z],[x+.12,0,z],[x+2.0,0,z-1.5],[x+1.77,0,z-1.55]];
+      flat(g,p.map(project),'rgba(101,117,64,.19)');
+    }
+    queue=[];
+    for(let row=0;row<3;row++){
+      const z=-14+row*3.6,count=19-row*2;
+      for(let i=0;i<count;i++){
+        const x=(i-count*.5)*(.98-row*.07)+(random()-.5)*.69, zz=z+random()*1.2;
+        bamboo(x,zz,-.06,6+random()*3,.095+random()*.068,(random()-.5)*.74,random,row===0?'#9db58c':null);
+      }paint(g);
+      if(row<2){g.fillStyle=row===0?'rgba(177,222,210,.38)':'rgba(190,224,186,.23)';g.fillRect(0,0,w,horizon);}
+    }
+    for(const side of [-1,1]){
+      for(let i=0;i<5;i++){
+        const x=side*(2.8+random()*1.30+i*.31),z=-3+random()*2.35;
+        bamboo(x,z,0,5.2+random()*2,.10+random()*.09,side*(random()-.53)*.54,random);
+      }
+      for(let i=0;i<22;i++){
+        const x=side*(2.3+random()*2.65),z=-4+random()*3.4;
+        const leafColor=i%2?'#8baa55':'#9cbb60';
+        for(let b=0;b<3;b++)face([[x,0,z],[x+.03,.025,z+.03],[x+(random()-.5)*.45,random()*.25+.08,z+.02]],leafColor,null,false);
+      }
+    }paint(g);
+  }
+
+  function signImage(value,i,active){
+    const c=document.createElement('canvas');c.width=240;c.height=272;
+    const g=c.getContext('2d');
+    const grd=g.createLinearGradient(0,0,240,272);grd.addColorStop(0,'#ffefc3');grd.addColorStop(.5,'#f9e1a3');grd.addColorStop(1,'#e4ba73');
+    g.fillStyle=grd;g.fillRect(0,0,240,272);g.strokeStyle=active?'#bd422b':'#a4773f';g.lineWidth=active?12:8;g.strokeRect(5,5,230,262);
+    g.strokeStyle='#bc9155';g.lineWidth=1.5;g.strokeRect(15,15,210,242);
+    const rand=rng(600+i);
+    for(let j=0;j<37;j++){const y=rand()*272,x=rand()*240;g.beginPath();g.moveTo(x,y);g.quadraticCurveTo(x+8,y-1.1,x+20+rand()*33,y);g.strokeStyle='rgba(130,84,41,.12)';g.lineWidth=1.5;g.stroke();}
+    g.fillStyle='#b04430';g.fillRect(20,19,34,35);g.fillStyle='#ffedc7';g.font='bold 26px Georgia, serif';g.textAlign='center';g.textBaseline='middle';g.fillText(String(i+1),37,38);
+    g.fillStyle='#242d2b';const len=Array.from(value).length;
+    g.font='700 '+(len<2?143:len<3?88:62)+'px "Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP","Noto Sans CJK JP",serif';
+    g.fillText(value,120,151,201);
+    g.fillStyle='#9c753f';for(let k=0;k<2;k++){g.beginPath();g.arc(k?181:58,20,5.5,0,TAU);g.fill();}
+    return c;
+  }
+  function setChoices(values){
+    choices=Array.isArray(values)?values.slice(0,2).map(String):[];
+    tagImages=choices.map((s,i)=>[signImage(s,i,false),signImage(s,i,true)]);hover=-1;request();
+  }
+  function tagPiece(index,part,delta){
+    if(!tagImages[index])return;
+    const x=poles[index], centre=[x,tagY,tagZ],tilt=part===0?0:part*delta*(part<0?2.5:1.65);
+    const dx=part?delta*(part<0?.24:.67):0;
+    const dy=part?(part<0?.75*delta:1.30*delta)-4.3*delta*delta:0;
+    const dz=part?delta*(part<0?.14:.48):0;
+    const pos=(xx,yy,zz=0)=>add(add(centre,[dx,dy,dz]),ry(rz([xx,yy,zz],tilt),part?delta*part*.43:0));
+    const l=-tw/2,r=tw/2,top=th/2,bot=-th/2;
+    const ymin=x=>x*splitSlope;
+    const corners=part<0?[[l,top],[r,top],[r,ymin(r)],[l,ymin(l)]]:
+      part>0?[[l,ymin(l)],[r,ymin(r)],[r,bot],[l,bot]]:[[l,top],[r,top],[r,bot],[l,bot]];
+    const front=corners.map(([x,y])=>pos(x,y)),depth=project(pos(0,0))[2]-.012;
+    // Give the wooden answer plaques real thickness; the fracture exposes pale wood.
+    for(let j=0;j<4;j++){
+      const a=corners[j],b=corners[(j+1)%4];
+      face([pos(...a),pos(...b),pos(b[0],b[1],-.043),pos(a[0],a[1],-.043)],part&&((part<0&&j===2)||(part>0&&j===0))?'#f8d991':'#a7824c',null,false,.012);
+    }
+    const projected=front.map(project);
+    if(!part) hitPolys[index]=projected;
+    const anchor=project(pos(l,top)), horizontal=project(pos(r,top)),vertical=project(pos(l,bot));
+    queue.push({depth,draw:g=>{
+      g.save();g.beginPath();projected.forEach((p,j)=>j?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]));g.closePath();g.clip();
+      g.transform((horizontal[0]-anchor[0])/240,(horizontal[1]-anchor[1])/240,(vertical[0]-anchor[0])/272,(vertical[1]-anchor[1])/272,anchor[0],anchor[1]);
+      g.drawImage(tagImages[index][(hover===index&&mode==='ready')||(mode==='fail'&&selected===index)?1:0],0,0);
+      g.restore();
+    }});
+  }
+  function targets(elapsed){
+    hitPolys=[];
+    const wood='#a9824e',dark='#6f4d36';
+    box([1.165,.36,.05],[.985,.103,.155],wood);box([1.165,.26,.05],[1,.034,.165],dark);
+    [.53,1.80].forEach(x=>{box([x,.15,.055],[.093,.16,.12],dark);box([x,.055,.075],[.17,.055,.31],wood);});
+    for(let i=0;i<2;i++){
+      const x=poles[i],cut=mode==='cut'&&i===selected&&elapsed>=hitTimes[selected];
+      const delta=cut?max(0,elapsed-hitTimes[selected]-HOLD):0;
+      const split=tagY-.015;
+      for(let j=0;j<3;j++){
+        const off=(j-1)*.112,z=.06+(j%2)*.075,rad=j===1?.098:.079,top=2.21+(j%2)*.14-i*.055,xx=x+off;
+        const base=[xx,.43,z],mid=[xx,split+off*splitSlope,z];
+        const move=p=>{if(!cut)return p;return add([x+delta*.69,split+.89*delta-4.3*delta*delta,.10+delta*.24],rz(sub(p,[x,split,.10]),-delta*2.1));};
+        tube(base,mid,rad*1.10,rad,'#94b74f',9);
+        tube(move(mid),move([xx+.014,top,z]),rad,rad*.90,j===1?'#a9c854':'#a0b94c',9);
+        for(const yy of [.69,1.02,1.35,1.75,2.06]){
+          if(yy>top-.025)continue;
+          const m=yy>split?move:id;
+          tube(m([xx,yy-.014,z]),m([xx,yy+.024,z]),rad*1.04,rad*1.05,'#798d3a',9);
+        }
+        if(cut)tube(mid,add(mid,[0,.007,0]),rad,rad*.89,'#f4d990',9);
+        tube(move([xx+.014,top+.002,z]),move([xx+.014,top+.008,z]),rad*.66,rad*.66,'#797d38',9);
+      }
+      // Two cords actually cross the gap from bamboo pegs to the plaque's holes.
+      const rootY=2.19-i*.055;
+      for(const side of [-1,1]){
+        const peg=[x+side*.108,rootY,.16],end=[x+side*.20,tagY+th*.42,tagZ+.002];
+        if(!cut)tube(peg,end,.014,.015,'#785738',5);
+        else if(delta<.85)tube(add(peg,[delta*.64,delta*.75-4*delta*delta,0]),add(end,[delta*.24,delta*.83-4*delta*delta,0]),.014,.015,'#785738',5);
+      }
+      for(let q=0;q<3;q++) tube([x,.59+q*.028,.056],[x,.611+q*.028,.056],.19,.19,'#b6a168',10,.76);
+      if(cut){if(delta<.77){tagPiece(i,-1,delta);tagPiece(i,1,delta);}}else tagPiece(i,0,0);
+    }
+  }
+  const colors=[
+    ['#a3c4d0','#edfaff','#c2a259','#273544'],['#c93446','#ffc4a5','#ddb46b','#612437'],
+    ['#192133','#edf2fa','#bfc8d4','#171d2e'],['#a87cd4','#fff7e5','#e8cb86','#624355'],
+    ['#f47a32','#fff0a8','#e7aa47','#7c3524'],['#f8c343','#fffad1','#ffe56a','#5b4932'],
+    ['#90d9f5','#f0ffff','#c3f2ff','#345970'],['#79dfbc','#dcffed','#dac3fb','#4c4368'],
+    ['#333858','#e5dfff','#bcb7de','#342e49'],['#21212e','#ffdd8d','#dfb45a','#262330'],
+    ['#33b792','#fff1aa','#f7ce74','#295244']
+  ];
+  const rainbow=['#e97894','#f9a86b','#eed66e','#8bd68a','#70cdd7','#9c9de4','#cc8bdc'];
+  function material(i,n){
+    if(tier===3)return rainbow[Math.min(6,Math.floor(i/n*7))];
+    if(tier===7)return ['#8ceac6','#65bfbf','#9881d8','#c296e3','#83dfc6'][Math.min(4,Math.floor(i/n*5))];
+    return colors[tier][0];
+  }
+  function styleKatana(local,t){
+    const c=colors[tier],p=n=>local([n,0,0]);
+    tube(p(-.30),p(.015),.046,.041,c[3],9);
+    for(let k=0;k<7;k++)tube(p(-.27+k*.038),p(-.257+k*.038),.046,.046,c[2],8);
+    tube(p(-.007),p(.038),.091,.091,c[2],9,.81);
+    const n=14,width=u=>.048*(1-.34*u)*(u>.90?(1-u)*10:1),len=1.73;
+    function crossSection(i){const u=i/n,x=.036+u*len,y=.125*u*u,wd=width(u);return [[x,y+wd,-.008],[x,y+.007,.021],[x,y-wd,.003],[x,y+.007,-.021]].map(local);}
+    for(let i=0;i<n;i++){
+      const a=crossSection(i),b=crossSection(i+1),base=material(i,n);
+      face([a[0],b[0],b[1],a[1]],base,null,false);
+      face([a[1],b[1],b[2],a[2]],i>0?base:c[2],null,false);
+      face([a[1],b[1],lerp(b[1],b[2],.22),lerp(a[1],a[2],.22)],c[1],null,false,-.003);
+      stroke3([a[2],b[2]],c[1],max(.8,w/820),-.008);
+    }
+    const t0=quiet.matches?1:t;
+    if(tier===4||tier===10){
+      for(let i=0;i<15;i++){const u=i/16,x=.12+u*1.62,y=.125*u*u,s=Math.sin(t0*8+i*2.32);
+        const a=local([x-.055,y+.02,.012]),b=local([x+.085,y+.035,.012]),d=local([x+.072+s*.024,y+.095+(.5+.5*s)*.115,.02]);
+        face([a,b,d],tier===4?(i%2?'#fa7a29':'#e94d2b'):(i%2?'#4cca8a':'#1c9672'),null,false,-.012);
+        face([a,lerp(a,b,.87),lerp(a,d,.70)],tier===4?'#ffca55':'#f7d16a',null,false,-.015);
+      }
+    } else if(tier===5||tier===7){
+      for(let j=0;j<2;j++){
+        const pts=[];for(let i=0;i<20;i++){const u=i/19,k=tier===5?Math.sin(i*8+Math.floor(t0*9)*2.8+j):Math.sin(i*.41+t0*2+j*2.6);
+          pts.push(local([.02+1.71*u,.11*u*u+.08+.075*k,.016+j*.004]));}
+        stroke3(pts,tier===5?(j?'#fff2a0':'#ffcb35'):(j?'#c39df1':'#9cfacc'),max(.7,w/700),-.017);
+      }
+    } else if(tier===6||tier===8||tier===9){
+      for(let i=0;i<7;i++){
+        const u=(i+1)/9,x=1.73*u,y=.13*u*u;
+        if(tier===6)face([[x-.045,y+.025,0],[x+.038,y+.145,0],[x+.05,y+.026,0]].map(local),'#bcebf8',null,false,-.004);
+        if(tier===8){const k=.022+.012*Math.sin(t0*2+i);face([[x-k,y+.07,.018],[x,y+.07+k*1.7,.018],[x+k,y+.07,.018],[x,y+.07-k*1.7,.018]].map(local),'#f1e8ff',null,false,-.012);}
+        if(tier===9&&(i===1||i===5)){
+          const pts=[];for(let j=0;j<=16;j++){const a=j*TAU/16;pts.push(local([x+.08*Math.cos(a),y+.123*Math.sin(a),.015]));}
+          stroke3(pts,'#edc369',max(.85,w/700),-.012);
+        }
+      }
+    }
+  }
+  function solveJoint(a,b,first,second,pole){
+    const delta=sub(b,a),len=max(.001,Math.hypot(...delta)),axis=mul(delta,1/len);
+    const reach=min(len,first+second-.001),along=clamp((first*first-second*second+reach*reach)/(2*reach),0,first);
+    const perpendicular=norm(sub(pole,mul(axis,dot(pole,axis))));
+    return add(a,add(mul(axis,len>=first+second?len*first/(first+second):along),mul(perpendicular,Math.sqrt(max(0,first*first-along*along)))));
+  }
+  // Poses are sampled on a contact-relative clock. The far plaque gets a longer approach.
+  const restHip=[-1.12,.86,.05], rearHome=[-1.58,.124,-.13], leadHome=[-.70,.124,.19];
+  const impactAngle=-.22, impactYaw=.095, edgeU=.75;
+  const bladePoint=u=>[.036+1.73*u,.125*u*u,0];
+  const orient=(q,angle,yaw)=>ry(rz(q,angle),yaw);
+  const impactOffset=orient(bladePoint(edgeU),impactAngle,impactYaw);
+  const impactGrip=sub([poles[0],tagY,tagZ],impactOffset);
+  const guardAtHit=[.16,impactGrip[1]-.75,impactGrip[2]-.22];
+  const cutClock=elapsed=>{
+    const hit=hitTimes[selected];
+    return elapsed<hit ? -.56*(1-elapsed/hit) : max(0,elapsed-hit-HOLD);
+  };
+
+  // Column tracks share the same cubic evaluator. Monotone tangents carry velocity
+  // across passing poses and flatten only where a channel really reverses direction.
+  const frames=[
+    // time, pelvis height / depth, grip offset XYZ, blade pitch / yaw, lean / turn
+    [-.56,.86,.05, -.18,.62,.43, 2.08,.35, -.055,.27],
+    [-.40,.74,.06, -.22,.66,.45, 2.22,.38, -.10,.16],
+    [-.21,.70,.075,-.26,.81,.48, 2.53,.37, -.14,.10],
+    [-.13,.72,.085,-.22,.91,.51, 2.46,.29, -.07,.22],
+    [-.058,.744,.17,-.033,1.00,.59, 1.13,-.28, .09,.47],
+    [0,.75,.22, ...guardAtHit, impactAngle,impactYaw, .17,.64],
+    [.112,.73,.19, .29,.62,.53, -.88,.42, .21,.85],
+    [.21,.74,.15, .29,.56,.47, -.97,.51, .20,.87],
+    [.36,.78,.10, .21,.60,.52, -.70,.36, .15,.74],
+    [.50,.74,.09, .055,.68,.55, .19,-.83, .06,.58],
+    [.64,.77,.07, -.09,.65,.48, 1.42,-.18, -.015,.38],
+    [RECOVER,.86,.05, -.18,.62,.43, 2.08,.35, -.055,.27]
+  ];
+  function tangent(i,j){
+    if(!i||i===frames.length-1)return 0;
+    const prev=frames[i-1],cur=frames[i],next=frames[i+1];
+    const a=(cur[j]-prev[j])/(cur[0]-prev[0]),b=(next[j]-cur[j])/(next[0]-cur[0]);
+    return a*b>0 ? 2*a*b/(a+b) : 0;
+  }
+  const slopes=frames.map((row,i)=>row.map((_,j)=>tangent(i,j)));
+  function tracks(time){
+    let i=0;
+    while(i<frames.length-2&&time>frames[i+1][0])i++;
+    const a=frames[i],b=frames[i+1],span=b[0]-a[0],u=clamp((time-a[0])/span),v=1-u;
+    return a.slice(1).map((value,k)=>mix(value,b[k+1],smooth(u))+
+      span*u*v*(v*slopes[i][k+1]-u*slopes[i+1][k+1]));
+  }
+  // Each interval moves just one foot. Both soles stay grounded through contact.
+  const rearSteps=[[-.56,-.39,.66],[-.17,-.035,.34],[.41,.64,-1]];
+  const leadSteps=[[-.39,-.17,1],[.23,.41,-.66],[.64,RECOVER,-.34]];
+  function stepFoot(home,steps,time,distance){
+    let travel=0,lift=0;
+    for(const [from,to,part] of steps){
+      const u=clamp((time-from)/(to-from));
+      travel+=part*smooth(u);
+      lift+=Math.min(.165,.20*Math.abs(part*distance))*16*u*u*(1-u)*(1-u);
+    }
+    return [home[0]+travel*distance,home[1]+lift,home[2]];
+  }
+  function pose(elapsed){
+    const time=mode==='cut'?cutClock(elapsed):-.56;
+    const [height,depth,gx,gy,gz,angle,yaw,lean,turn]=tracks(time);
+    const distance=poles[selected]-impactOffset[0]-guardAtHit[0]-restHip[0];
+    const rear=stepFoot(rearHome,rearSteps,time,distance),lead=stepFoot(leadHome,leadSteps,time,distance);
+    // Carry the torso through each footfall without restarting its velocity.
+    const weight=smooth(clamp((time+.56)/.525))-smooth(clamp((time-.23)/(RECOVER-.23)));
+    const hip=[restHip[0]+weight*distance,height,depth];
+    return {hip,rear,lead,guard:add(hip,[gx,gy,gz]),angle,yaw,lean,turn};
+  }
+  const swordPoint=(p,q)=>add(p.guard,orient(q,p.angle,p.yaw));
+  const white='#fbfaf5',linen='#eeeeef',dim='#d6dce3',ink='#303447',band='#cf3a3a';
+  function shinFoot(hip,foot,front){
+    const bend=front?[.45,.14,.65]:[-.65,.21,.5];
+    const knee=solveJoint(hip,foot,.45,.47,bend);
+    const mid=lerp(hip,knee,.68),shin=lerp(knee,foot,.55);
+    tube(hip,mid,.212,.234,white,9,.86);tube(mid,knee,.234,.189,linen,9,.88);
+    ellipsoid(knee,[.183,.169,.139],linen,10,5);
+    tube(knee,shin,.167,.152,linen,9);tube(shin,foot,.147,.114,ink,9,.88);
+    tube(lerp(shin,foot,.84),foot,.120,.126,'#41475b',8);
+    ellipsoid(add(foot,[front?.055:-.018,-.025,.091]),[.143,.105,.194],white,10,6);
+    ellipsoid(add(foot,[front?.078:-.02,-.078,.097]),[.141,.044,.192],'#bfc8ce',10,5);
+  }
+  function rigArm(shoulder,hand,near) {
+    const elbow=solveJoint(shoulder,hand,.405,.405,near?[.15,-.93,.63]:[-.38,-.33,-.85]);
+    const mid=lerp(shoulder,elbow,.84),cuff=lerp(elbow,hand,.27),glove=lerp(elbow,hand,.81);
+    tube(shoulder,mid,.179,.164,near?white:linen,9,.91);
+    ellipsoid(mid,[.161,.133,.138],near?white:linen,10,5);
+    tube(mid,cuff,.161,.127,near?white:linen,8,.93);
+    tube(cuff,glove,.131,.082,ink,9,.91);
+    tube(lerp(cuff,glove,.08),lerp(cuff,glove,.14),.133,.132,'#4a5064',9,.94);
+    tube(glove,hand,.084,.083,white,8);
+    ellipsoid(hand,[.104,.087,.083],white,11,6);
+    ellipsoid(add(hand,[.022,.043,.052]),[.055,.044,.050],linen,8,5);
+  }
+  function ninja(t,elapsed) {
+    const p=pose(elapsed),breath=quiet.matches||mode==='cut'?0:.012*Math.sin(t*2.3);
+    const hip=add(p.hip,[0,breath,0]);
+    const body=q=>add(hip,rz(ry(q,p.turn),-p.lean));
+    const headOrigin=body([.016,.981,.014]);
+    const head=q=>add(headOrigin,rz(ry(q,p.turn*.75),-p.lean*.54));
+    shinFoot(body([-.18,-.03,-.06]),p.rear,false);shinFoot(body([.19,-.03,.075]),p.lead,true);
+    // The gi is assembled from expanding rings to preserve the broad shoulder and gathered waist.
+    tube(body([0,.02,0]),body([0,.45,0]),.268,.33,white,12,.78);
+    tube(body([0,.44,0]),body([0,.73,0]),.33,.312,white,12,.77);
+    ellipsoid([0,.655,0],[.317,.171,.223],white,12,6,body);
+    const panel=(pts,c)=>face(pts.map(body),c,null,false,-.085);
+    panel([[-.17,.761,.196],[.16,.751,.196],[.022,.429,.276]],ink);
+    panel([[-.217,.751,.176],[-.133,.769,.234],[.162,.30,.245],[.105,.23,.274]],'#d2d7df');
+    panel([[.197,.761,.201],[.117,.763,.240],[-.172,.30,.251],[-.098,.24,.277]],'#f9f8ee');
+    stroke3([body([.120,.748,.242]),body([-.117,.263,.274])],'#bac1cb',max(.8,w/900),-.102);
+    let detail=queue.length;
+    tube(body([0,.124,0]),body([0,.250,0]),.294,.315,ink,14,.92);
+    ellipsoid([.147,.177,.234],[.081,.063,.067],'#36384b',9,5,body);
+    panel([[.14,.17,.264],[.204,.163,.257],[.238,-.035,.218],[.174,.005,.244]],'#343749');
+    liftDetail(detail,.058);
+    // A sheath is anchored to the belt, behind the limbs.
+    tube(body([-.23,.12,-.08]),body([-.54,-.46,-.12]),.056,.047,'#323746',9);
+    tube(body([-.52,-.426,-.114]),body([-.54,-.46,-.12]),.051,.050,'#676868',8);
+    // Oversized faceted white hood and a rounded face opening.
+    ellipsoid([0,.134,0],[.538,.567,.443],white,16,10,head);
+    const faceDepth=(x,y=.16)=>.443*Math.sqrt(max(.04,1-(x/.538)**2-((y-.134)/.567)**2))+.022;
+    const skin=[];
+    for(let row=0;row<=3;row++){
+      const ring=[];for(let i=0;i<=12;i++){
+        const u=(i-6)/6,xx=u*(row===0?.385:row===3?.402:.438),yy=mix(.03+.038*u*u,.309-.018*u*u,row/3);
+        ring.push(head([xx,yy,faceDepth(xx,yy)]));
+      }skin.push(ring);
+    }
+    detail=queue.length;
+    for(let j=0;j<3;j++)for(let i=0;i<12;i++){const a=skin[j][i],b=skin[j][i+1],c=skin[j+1][i+1],d=skin[j+1][i];face([a,b,c,d],'#f0c59c',sub(lerp(b,d,.5),head([0,.12,0])));}
+    liftDetail(detail,.046);detail=queue.length;
+    for(const sign of [-1,1]){
+      const x=sign*.168+.016,z=faceDepth(x);
+      ellipsoid([x,.147,z+.008],[.046,.069,.020],'#262634',11,6,head);
+      ellipsoid([x-.011,.170,z+.028],[.009,.012,.009],'#f7e4c6',8,4,head);
+      const inner=x-sign*.078,outer=x+sign*.109;
+      const brow=[[inner,.223,faceDepth(inner,.223)+.020],[outer,.289,faceDepth(outer,.289)+.020],[outer+sign*.01,.245,faceDepth(outer,.245)+.020],[inner+sign*.002,.181,faceDepth(inner,.181)+.021]];
+      face(brow.map(head),'#292a34',null,false,-.012);
+    }
+    liftDetail(detail,.11);detail=queue.length;
+    // A curved cloth mask overlaps the cheeks and draws down into the collar.
+    const maskRows=[];
+    for(let row=0;row<=3;row++){
+      const pts=[];
+      for(let j=0;j<=10;j++){
+        const u=(j-5)/5,xx=u*.455,yy=mix(.018+.043*Math.exp(-u*u*9)+.055*u**4,-.295+.117*u*u,row/3);
+        const zz=faceDepth(xx,yy)+.02+.014*Math.cos(u*3)*(1-row/3);
+        pts.push(head([xx,yy,zz]));
+      }maskRows.push(pts);
+    }
+    for(let iy=0;iy<3;iy++)for(let x=0;x<10;x++){
+      const a=maskRows[iy][x],b=maskRows[iy][x+1],c=maskRows[iy+1][x+1],d=maskRows[iy+1][x];face([a,d,c,b],iy===2?'#e7e8ee':white,sub(lerp(b,d,.5),head([0,.08,0])));
+    }
+    liftDetail(detail,.085);detail=queue.length;
+    // A 3D red headband follows the curvature of the forehead, with two rippling tails.
+    const bandRows=[];
+    for(const yy of [.29,.414]){
+      const ring=[];for(let j=0;j<20;j++){const a=j*TAU/20;ring.push(head([.529*Math.cos(a),yy+.018*Math.cos(a),(.460-(yy-.29)*.27)*Math.sin(a)]));}bandRows.push(ring);
+    }
+    for(let j=0;j<20;j++){const k=(j+1)%20,A=bandRows[0][j],B=bandRows[0][k],C=bandRows[1][k],D=bandRows[1][j];face([A,B,C,D],band,sub(lerp(B,D,.5),head([0,.351,0])));}
+    liftDetail(detail,.16);
+    ellipsoid([.437,.345,-.18],[.093,.077,.089],'#ac3132',9,5,head);
+    for(let ribbon=0;ribbon<2;ribbon++){
+      let prev;
+      for(let j=0;j<=8;j++){
+        const u=j/8,phase=(quiet.matches?0:t*3.2)+u*4.7+ribbon*2.1;
+        const xx=.43+u*(ribbon?.55:.68),yy=.35+u*(ribbon?-.128:.194)+.064*Math.sin(phase)*u;
+        const row=[[xx,yy+.047-.013*u,-.18-.11*u],[xx,yy-.046+.008*u,-.159-.11*u]].map(head);
+        if(prev)face([prev[0],row[0],row[1],prev[1]],ribbon?'#c03736':'#d8403a',null,false);
+        prev=row;
+      }
+    }
+    const swordLocal=q=>add(swordPoint(p,q),[0,breath,0]);
+    const frontHand=swordLocal([-.055,0,.005]),secondGrip=swordLocal([-.222,0,.005]);
+    rigArm(body([-.273,.64,.02]),frontHand,false);
+    rigArm(body([.24,.665,.10]),secondGrip,true);
+    styleKatana(swordLocal,t);
+  }
+  function impactEffects(elapsed){
+    if(mode!=='cut')return;
+    const hit=hitTimes[selected],age=elapsed-hit;
+    // Render a short history of the very same blade geometry used for the mesh.
+    if(!quiet.matches&&age>-.12&&age<.18){
+      const tint=tier===3?'123,204,217':tier===4?'255,162,65':tier===10?'115,233,167':'255,250,210';
+      let previous;
+      for(let i=0;i<=7;i++){
+        const sample=pose(elapsed-(1-i/7)*.052);
+        const strip=[swordPoint(sample,bladePoint(.48)),swordPoint(sample,bladePoint(1))];
+        if(previous)face([previous[0],strip[0],strip[1],previous[1]],
+          'rgba('+tint+','+.19*(i/7)*(1-clamp((age-.09)/.09))+')',null,false,-.006);
+        previous=strip;
+      }
+    }
+    if(age<0||age>.76)return;
+    const time=max(0,age-HOLD),center=[poles[selected],tagY,tagZ+.025];
+    if(age<.085){
+      for(let i=0;i<6;i++){const a=i*TAU/6+.17,sz=.10*(1-age/.085);
+        stroke3([add(center,[Math.cos(a)*.025,Math.sin(a)*.025,.04]),add(center,[Math.cos(a)*(.025+sz),Math.sin(a)*(.025+sz),.04])],'#fff1c5',1.5,-.04);}
+    }
+    for(let i=0;i<17;i++){
+      const r=rng(532+i*198),spread=r(),origin=add(center,[(r()-.5)*.48,(r()-.5)*.035,-r()*.05]);
+      const c=add(origin,[(r()-.22)*time*2.36,(.55+r()*2.1)*time-4.55*time*time,(r()-.30)*time*.78]);
+      const angle=r()*TAU+time*(r()*15-7),sz=.014+r()*.031;
+      face([[0,sz*1.7,0],[-sz,-sz,0],[sz*.6,-sz*.4,0]].map(pt=>add(c,rz(pt,angle))),spread>.4?'#dcc38a':'#eff1af',null,false,-.025);
+    }
+  }
+  function characterShadow(g,p){
+    shadow(g,p.hip[0]+.19,p.hip[2]-.34,.59,.30,'rgba(98,88,61,.21)');
+    for(const foot of [p.rear,p.lead])shadow(g,foot[0]+.045,foot[2]+.08,.19,.14,'rgba(89,77,56,.22)');
+    const s=p.hip[0];const pts=[[s-.37,.02,.03],[s+.09,.02,-.14],[s+.56,.02,-.68],[s+.88,.02,-.79],[s+.91,.02,-.96],[s+.64,.02,-1.08],[s+.40,.02,-.98],[s+.27,.02,-.72],[s-.07,.02,-.38]];
+    flat(g,pts.map(project),'rgba(107,98,63,.17)');
+  }
+  function render(now){
+    frame=0;if(!w||!h)return;
+    const t=now/1000,elapsed=max(0,(now-start)/1000);
+    ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,w,h);ctx.drawImage(backdrop,0,0,w,h);
+    for(const x of poles)shadow(ctx,x+.23,-.25,.43,.29,'rgba(103,100,54,.22)');
+    characterShadow(ctx,pose(elapsed));
+    queue=[];targets(elapsed);ninja(quiet.matches?0:t,elapsed);impactEffects(elapsed);paint(ctx);
+    if(mode==='cut'&&onContact&&elapsed>=hitTimes[selected]){
+      const emit=onContact;onContact=null;emit();
+    }
+    if(mode==='fail'&&elapsed<.28){
+      ctx.fillStyle='rgba(157,42,33,'+.075*(1-elapsed/.28)+')';ctx.fillRect(0,0,w,h);
+    }
+    if(visible&&!document.hidden&&(!quiet.matches||(mode==='cut'&&elapsed<hitTimes[selected]+HOLD+RECOVER)||(mode==='fail'&&elapsed<.3)))request();
+  }
+  function request(){if(!frame)frame=requestAnimationFrame(render);}
+  function resize(){
+    const box=canvas.getBoundingClientRect();if(!box.width||!box.height)return;
+    const ratio=min(window.devicePixelRatio||1,1.75);
+    if(w===box.width&&h===box.height&&ratio===dpr)return;
+    w=box.width;h=box.height;dpr=ratio;focal=min(w*1.39,h*1.91);
+    canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);landscape();request();
+  }
+  function indexAt(event){
+    if(mode!=='ready'||choices.length!==2)return -1;
+    const box=canvas.getBoundingClientRect(),x=event.clientX-box.left,y=event.clientY-box.top;
+    for(let i=0;i<hitPolys.length;i++){
+      const pts=hitPolys[i];if(!pts)continue;
+      let crosses=false;
+      for(let k=0,j=pts.length-1;k<pts.length;j=k++){
+        const a=pts[k],b=pts[j];
+        if((a[1]>y)!==(b[1]>y)&&x<(b[0]-a[0])*(y-a[1])/(b[1]-a[1])+a[0])crosses=!crosses;
+      }if(crosses)return i;
+    }
+    return -1;
+  }
+  canvas.addEventListener('pointermove',e=>{const i=indexAt(e);if(hover!==i){hover=i;canvas.style.cursor=i<0?'default':'pointer';request();}});
+  canvas.addEventListener('pointerleave',()=>{hover=-1;canvas.style.cursor='default';request();});
+  canvas.addEventListener('click',e=>{const answer=indexAt(e);if(answer>=0)window.dispatchEvent(new CustomEvent('dojo-answer',{detail:answer}));});
+  function begin(next,index=0,contact=null){onContact=contact;mode=next;start=performance.now();selected=index===1?1:0;hover=-1;canvas.style.cursor='default';request();}
+  window.DojoScene={setChoices,cut(i,contact){begin('cut',i,contact);return Math.ceil((hitTimes[selected]+HOLD+RECOVER)*1000)+80;},fail:i=>begin('fail',i),reset:()=>begin('ready'),setKatana(value){tier=clamp(Math.trunc(Number(value))||0,0,10);request();}};
+  new ResizeObserver(resize).observe(canvas);
+  if('IntersectionObserver' in window)new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible)request();}).observe(canvas);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)request();});
+  quiet.addEventListener?.('change',request);resize();
+})();
+
+</script>
+<script>
+(() => {
+  'use strict';
+  const el = id => document.getElementById(id);
+  const buttons = [el('choice1'), el('choice2')];
+  const levels = [...document.querySelectorAll('[data-level]')];
+  const data = window.QUESTIONS;
+  const stages=['N5','N4','N3'];
+  const blades=[
+    ['기본','#b5c6c3','#f9fff4','#839ca1'],['빨간색','#9b2633','#ff6861','#ffc19e'],
+    ['검은색','#101920','#515961','#171a23'],['무지개','#f36b9a','#ffe873','#71ecff'],
+    ['화염','#ff5b23','#ffe380','#fd402c'],['번개','#ffa836','#ffffb6','#ffe842'],
+    ['서리','#78c6e6','#edffff','#89a9ff'],['오로라','#65eaa7','#93fff3','#c093ff'],
+    ['별빛','#4f549d','#dbdfff','#83a3de'],['일식','#25211f','#fff19a','#b97931'],
+    ['용염','#3bdeb0','#fff0a1','#ffaa47']
+  ];
+  const bank=new Map(stages.flatMap(l=>data[l].map(q=>[l+':'+q.id,{...q,level:l}])));
+  const key='dojo-sunrise-v1';
+  let saved={active:'N5',runs:{},mistakes:[],best:0,sound:false};
+  try{Object.assign(saved,JSON.parse(localStorage.getItem(key)||'{}'));}catch{}
+  if(!stages.includes(saved.active))saved.active='N5';
+  if(!saved.runs||typeof saved.runs!=='object')saved.runs={};
+  if(!Array.isArray(saved.mistakes))saved.mistakes=[];
+  saved.mistakes=[...new Set(saved.mistakes.filter(id=>bank.has(id)))];
+  try{saved.best=Math.max(Number(saved.best)||0,Number(JSON.parse(localStorage.getItem('bamboo-best-v1')||'{}').campaign)||0);}catch{}
+  let audio,timer,review=null,choices=[],state='ready',current=null,sound=saved.sound;
+  const persist=()=>{try{localStorage.setItem(key,JSON.stringify(saved));}catch{}};
+  function shuffle(list) {
+    const a = [...list];
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+  function playSound(won) {
+    if (!sound) return;
+    try {
+      audio ||= new (window.AudioContext || window.webkitAudioContext)();
+      audio.resume().catch(() => {});
+      const t = audio.currentTime;
+      if(won){
+        const frames=Math.round(audio.sampleRate*.1),buffer=audio.createBuffer(1,frames,audio.sampleRate);
+        const samples=buffer.getChannelData(0);for(let i=0;i<frames;i++)samples[i]=(Math.random()*2-1)*Math.exp(-5*i/frames);
+        const hit=audio.createBufferSource(),filter=audio.createBiquadFilter(),volume=audio.createGain();
+        hit.buffer=buffer;filter.type='bandpass';filter.frequency.value=1480;filter.Q.value=.7;volume.gain.value=.27;
+        hit.connect(filter).connect(volume).connect(audio.destination);hit.start(t);
+      }
+      const osc = audio.createOscillator(), gain = audio.createGain();
+      osc.type = won ? 'triangle' : 'sine';
+      osc.frequency.setValueAtTime(won ? 620 : 160, t);
+      osc.frequency.exponentialRampToValueAtTime(won ? 110 : 65, t + 0.19);
+      gain.gain.setValueAtTime(.14, t); gain.gain.exponentialRampToValueAtTime(.001, t+.24);
+      osc.connect(gain).connect(audio.destination);osc.start(t);osc.stop(t+.25);
+    } catch {}
+  }
+  function newRun(start) {
+    const order=stages.slice(stages.indexOf(start)).flatMap(l=>shuffle(data[l].map(q=>l+':'+q.id)));
+    if(start==='N5'){const n=order.indexOf('N5:4');order.unshift(order.splice(n,1)[0]);}
+    return {order,pos:0,pending:null,recent:null,wrong:null};
+  }
+  function run(){return saved.runs[saved.active];}
+  function readings(q) {
+    return '음독  '+(q.on || '—')+'     ·     훈독  '+(q.kun || '—');
+  }
+  function validRun(r,l){
+    if(!r||!Array.isArray(r.order)||!Number.isInteger(r.pos)||r.pos<0||r.pos>r.order.length)return false;
+    const expected=stages.slice(stages.indexOf(l)).flatMap(l=>data[l].map(q=>l+':'+q.id));
+    return r.order.length===expected.length && new Set(r.order).size===expected.length && r.order.every((id,i)=>bank.has(id)&&id.split(':')[0]===expected[i].split(':')[0]);
+  }
+  function getRun(l){if(!validRun(saved.runs[l],l))saved.runs[l]=newRun(l);}
+  function hud(){
+    const r=run(), tier=Math.min(10,Math.floor(r.pos/10));
+    saved.best=Math.max(saved.best,r.pos);
+    el('score').textContent=String(r.pos).padStart(2,'0');el('record').textContent='최고 기록 '+saved.best;
+    el('weapon').textContent=blades[tier][0]+' 카타나';window.DojoScene?.setKatana(tier);
+    el('mistakesCount').textContent=saved.mistakes.length;
+    levels.forEach(b=>{b.setAttribute('aria-pressed',String(!review&&b.dataset.level===saved.active));});
+    el('exitReview').hidden=!review;
+    const recent=bank.get(r.recent);
+    el('lastNote').hidden=!recent;
+    if(recent){
+      el('noteName').textContent=recent.kanji+' · '+recent.meaning;
+      el('noteWord').textContent=recent.kanji+'  '+recent.meaning;el('noteRead').textContent=readings(recent);
+      el('noteJp').textContent=recent.jp;el('noteKana').textContent=recent.kana;el('noteKo').textContent=recent.ko;
+    }
+
+  }
+  function panes(name){
+    ['question','feedback','end'].forEach(id=>el(id).hidden=id!==name);
+    el('status').textContent='';
+  }
+  function showQuestion(){
+    const r=run(); const id=review?review.order[review.pos]:r.order[r.pos];const q=bank.get(id);
+    current=q;state='question';panes('question');hud();window.DojoScene?.reset();
+    const n=review?review.pos+1:r.order.slice(0,r.pos+1).filter(k=>k.startsWith(q.level+':')).length;
+    const count=review?review.order.length:data[q.level].length;
+    el('phase').textContent=(review?'오답 복습 · ':'수련 · ')+q.level;
+    el('progress').textContent=String(n).padStart(2,'0')+' / '+count;
+    el('bar').style.width=100*n/count+'%';el('ko').textContent=q.ko;
+    const jp=el('jp');jp.replaceChildren();
+    q.jp.split(q.kanji).forEach((text,i)=>{if(i){const b=document.createElement('span');b.className='blank';b.textContent='?';b.setAttribute('aria-label','빈칸');jp.append(b);}jp.append(document.createTextNode(text));});
+    choices=!review&&r.pos===0&&id==='N5:4'?[q.kanji,q.other]:shuffle([q.kanji,q.other]);
+    buttons.forEach((b,i)=>{b.disabled=false;b.classList.remove('correct');b.querySelector('b').textContent=choices[i];b.setAttribute('aria-label',(i+1)+'번 '+choices[i]);});
+    window.DojoScene?.setChoices(choices);
+    if(!review&&r.wrong===id)showError(q);
+  }
+  function showError(q){
+    state='wrong';panes('feedback');el('right').textContent=q.kanji;el('rightMeaning').textContent=q.meaning;
+    el('wrong').textContent=q.other;el('wrongMeaning').textContent=q.otherMeaning;
+    el('answerRead').textContent=readings(q);el('answerSentence').textContent=q.jp;el('answerKana').textContent=q.kana;
+    el('status').textContent=review?'읽기를 확인하고 다시 도전하세요.':'현재 문제와 검을 저장했어요. 여기서 다시 도전하세요.';
+    el('feedbackTitle').focus({preventScroll:true});
+  }
+  function endScreen(title,copy,action){
+    current=null;state='end';panes('end');hud();window.DojoScene?.reset();window.DojoScene?.setChoices([]);
+    if(review){
+      el('phase').textContent='오답 복습';el('progress').textContent=review.pos+' / '+review.order.length;
+      el('bar').style.width=(review.order.length?'100%':'0%');
+    }
+    el('endTitle').textContent=title;el('endCopy').textContent=copy;el('endAction').textContent=action;
+    el('endTitle').focus({preventScroll:true});
+  }
+  function showReward(){
+    const r=run(),p=r.pending;
+    state='reward';const modal=el('milestone'); const [name,a,b,c]=blades[Math.floor(r.pos/10)];
+    el('rewardKicker').textContent='누적 '+r.pos+'문제 정답';
+    el('rewardTitle').textContent=p.up?name+' 카타나를 해금했습니다':p.level+' 스테이지 돌파';
+    el('rewardCopy').textContent=p.clear?(p.next?p.level+' 수련 완료! 다음은 '+p.next+'입니다.':p.level+'까지 수련을 마쳤습니다.'):'이제 '+name+' 카타나로 대나무를 벨 수 있어요.';
+    el('bladeArt').toggleAttribute('hidden',!p.up);
+    ['colorA','colorB','colorC'].forEach((id,i)=>el(id).setAttribute('stop-color',[a,b,c][i]));
+    el('continue').textContent=p.clear?(p.next?p.next+' 스테이지 시작':'최종 결과 보기'):'수련 계속하기';
+    if(!modal.open)modal.showModal();el('continue').focus({preventScroll:true});
+  }
+  function refresh(){
+    hud();
+    if(review){
+      if(review.pos>=review.order.length)endScreen(review.order.length?'오답 복습 완료':'복습할 오답이 없습니다',review.order.length?'틀렸던 '+review.order.length+'문제를 다시 맞혔어요.':'수련 중 틀린 문제가 여기에 모입니다.','수련으로 돌아가기');
+      else showQuestion();return;
+    }
+    const r=run();
+    if(r.pending){showReward();return;}
+    if(r.pos===r.order.length){
+      el('phase').textContent='수련 완료 · N3';el('progress').textContent=r.pos+' / '+r.order.length;el('bar').style.width='100%';
+      endScreen('수련을 완수했습니다',saved.active+'에서 시작해 '+r.pos+'문제를 모두 해결했어요.','새 수련 시작');return;
+    }
+    showQuestion();
+  }
+  function answer(i){
+    if(state!=='question'||(i!==0&&i!==1))return;
+    const q=current,id=q.level+':'+q.id, r=run(),ok=choices[i]===q.kanji;
+    buttons.forEach(b=>b.disabled=true);
+    if(!ok){
+      if(!saved.mistakes.includes(id))saved.mistakes.push(id);
+      if(!review)r.wrong=id;
+      window.DojoScene?.fail(i);playSound(false);hud();persist();showError(q);return;
+    }
+    state='cut';buttons[i].classList.add('correct');
+    const duration=window.DojoScene?.cut(i,()=>playSound(true))??1480;
+    el('jp').textContent=q.jp;el('status').textContent='정답 '+q.kanji+' · '+readings(q);
+    if(review){
+      review.pos++;saved.mistakes=saved.mistakes.filter(k=>k!==id);
+    }else{
+      r.pos++;r.wrong=null;r.recent=id;
+      const next=bank.get(r.order[r.pos])?.level;
+      const clear=next!==q.level,up=r.pos%10===0;
+      if(clear||up)r.pending={up,clear,next:next||'',level:q.level};
+    }
+    saved.best=Math.max(saved.best,r.pos);persist();
+    el('score').textContent=String(r.pos).padStart(2,'0');el('record').textContent='최고 기록 '+saved.best;
+    timer=setTimeout(refresh,duration);
+  }
+  function stopTimers(){clearTimeout(timer);}
+  function switchGrade(l){
+    if(state==='cut'||state==='reward')return;
+    stopTimers();review=null;saved.active=l;getRun(l);persist();refresh();
+  }
+  function returnToRun(){if(state==='cut')return;review=null;refresh();}
+  function beginReview(){
+    if(state==='cut'||state==='reward'||review)return;
+    review={order:shuffle(saved.mistakes),pos:0};refresh();
+  }
+  function proceed(){
+    if(state!=='reward')return;
+    el('milestone').close();run().pending=null;persist();refresh();
+  }
+  el('continue').addEventListener('click',proceed);
+  el('milestone').addEventListener('cancel',e=>{e.preventDefault();proceed();});
+  el('notebook').addEventListener('click',beginReview);el('exitReview').addEventListener('click',returnToRun);
+  el('retry').addEventListener('click',()=>{if(!review)run().wrong=null;persist();showQuestion();buttons[0].focus({preventScroll:true});});
+  el('endAction').addEventListener('click',()=>{if(review)returnToRun();else{saved.runs[saved.active]=newRun(saved.active);persist();refresh();}});
+  levels.forEach(b=>b.addEventListener('click',()=>switchGrade(b.dataset.level)));
+  buttons.forEach((b,i)=>b.addEventListener('click',()=>answer(i)));
+  function soundUI(){el('sound').textContent=sound?'효과음 켜짐':'효과음 꺼짐';el('sound').setAttribute('aria-pressed',String(sound));}
+  el('sound').addEventListener('click',()=>{sound=!sound;saved.sound=sound;persist();soundUI();if(sound)playSound(true);});
+  window.addEventListener('dojo-answer',e=>answer(e.detail));
+  window.addEventListener('keydown',e=>{if(!e.repeat&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&state==='question'&&['1','2'].includes(e.key)){e.preventDefault();answer(Number(e.key)-1);}});
+  getRun(saved.active);soundUI();persist();refresh();
+})();
+
+</script>
+</body></html>

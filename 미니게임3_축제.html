@@ -1,0 +1,3078 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<meta name="theme-color" content="#1A233A" />
+<meta name="description" content="JLPT N5/N4/N3 한자를 여름 축제 노점 미니게임으로 배우는 KANJI FESTIVAL" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPGRlZnM+CiAgICA8cmFkaWFsR3JhZGllbnQgaWQ9ImJnIiBjeD0iLjM1IiBjeT0iLjMiIHI9Ii44Ij4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjRkY5QTVFIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjQzYzRDFDIi8+CiAgICA8L3JhZGlhbEdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iIzFBMjMzQSIvPgogIDxlbGxpcHNlIGN4PSIzMiIgY3k9IjMzIiByeD0iMjEiIHJ5PSIyMyIgZmlsbD0idXJsKCNiZykiLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNGRkUzQjAiIHN0cm9rZS13aWR0aD0iMS42IiBvcGFjaXR5PSIuNTUiPgogICAgPGVsbGlwc2UgY3g9IjMyIiBjeT0iMzMiIHJ4PSIyMSIgcnk9IjIzIi8+CiAgICA8cGF0aCBkPSJNMTIgMjRxMjAgNiA0MCAwTTExIDMzcTIxIDYgNDIgME0xMiA0MnEyMCA2IDQwIDAiLz4KICA8L2c+CiAgPHJlY3QgeD0iMTkiIHk9IjE0IiB3aWR0aD0iMjYiIGhlaWdodD0iNSIgcng9IjIuNSIgZmlsbD0iIzhFMkUxNCIvPgogIDxyZWN0IHg9IjE5IiB5PSI0NyIgd2lkdGg9IjI2IiBoZWlnaHQ9IjUiIHJ4PSIyLjUiIGZpbGw9IiM4RTJFMTQiLz4KICA8dGV4dCB4PSIzMiIgeT0iNDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjEiIGZvbnQtd2VpZ2h0PSI5MDAiCiAgICAgICAgZmlsbD0iI0ZGRjZFNiIgZm9udC1mYW1pbHk9IidIaXJhZ2lubyBNYXJ1IEdvdGhpYyBQcm9OJywnTm90byBTYW5zIEpQJyxzYW5zLXNlcmlmIj7mvKI8L3RleHQ+Cjwvc3ZnPgo=" />
+<link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPGRlZnM+CiAgICA8cmFkaWFsR3JhZGllbnQgaWQ9ImJnIiBjeD0iLjM1IiBjeT0iLjMiIHI9Ii44Ij4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjRkY5QTVFIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjQzYzRDFDIi8+CiAgICA8L3JhZGlhbEdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iIzFBMjMzQSIvPgogIDxlbGxpcHNlIGN4PSIzMiIgY3k9IjMzIiByeD0iMjEiIHJ5PSIyMyIgZmlsbD0idXJsKCNiZykiLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNGRkUzQjAiIHN0cm9rZS13aWR0aD0iMS42IiBvcGFjaXR5PSIuNTUiPgogICAgPGVsbGlwc2UgY3g9IjMyIiBjeT0iMzMiIHJ4PSIyMSIgcnk9IjIzIi8+CiAgICA8cGF0aCBkPSJNMTIgMjRxMjAgNiA0MCAwTTExIDMzcTIxIDYgNDIgME0xMiA0MnEyMCA2IDQwIDAiLz4KICA8L2c+CiAgPHJlY3QgeD0iMTkiIHk9IjE0IiB3aWR0aD0iMjYiIGhlaWdodD0iNSIgcng9IjIuNSIgZmlsbD0iIzhFMkUxNCIvPgogIDxyZWN0IHg9IjE5IiB5PSI0NyIgd2lkdGg9IjI2IiBoZWlnaHQ9IjUiIHJ4PSIyLjUiIGZpbGw9IiM4RTJFMTQiLz4KICA8dGV4dCB4PSIzMiIgeT0iNDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjEiIGZvbnQtd2VpZ2h0PSI5MDAiCiAgICAgICAgZmlsbD0iI0ZGRjZFNiIgZm9udC1mYW1pbHk9IidIaXJhZ2lubyBNYXJ1IEdvdGhpYyBQcm9OJywnTm90byBTYW5zIEpQJyxzYW5zLXNlcmlmIj7mvKI8L3RleHQ+Cjwvc3ZnPgo=" />
+<title>KANJI FESTIVAL 漢字祭り</title>
+<style>
+/* ============================================================
+   KANJI FESTIVAL — 夏祭り 테마 스타일
+   palette: cream #FFF8EB / navy #1A233A / sakura #FF8FA3 / festa #FF6B35
+   ============================================================ */
+:root{
+  --cream:#FFF8EB;
+  --cream-2:#F6EBDA;
+  --navy:#1A233A;
+  --navy-2:#232F4D;
+  --navy-3:#2E3C5E;
+  --sakura:#FF8FA3;
+  --sakura-d:#E86F86;
+  --festa:#FF6B35;
+  --festa-d:#E4551F;
+  --gold:#FFC970;
+  --mint:#6BC5D2;
+  --leaf:#7FC98A;
+  --ok:#5FC98A;
+  --ng:#F0605E;
+  --shadow:0 6px 0 rgba(0,0,0,.10), 0 10px 24px rgba(18,26,46,.18);
+  --r-lg:26px;
+  --r-md:20px;
+  --r-sm:14px;
+  --safe-b:env(safe-area-inset-bottom, 0px);
+  --safe-t:env(safe-area-inset-top, 0px);
+  --font: "Hiragino Maru Gothic ProN","BIZ UDPGothic",'Apple SD Gothic Neo','Malgun Gothic',"Noto Sans JP","Noto Sans KR",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{ box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+html,body{ margin:0; padding:0; height:100%; overflow:hidden; }
+body{
+  font-family:var(--font);
+  background:#0E1424;
+  color:var(--navy);
+  -webkit-font-smoothing:antialiased;
+  user-select:none;
+}
+button{ font-family:inherit; border:none; background:none; cursor:pointer; color:inherit; padding:0; }
+
+/* ================== 앱 프레임 ================== */
+.app{
+  position:relative;
+  width:100%; max-width:430px;
+  height:100dvh; min-height:600px;
+  margin:0 auto;
+  display:flex; flex-direction:column;
+  overflow:hidden;
+  background:var(--navy);
+  isolation:isolate;
+}
+@media (min-width:520px){
+  body{ display:flex; align-items:center; justify-content:center; background:radial-gradient(circle at 50% 20%,#1c2a48,#0b1120 70%); }
+  .app{ height:min(924px,100dvh); border-radius:34px; box-shadow:0 24px 70px rgba(0,0,0,.6), 0 0 0 10px #10182B, 0 0 0 12px #26324d; }
+}
+
+/* ================== 배경 ================== */
+.bg-layer{ position:absolute; inset:0; z-index:0; overflow:hidden; pointer-events:none; }
+.bg-sky{
+  position:absolute; inset:0;
+  background:
+    radial-gradient(120% 70% at 50% 100%, #3A3050 0%, rgba(58,48,80,0) 60%),
+    radial-gradient(90% 60% at 80% 10%, #2A3A63 0%, rgba(42,58,99,0) 65%),
+    linear-gradient(175deg,#0B1022 0%, #17203A 38%, #2A2440 72%, #3B2B42 100%);
+}
+.bg-moon{
+  position:absolute; top:6%; right:8%; width:46px; height:46px; border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,#FFF4D6,#FFDFA0);
+  box-shadow:0 0 30px 8px rgba(255,225,160,.28);
+  opacity:.85;
+  animation:moonGlow 7s ease-in-out infinite;
+}
+@keyframes moonGlow{ 50%{ transform:scale(1.06); box-shadow:0 0 46px 16px rgba(255,225,160,.45);} }
+.bg-fireworks{ position:absolute; inset:0; width:100%; height:100%; }
+
+.bg-lanterns{ position:absolute; top:0; left:0; right:0; height:120px; }
+.lantern-string{
+  position:absolute; top:0; left:-4%; width:108%; height:64px;
+  border-bottom:2px solid rgba(255,180,120,.35);
+  border-radius:0 0 50% 50%/0 0 100% 100%;
+}
+.lantern{
+  position:absolute; top:16px; width:26px; height:34px; border-radius:50%/44%;
+  background:linear-gradient(180deg,#FF9A5E,#F0542E 60%,#C63D1C);
+  box-shadow:0 0 18px rgba(255,120,60,.55), inset 0 0 8px rgba(255,235,190,.55);
+  animation:lanternSwing 4.2s ease-in-out infinite;
+  transform-origin:50% -16px;
+}
+.lantern::before,.lantern::after{
+  content:''; position:absolute; left:50%; transform:translateX(-50%);
+  width:12px; height:3px; border-radius:2px; background:#8E2E14;
+}
+.lantern::before{ top:-3px; } .lantern::after{ bottom:-3px; }
+.lantern i{ position:absolute; top:6px; left:0; right:0; height:1.5px; background:rgba(255,220,160,.5); box-shadow:0 4px 0 rgba(255,220,160,.45),0 8px 0 rgba(255,220,160,.4),0 12px 0 rgba(255,220,160,.35),0 16px 0 rgba(255,220,160,.3); }
+@keyframes lanternSwing{ 0%,100%{ transform:rotate(-5deg);} 50%{ transform:rotate(5deg);} }
+
+.bg-stalls{
+  position:absolute; left:0; right:0; bottom:0; height:190px; opacity:.55;
+  background:
+    radial-gradient(60px 30px at 12% 100%, #F2A15C 0%, rgba(242,161,92,0) 70%),
+    radial-gradient(70px 34px at 42% 100%, #E8794B 0%, rgba(232,121,75,0) 70%),
+    radial-gradient(60px 28px at 72% 100%, #F2B45C 0%, rgba(242,180,92,0) 70%),
+    linear-gradient(180deg, rgba(14,20,36,0) 0%, rgba(14,20,36,.9) 60%);
+}
+
+/* ================== 헤더 ================== */
+.hdr{
+  position:relative; z-index:5;
+  padding:calc(var(--safe-t) + 8px) 12px 8px;
+  display:flex; align-items:center; gap:8px;
+  background:linear-gradient(180deg, rgba(14,20,36,.92), rgba(14,20,36,.35) 75%, transparent);
+}
+.hdr-left{ flex:0 0 auto; }
+.logo{ display:flex; flex-direction:column; line-height:1; }
+.logo-jp{
+  font-size:19px; font-weight:900; letter-spacing:.06em;
+  background:linear-gradient(180deg,#FFE9A8,#FFB05C);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+  text-shadow:0 2px 8px rgba(255,150,80,.35);
+}
+.logo-en{ font-size:7.5px; letter-spacing:.16em; color:#FFD9B0; opacity:.85; margin-top:2px; font-weight:700; }
+.hdr-mid{ flex:1 1 auto; }
+.lv-row{ display:flex; align-items:center; gap:6px; }
+.lv-badge{
+  font-size:10px; font-weight:800; color:#2A1A08;
+  background:linear-gradient(180deg,#FFE1A0,#FFC062);
+  padding:3px 7px; border-radius:9px; white-space:nowrap;
+  box-shadow:0 2px 0 #C9963F;
+}
+.exp-track{
+  flex:2 1 40px; height:8px; border-radius:6px;
+  background:rgba(255,255,255,.14); overflow:hidden;
+  box-shadow:inset 0 1px 3px rgba(0,0,0,.4);
+  min-width:34px;
+}
+.exp-fill{
+  height:100%; width:0%; border-radius:6px;
+  background:linear-gradient(90deg,#FF8FA3,#FFC970);
+  transition:width .5s cubic-bezier(.34,1.4,.64,1);
+}
+.coin-badge{
+  display:inline-flex; align-items:center; gap:3px;
+  font-size:11px; font-weight:800; color:#3A2408;
+  background:linear-gradient(180deg,#FFF0C8,#FFD789);
+  padding:3px 8px; border-radius:10px; box-shadow:0 2px 0 #C9A25F;
+  min-width:46px; justify-content:center;
+}
+.coin-ico{ font-size:10px; }
+.hdr-right{ display:flex; gap:6px; flex:0 0 auto; }
+.icon-btn{
+  width:34px; height:34px; border-radius:12px;
+  display:grid; place-items:center; font-size:15px;
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.18);
+  backdrop-filter:blur(8px);
+  transition:transform .12s, background .2s;
+}
+.icon-btn:active{ transform:scale(.9); background:rgba(255,255,255,.22); }
+.icon-btn.small{ width:32px; height:32px; font-size:14px; }
+
+/* ================== 화면 스택 ================== */
+.stage{ position:relative; z-index:4; flex:1 1 auto; overflow:hidden; }
+.screen{
+  position:absolute; inset:0; overflow-y:auto; overflow-x:hidden;
+  padding:0 14px calc(74px + var(--safe-b));
+  opacity:0; pointer-events:none; transform:translateY(14px) scale(.99);
+  transition:opacity .3s ease, transform .34s cubic-bezier(.22,1,.36,1);
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:none;
+}
+.screen::-webkit-scrollbar{ display:none; }
+.screen.is-active{ opacity:1; pointer-events:auto; transform:none; }
+.screen.no-pad{ padding-bottom:calc(8px + var(--safe-b)); }
+
+/* ================== 홈 ================== */
+.home-head{ text-align:center; padding:6px 4px 10px; }
+.home-eyebrow{ margin:0 0 4px; font-size:10px; letter-spacing:.22em; color:var(--gold); opacity:.9; font-weight:700; }
+.home-title{ margin:0; font-size:19px; font-weight:900; color:#FFF6E6; letter-spacing:-.01em; text-shadow:0 2px 12px rgba(255,140,90,.35); }
+.home-desc{ margin:5px 0 0; font-size:11.5px; color:#CBB9CE; line-height:1.5; }
+
+/* 급수 선택 */
+.level-picker{
+  position:relative; display:flex; gap:6px; padding:6px; margin:10px 0 14px;
+  background:rgba(255,255,255,.09); border:1px solid rgba(255,255,255,.14);
+  border-radius:18px; backdrop-filter:blur(10px);
+}
+.lv-btn{
+  position:relative; z-index:2; flex:1; display:flex; flex-direction:column; align-items:center; gap:2px;
+  padding:7px 0 6px; border-radius:13px; transition:transform .15s;
+}
+.lv-btn:active{ transform:scale(.96); }
+.lv-btn-top{ font-size:14px; font-weight:900; color:#C9BCE0; letter-spacing:.03em; transition:color .2s; }
+.lv-btn-sub{ font-size:8.5px; color:#9C93B8; font-weight:700; transition:color .2s; }
+.lv-btn.is-on .lv-btn-top{ color:#2A1408; }
+.lv-btn.is-on .lv-btn-sub{ color:#5A3A18; }
+.lv-indicator{
+  position:absolute; z-index:1; top:6px; bottom:6px; border-radius:13px;
+  background:linear-gradient(180deg,#FFC08A,#FF8B52);
+  box-shadow:0 3px 0 rgba(0,0,0,.18), 0 0 20px rgba(255,130,70,.4);
+  transition:left .32s cubic-bezier(.34,1.3,.64,1), width .32s cubic-bezier(.34,1.3,.64,1);
+}
+
+/* 노점 카드 */
+.stalls{ display:flex; flex-direction:column; gap:11px; }
+.stall-card{
+  position:relative; display:flex; align-items:center; gap:11px;
+  padding:10px 12px; border-radius:var(--r-md);
+  background:linear-gradient(160deg,#FFF8EB,#FDEEDB);
+  box-shadow:var(--shadow);
+  transition:transform .14s;
+  overflow:hidden;
+}
+.stall-card::after{
+  content:''; position:absolute; inset:0; border-radius:var(--r-md);
+  border:2px solid rgba(255,255,255,.7); pointer-events:none;
+}
+.stall-card:active{ transform:scale(.975) translateY(1px); }
+.stall-art{ flex:0 0 74px; height:62px; display:grid; place-items:center; position:relative; }
+
+/* 금붕어 수조 아이콘 */
+.art-goldfish .tank{
+  width:66px; height:56px; border-radius:50%/46%;
+  background:linear-gradient(180deg,#8FD3E8,#4FA8CC 60%,#2E7FA8);
+  border:4px solid #B9834E; box-shadow:inset 0 -6px 10px rgba(0,40,70,.35), 0 3px 0 rgba(0,0,0,.15);
+  position:relative; overflow:hidden;
+}
+.tank-water{ position:absolute; inset:0; background:repeating-linear-gradient(115deg,rgba(255,255,255,.22) 0 3px,transparent 3px 11px); animation:waterFlow 3.6s linear infinite; }
+@keyframes waterFlow{ to{ background-position:44px 0; } }
+.fish{ position:absolute; font-size:11px; font-weight:900; color:#fff; text-shadow:0 1px 2px rgba(0,0,0,.4); }
+.fish::after{ content:''; position:absolute; right:-6px; top:50%; width:7px; height:9px; transform:translateY(-50%); background:radial-gradient(circle,#FF7B57,#E8452A); clip-path:polygon(0 50%,100% 0,100% 100%); }
+.fish.f1{ left:9px; top:12px; animation:swim1 4s ease-in-out infinite; }
+.fish.f2{ left:34px; top:32px; animation:swim2 5.2s ease-in-out infinite; }
+.fish.f3{ left:20px; top:40px; animation:swim1 4.8s ease-in-out infinite reverse; }
+@keyframes swim1{ 0%,100%{ transform:translate(0,0);} 50%{ transform:translate(9px,-5px);} }
+@keyframes swim2{ 0%,100%{ transform:translate(0,0);} 50%{ transform:translate(-8px,4px);} }
+
+/* 요요 아이콘 */
+.art-yoyo{ display:flex; align-items:center; justify-content:center; gap:2px; }
+.art-yoyo .yy{
+  width:30px; height:30px; border-radius:50%; display:grid; place-items:center;
+  font-size:12px; font-weight:900; color:#fff; text-shadow:0 1px 2px rgba(0,0,0,.3);
+  animation:bob 2.6s ease-in-out infinite; box-shadow:inset -3px -3px 8px rgba(0,0,0,.18), inset 3px 3px 8px rgba(255,255,255,.5);
+}
+.yy1{ background:radial-gradient(circle at 34% 30%,#FFB3C6,#FF7A9C); }
+.yy2{ background:radial-gradient(circle at 34% 30%,#9FE1FF,#4FA8E8); animation-delay:.3s; }
+.yy3{ background:radial-gradient(circle at 34% 30%,#FFE79B,#FFC44D); animation-delay:.6s; color:#6B4400 !important; text-shadow:none !important; }
+@keyframes bob{ 0%,100%{ transform:translateY(0) rotate(-4deg);} 50%{ transform:translateY(-5px) rotate(4deg);} }
+
+/* 풍선 아이콘 */
+.art-balloon{ display:flex; align-items:flex-end; justify-content:center; gap:3px; }
+.art-balloon .bl{
+  width:27px; height:32px; border-radius:50% 50% 46% 46%; display:grid; place-items:center;
+  font-size:12px; font-weight:900; color:#fff;
+  position:relative; animation:balloonFloat 3.4s ease-in-out infinite;
+  box-shadow:inset -3px -4px 9px rgba(0,0,0,.16), inset 4px 4px 9px rgba(255,255,255,.45);
+}
+.bl::after{ content:''; position:absolute; bottom:-7px; left:50%; width:1.5px; height:8px; background:rgba(120,80,40,.5); }
+.bn1{ background:radial-gradient(circle at 32% 28%,#FF9DAF,#F2607C); }
+.bn2{ background:radial-gradient(circle at 32% 28%,#9BEBC0,#43BE83); animation-delay:.4s; }
+.bn3{ background:radial-gradient(circle at 32% 28%,#B9B2FF,#7A6BE8); animation-delay:.8s; }
+@keyframes balloonFloat{ 0%,100%{ transform:translateY(0) rotate(-3deg);} 50%{ transform:translateY(-6px) rotate(3deg);} }
+
+.stall-info{ flex:1 1 auto; display:flex; flex-direction:column; gap:1px; min-width:0; }
+.stall-jp{ font-size:9.5px; color:var(--festa); font-weight:800; letter-spacing:.08em; }
+.stall-ko{ font-size:14.5px; font-weight:900; color:var(--navy); letter-spacing:-.02em; }
+.stall-rule{ font-size:9.5px; color:#8B7A6A; font-weight:700; }
+.stall-best{
+  position:absolute; top:8px; right:10px;
+  font-size:8.5px; font-weight:800; color:#fff;
+  background:var(--navy-3); padding:2px 7px; border-radius:8px;
+}
+
+/* 마스코트 */
+.mascot-zone{ position:relative; display:flex; align-items:flex-end; gap:6px; padding:14px 2px 4px; min-height:96px; }
+.bubble{
+  position:relative; flex:1 1 auto;
+  background:var(--cream); color:var(--navy);
+  font-size:11px; line-height:1.55; font-weight:700;
+  padding:10px 12px; border-radius:16px 16px 16px 4px;
+  box-shadow:var(--shadow);
+  animation:bubblePop .4s cubic-bezier(.34,1.5,.64,1);
+}
+.bubble::after{
+  content:''; position:absolute; left:-6px; bottom:6px;
+  width:12px; height:12px; background:var(--cream); transform:rotate(45deg); border-radius:2px;
+}
+@keyframes bubblePop{ from{ transform:scale(.9) translateY(6px); opacity:0; } }
+.mascot{ flex:0 0 78px; height:92px; display:grid; place-items:end center; animation:foxIdle 3s ease-in-out infinite; }
+.mascot svg{ width:100%; height:100%; display:block; filter:drop-shadow(0 6px 10px rgba(0,0,0,.35)); }
+@keyframes foxIdle{ 0%,100%{ transform:translateY(0) rotate(-1deg);} 50%{ transform:translateY(-4px) rotate(1deg);} }
+.foot-mascot{ flex:0 0 44px; height:48px; }
+.foot-mascot svg{ width:100%; height:100%; }
+
+/* ================== 게임 화면 ================== */
+#screen-game{ padding:0 12px calc(6px + var(--safe-b)); display:flex; flex-direction:column; }
+#screen-game.is-active{ display:flex; }
+.game-top{ display:flex; align-items:center; gap:8px; padding:4px 0 8px; }
+.hud{ flex:1 1 auto; display:flex; gap:6px; }
+.hud-item{
+  flex:1; display:flex; flex-direction:column; align-items:center; gap:0;
+  background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.14);
+  border-radius:12px; padding:4px 0 3px; backdrop-filter:blur(8px);
+}
+.hud-k{ font-size:8px; color:#B9AFD0; font-weight:700; letter-spacing:.05em; }
+.hud-v{ font-size:15px; font-weight:900; color:#FFF3DD; line-height:1.1; }
+.hud-v.hot{ color:#FFC470; }
+.timer-ring{ display:none; }
+
+.quest-card{
+  position:relative; display:flex; flex-direction:column; align-items:center;
+  padding:9px 12px 10px; margin-bottom:9px;
+  background:linear-gradient(165deg,#FFF8EB,#FBE9D3);
+  border-radius:var(--r-md);
+  box-shadow:0 5px 0 rgba(0,0,0,.12), 0 10px 22px rgba(0,0,0,.25);
+  border:2px solid rgba(255,255,255,.75);
+}
+.quest-card::before{
+  content:''; position:absolute; inset:-2px; border-radius:var(--r-md); pointer-events:none;
+  background:linear-gradient(120deg,rgba(255,143,163,.35),transparent 40%,rgba(255,201,112,.35));
+  z-index:-1;
+}
+.quest-label{ font-size:9.5px; font-weight:800; color:var(--festa); letter-spacing:.1em; }
+.quest-main{ font-size:40px; font-weight:900; color:var(--navy); line-height:1.06; letter-spacing:.02em; }
+.quest-main.meaning{ font-size:22px; letter-spacing:-.01em; }
+.quest-hint{ font-size:10px; color:#8B7A6A; font-weight:700; }
+
+.playfield{
+  position:relative; flex:1 1 auto; min-height:0;
+  border-radius:20px; overflow:hidden;
+  background:linear-gradient(180deg,#152038,#0E1729);
+  border:1px solid rgba(255,255,255,.1);
+  box-shadow:inset 0 0 40px rgba(0,0,0,.5);
+  /* 게임 필드에서 스크롤/핀치 제스처가 터치를 가로채지 않도록 */
+  touch-action:none;
+}
+
+/* 금붕어 수조 */
+.pond{
+  position:absolute; inset:8px;
+  border-radius:50%/42%;
+  background:
+    radial-gradient(110% 80% at 50% 0%, rgba(160,230,255,.28), transparent 60%),
+    linear-gradient(180deg,#3E9BC4,#1F6B93 55%,#123F5C);
+  border:9px solid #B9834E;
+  box-shadow:inset 0 -18px 30px rgba(0,20,40,.55), inset 0 14px 26px rgba(180,240,255,.22), 0 8px 0 rgba(0,0,0,.22);
+  overflow:hidden;
+}
+.pond::after{
+  content:''; position:absolute; inset:0;
+  background:repeating-linear-gradient(105deg,rgba(255,255,255,.10) 0 2px,transparent 2px 26px);
+  animation:pondShine 7s linear infinite;
+  /* ⚠️ ::after 는 .gfish 뒤(마지막 자식)에 그려지므로 이걸 빼면 물고기 터치가 전부 막힌다 */
+  pointer-events:none;
+}
+@keyframes pondShine{ to{ transform:translateX(26px);} }
+.pond-ripple{
+  position:absolute; border:2px solid rgba(190,240,255,.7); border-radius:50%;
+  pointer-events:none; animation:rippleOut .7s ease-out forwards;
+}
+@keyframes rippleOut{ from{ transform:scale(.2); opacity:.9;} to{ transform:scale(2.4); opacity:0;} }
+
+.gfish{
+  position:absolute; width:52px; height:52px; border-radius:50%;
+  display:grid; place-items:center;
+  font-size:23px; font-weight:900; color:#fff;
+  text-shadow:0 2px 4px rgba(0,0,0,.35);
+  background:radial-gradient(circle at 34% 30%, #FFA07A, #F2603A 70%);
+  box-shadow:inset -4px -4px 10px rgba(120,20,0,.35), inset 4px 4px 10px rgba(255,220,200,.5), 0 4px 8px rgba(0,0,0,.3);
+  border:2.5px solid rgba(255,240,220,.65);
+  transition:transform .1s;
+  will-change:transform;
+  /* 물고기 자신이 항상 터치를 받도록 (수조 오버레이에 가로채이지 않게) */
+  pointer-events:auto;
+  touch-action:none;
+  z-index:2;
+}
+.gfish.c-w{ background:radial-gradient(circle at 34% 30%,#FFFDF6,#EFE6D6 70%); color:#26314A; border-color:rgba(200,180,150,.8); }
+.gfish.c-y{ background:radial-gradient(circle at 34% 30%,#FFE79B,#F2B62E 70%); color:#5B3A00; }
+.gfish.c-k{ background:radial-gradient(circle at 34% 30%,#FFB0C4,#E85B80 70%); }
+.gfish::after{
+  content:''; position:absolute; right:-9px; top:50%; margin-top:-9px;
+  width:16px; height:18px; border-radius:50% 40% 40% 50%;
+  background:inherit; clip-path:polygon(0 50%,100% 0,100% 100%);
+  opacity:.9;
+}
+.gfish::before{
+  content:''; position:absolute; left:10px; top:9px; width:6px; height:6px; border-radius:50%;
+  background:rgba(255,255,255,.75);
+}
+.gfish:active{ transform:scale(.92); }
+.gfish.caught{ animation:caughtOut .45s ease-out forwards; pointer-events:none; }
+@keyframes caughtOut{ to{ transform:scale(.2) translateY(-30px) rotate(25deg); opacity:0; } }
+.gfish.wrong{ animation:wrongShake .4s ease; }
+@keyframes wrongShake{ 0%,100%{ transform:translateX(0);} 20%{ transform:translateX(-5px) rotate(-6deg);} 60%{ transform:translateX(5px) rotate(6deg);} }
+
+/* 요요 놀이 */
+.water-surface{
+  position:absolute; inset:0;
+  background:
+    radial-gradient(140% 50% at 50% 0%, rgba(120,200,240,.35), transparent 60%),
+    linear-gradient(180deg,#1B3A5C 0%, #14304D 40%, #0C2136 100%);
+}
+.water-surface::before{
+  content:''; position:absolute; left:0; right:0; top:0; height:100%;
+  background:repeating-linear-gradient(178deg, rgba(160,230,255,.09) 0 3px, transparent 3px 22px);
+  animation:waveMove 5s linear infinite;
+  pointer-events:none;
+}
+@keyframes waveMove{ to{ background-position:0 22px; } }
+.yoyo{
+  position:absolute; width:64px; height:64px; border-radius:50%;
+  display:grid; place-items:center;
+  font-size:26px; font-weight:900; color:#fff;
+  text-shadow:0 2px 4px rgba(0,0,0,.35);
+  box-shadow:inset -5px -5px 12px rgba(0,0,0,.16), inset 5px 5px 14px rgba(255,255,255,.55), 0 6px 14px rgba(0,0,0,.35);
+  border:2px solid rgba(255,255,255,.5);
+  transition:transform .12s;
+  will-change:transform;
+  pointer-events:auto;
+  touch-action:none;
+  z-index:2;
+}
+.yoyo::before{
+  content:''; position:absolute; top:-5px; left:50%; transform:translateX(-50%);
+  width:10px; height:8px; background:rgba(255,255,255,.75); border-radius:3px;
+}
+.yoyo.k-pink{ background:radial-gradient(circle at 34% 30%,#FFC2D2,#F7789E); }
+.yoyo.k-blue{ background:radial-gradient(circle at 34% 30%,#A8E4FF,#4C9FE0); }
+.yoyo.k-yellow{ background:radial-gradient(circle at 34% 30%,#FFEEA8,#FFC33D); color:#6B4400; }
+.yoyo.k-green{ background:radial-gradient(circle at 34% 30%,#AEEFC8,#47BE85); }
+.yoyo.k-purple{ background:radial-gradient(circle at 34% 30%,#CFC2FF,#8A73E8); }
+.yoyo:active{ transform:scale(.93); }
+.yoyo.lifted{ animation:liftUp .5s cubic-bezier(.4,0,.6,1) forwards; pointer-events:none; }
+@keyframes liftUp{ to{ transform:translateY(-120px) scale(.7) rotate(12deg); opacity:.2; } }
+.yoyo.wrong{ animation:wrongShake .4s ease; }
+.fishing-line{
+  position:absolute; width:2px; background:linear-gradient(180deg,rgba(255,255,255,.85),rgba(255,255,255,.35));
+  transform-origin:top center; pointer-events:none; z-index:5;
+}
+.hook{ position:absolute; width:14px; height:14px; border:2.5px solid #FFE6B0; border-radius:50%; border-top-color:transparent; border-left-color:transparent; transform:rotate(-20deg); z-index:6; pointer-events:none; }
+
+/* 풍선 놀이 */
+.balloon-stage{ position:absolute; inset:0; background:linear-gradient(180deg,#1C1230,#120C22); }
+.balloon-stage::before{
+  content:''; position:absolute; top:0; left:0; right:0; height:40%;
+  background:radial-gradient(60% 100% at 50% 0%, rgba(255,170,110,.18), transparent 70%);
+  pointer-events:none;
+}
+.balloon{
+  position:absolute; width:66px; height:78px; border-radius:50% 50% 46% 46%;
+  display:grid; place-items:center;
+  font-size:27px; font-weight:900; color:#fff;
+  text-shadow:0 2px 5px rgba(0,0,0,.35);
+  box-shadow:inset -6px -8px 16px rgba(0,0,0,.18), inset 7px 7px 16px rgba(255,255,255,.45), 0 8px 18px rgba(0,0,0,.35);
+  transition:transform .1s;
+  will-change:transform;
+  pointer-events:auto;
+  touch-action:none;
+  z-index:2;
+}
+.balloon::after{
+  content:''; position:absolute; bottom:-13px; left:50%; transform:translateX(-50%);
+  width:2px; height:14px; background:rgba(255,235,200,.45);
+}
+.balloon::before{
+  content:''; position:absolute; bottom:-9px; left:50%; transform:translateX(-50%) rotate(45deg);
+  width:8px; height:8px; background:inherit; border-radius:2px; opacity:.9;
+}
+.balloon.k1{ background:radial-gradient(circle at 32% 26%,#FFB3C6,#E8506F); }
+.balloon.k2{ background:radial-gradient(circle at 32% 26%,#A8E4FF,#3D8FD6); }
+.balloon.k3{ background:radial-gradient(circle at 32% 26%,#FFEEA8,#F0B429); color:#5B3A00; }
+.balloon.k4{ background:radial-gradient(circle at 32% 26%,#B0F0CC,#3FB57C); }
+.balloon.k5{ background:radial-gradient(circle at 32% 26%,#D6C8FF,#7E66E0); }
+.balloon:active{ transform:scale(.94); }
+.balloon.popped{ animation:popOut .28s ease-out forwards; pointer-events:none; }
+@keyframes popOut{ 40%{ transform:scale(1.24); } to{ transform:scale(.1); opacity:0; } }
+.balloon.wrong{ animation:wrongShake .4s ease; }
+
+/* 파티클 & 플래시 */
+.fx-layer{ position:absolute; inset:0; pointer-events:none; z-index:20; overflow:hidden; }
+.spark{
+  position:absolute; width:9px; height:9px; border-radius:2px; pointer-events:none;
+  animation:sparkFly .75s ease-out forwards;
+}
+@keyframes sparkFly{
+  from{ transform:translate(0,0) scale(1) rotate(0); opacity:1; }
+  to{ transform:translate(var(--dx),var(--dy)) scale(.2) rotate(var(--rot)); opacity:0; }
+}
+.float-txt{
+  position:absolute; font-size:19px; font-weight:900; pointer-events:none;
+  text-shadow:0 2px 6px rgba(0,0,0,.45); animation:floatUp .85s ease-out forwards;
+  white-space:nowrap;
+}
+@keyframes floatUp{ from{ transform:translate(-50%,0) scale(.7); opacity:0; } 25%{ transform:translate(-50%,-14px) scale(1.1); opacity:1; } to{ transform:translate(-50%,-58px) scale(1); opacity:0; } }
+.combo-flash{
+  position:absolute; top:36%; left:0; right:0; text-align:center;
+  font-size:30px; font-weight:900; color:#FFD176; pointer-events:none; z-index:25; opacity:0;
+  text-shadow:0 0 22px rgba(255,160,60,.9), 0 4px 10px rgba(0,0,0,.5);
+  letter-spacing:.02em;
+}
+.combo-flash.on{ animation:comboPop .7s ease-out; }
+@keyframes comboPop{ 0%{ opacity:0; transform:scale(.5) rotate(-8deg);} 30%{ opacity:1; transform:scale(1.18) rotate(3deg);} 70%{ opacity:1; transform:scale(1);} 100%{ opacity:0; transform:scale(1.1) translateY(-20px);} }
+
+.game-foot{ display:flex; align-items:center; gap:8px; padding:7px 2px 0; }
+.foot-msg{
+  flex:1 1 auto; font-size:10.5px; font-weight:700; color:#E7D9C6;
+  background:rgba(255,255,255,.09); border:1px solid rgba(255,255,255,.12);
+  padding:7px 11px; border-radius:12px; line-height:1.4;
+  min-height:30px; display:flex; align-items:center;
+}
+
+/* ================== 결과 ================== */
+#screen-result{ padding-top:4px; }
+.result-card{
+  background:linear-gradient(170deg,#FFF8EB,#FDEDD9);
+  border-radius:var(--r-lg); padding:16px 14px 18px;
+  box-shadow:0 10px 0 rgba(0,0,0,.12), 0 20px 40px rgba(0,0,0,.35);
+  border:2px solid rgba(255,255,255,.8);
+  text-align:center; margin-bottom:12px;
+}
+.result-mascot{ width:76px; height:82px; margin:0 auto 2px; }
+.result-mascot svg{ width:100%; height:100%; }
+.result-title{ margin:0; font-size:19px; font-weight:900; color:var(--navy); }
+.result-sub{ margin:2px 0 8px; font-size:10.5px; color:#94806C; font-weight:700; }
+.score-big{ font-size:46px; font-weight:900; color:var(--festa); line-height:1; letter-spacing:-.03em; }
+.score-big small{ font-size:15px; margin-left:3px; color:#B78968; }
+.best-line{ font-size:10px; color:#A08A74; font-weight:800; margin-top:2px; }
+.best-line.new{ color:var(--sakura-d); animation:pulse 1s ease infinite; }
+@keyframes pulse{ 50%{ transform:scale(1.06); } }
+
+.res-stats{ display:flex; gap:6px; margin:11px 0 9px; }
+.res-stat{ flex:1; background:#fff; border-radius:13px; padding:6px 0 5px; box-shadow:0 3px 0 rgba(0,0,0,.07); }
+.rs-k{ display:block; font-size:8.5px; color:#9C8A78; font-weight:800; }
+.rs-v{ display:block; font-size:16px; font-weight:900; color:var(--navy); }
+.res-stat.ok .rs-v{ color:#2E9E6B; } .res-stat.ng .rs-v{ color:#DA4C49; } .res-stat.cb .rs-v{ color:#D98C15; }
+
+.rewards{ display:flex; gap:8px; }
+.reward{
+  flex:1; display:flex; flex-direction:column; align-items:center; gap:0;
+  background:linear-gradient(160deg,#FFF3D0,#FFE3A8); border-radius:13px; padding:7px 0 5px;
+  box-shadow:0 3px 0 rgba(200,150,60,.3);
+}
+.rw-ico{ font-size:14px; }
+.reward span:nth-child(2){ font-size:14px; font-weight:900; color:#8A5A0A; }
+.reward small{ font-size:8px; color:#A5813C; font-weight:800; }
+
+.review{ margin-top:13px; text-align:left; }
+.review-title{ font-size:11.5px; font-weight:900; color:var(--navy); margin:0 0 7px; display:flex; flex-direction:column; gap:1px; }
+.review-title small{ font-size:8.5px; color:#A08A74; font-weight:700; }
+.review-list{ display:flex; flex-direction:column; gap:6px; max-height:210px; overflow-y:auto; }
+.review-empty{ font-size:10.5px; color:#7FA080; font-weight:800; text-align:center; padding:10px; background:#EAF7EE; border-radius:11px; }
+
+.rv-item{ background:#fff; border-radius:12px; overflow:hidden; box-shadow:0 2px 0 rgba(0,0,0,.06); }
+.rv-head{ display:flex; align-items:center; gap:8px; padding:8px 10px; width:100%; text-align:left; }
+.rv-kanji{ font-size:22px; font-weight:900; color:var(--navy); line-height:1; width:28px; }
+.rv-mean{ flex:1; font-size:11px; font-weight:800; color:#6A5A4A; }
+.rv-toggle{ font-size:12px; color:#B0A090; transition:transform .25s; }
+.rv-item.open .rv-toggle{ transform:rotate(180deg); }
+.rv-detail{ max-height:0; overflow:hidden; transition:max-height .32s ease; background:#FFFBF2; }
+.rv-item.open .rv-detail{ max-height:420px; }
+.rv-detail-in{ padding:0 11px 11px; display:flex; flex-direction:column; gap:5px; }
+.rv-row{ display:flex; gap:7px; font-size:10px; line-height:1.55; }
+.rv-row .k{ flex:0 0 46px; font-weight:900; color:var(--festa); }
+.rv-row .v{ flex:1; color:#4E4438; font-weight:700; }
+.rv-row.tip .v{ background:#FFF1DE; border-radius:8px; padding:5px 8px; color:#8A5A20; }
+.rv-row.conf .v{ color:#B0512A; }
+
+.result-actions{ display:flex; gap:8px; margin-top:14px; }
+
+/* ================== 공통 버튼 ================== */
+.btn{
+  flex:1; padding:12px 10px; border-radius:15px; font-size:13px; font-weight:900;
+  transition:transform .12s, box-shadow .12s; letter-spacing:-.01em;
+}
+.btn:active{ transform:translateY(2px); }
+.btn-primary{ background:linear-gradient(180deg,#FF9A6A,#FF6B35); color:#fff; box-shadow:0 4px 0 #C8441A; text-shadow:0 1px 2px rgba(0,0,0,.2); }
+.btn-primary:active{ box-shadow:0 2px 0 #C8441A; }
+.btn-ghost{ background:#fff; color:var(--navy); box-shadow:0 4px 0 rgba(0,0,0,.1); }
+.btn-ghost:active{ box-shadow:0 2px 0 rgba(0,0,0,.1); }
+.btn-danger{ width:100%; margin-top:8px; padding:11px; border-radius:14px; font-size:11.5px; font-weight:900; }
+.ghost-danger{ background:rgba(255,255,255,.08); color:#FF9C9A; border:1px solid rgba(255,140,140,.35); }
+
+/* ================== 도감 ================== */
+.sheet-head{ text-align:center; padding:8px 4px 10px; }
+.sheet-head h2{ margin:0; font-size:18px; font-weight:900; color:#FFF6E6; }
+.sheet-head h2 small{ font-size:10px; color:var(--gold); font-weight:800; margin-left:5px; }
+.sheet-head p{ margin:4px 0 0; font-size:10.5px; color:#BFAEC2; font-weight:700; }
+
+.dex-tabs{ display:flex; gap:6px; margin-bottom:8px; }
+.dex-tab{
+  flex:1; padding:8px 0; border-radius:12px; font-size:12px; font-weight:900;
+  background:rgba(255,255,255,.1); color:#BEB2D4;
+  border:1px solid rgba(255,255,255,.12); transition:.2s;
+}
+.dex-tab.is-on{ background:linear-gradient(180deg,#FFC08A,#FF8B52); color:#3A1A08; border-color:transparent; box-shadow:0 3px 0 rgba(0,0,0,.18); }
+.dex-meta{ font-size:10px; color:#B0A3C6; font-weight:800; text-align:right; margin-bottom:7px; padding-right:2px; }
+
+.dex-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:8px; }
+.dex-card{
+  position:relative; background:linear-gradient(165deg,#FFF8EB,#FBE9D3);
+  border-radius:15px; padding:9px 10px 10px; text-align:left;
+  box-shadow:0 4px 0 rgba(0,0,0,.12); border:2px solid rgba(255,255,255,.7);
+  transition:transform .13s; overflow:hidden;
+}
+.dex-card:active{ transform:scale(.97); }
+.dex-card .dc-top{ display:flex; align-items:flex-start; gap:7px; }
+.dex-card .dc-kanji{ font-size:28px; font-weight:900; color:var(--navy); line-height:1; }
+.dex-card .dc-meta{ display:flex; flex-direction:column; gap:1px; flex:1; min-width:0; }
+.dc-read{ font-size:8.5px; color:#8B7A6A; font-weight:800; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.dc-mean{ font-size:10px; color:var(--festa); font-weight:900; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.dc-flag{
+  position:absolute; top:0; right:0; font-size:8px; font-weight:900; color:#fff;
+  background:var(--ok); padding:2px 6px; border-radius:0 13px 0 10px;
+}
+.dc-flag.ng{ background:var(--ng); }
+.dc-star{ position:absolute; bottom:5px; right:8px; font-size:9px; opacity:.5; }
+
+/* ================== 기록 ================== */
+.rec-summary{ display:grid; grid-template-columns:repeat(2,1fr); gap:7px; margin-bottom:12px; }
+.rec-sum-item{
+  background:rgba(255,255,255,.09); border:1px solid rgba(255,255,255,.12);
+  border-radius:14px; padding:9px 0 7px; text-align:center;
+}
+.rec-sum-item span{ display:block; font-size:19px; font-weight:900; color:#FFD79A; line-height:1.1; }
+.rec-sum-item small{ font-size:8.5px; color:#B2A6C8; font-weight:800; }
+
+.rec-block{ margin-bottom:14px; }
+.rec-block h3{ margin:0 0 7px; font-size:12px; font-weight:900; color:#FFF0DA; letter-spacing:.02em; }
+.best-table{ display:flex; flex-direction:column; gap:6px; }
+.bt-row{
+  display:flex; align-items:center; gap:8px;
+  background:linear-gradient(160deg,#FFF8EB,#FBE9D3); border-radius:13px; padding:8px 11px;
+  box-shadow:0 3px 0 rgba(0,0,0,.1);
+}
+.bt-lv{ font-size:11px; font-weight:900; color:#fff; background:var(--navy-3); border-radius:8px; padding:2px 8px; }
+.bt-game{ flex:1; font-size:11px; font-weight:900; color:var(--navy); }
+.bt-score{ font-size:15px; font-weight:900; color:var(--festa); }
+.bt-score small{ font-size:8px; color:#A08A74; }
+
+.badge-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:7px; }
+.badge{
+  aspect-ratio:1/1.08; border-radius:14px; display:flex; flex-direction:column;
+  align-items:center; justify-content:center; gap:1px; text-align:center; padding:4px;
+  background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.1);
+  opacity:.35; filter:grayscale(1); transition:.25s;
+}
+.badge.got{ opacity:1; filter:none; background:linear-gradient(165deg,#FFF3D0,#FFD98C); border-color:rgba(255,255,255,.8); box-shadow:0 3px 0 rgba(180,130,50,.4); }
+.badge-ico{ font-size:17px; line-height:1; }
+.badge-name{ font-size:7px; font-weight:900; color:#8A5A0A; line-height:1.15; }
+.badge:not(.got) .badge-name{ color:#B0A3C6; }
+
+.wrong-list{ display:flex; flex-direction:column; gap:6px; max-height:220px; overflow-y:auto; }
+
+/* ================== 하단 내비 ================== */
+.nav{
+  position:relative; z-index:6;
+  display:flex; gap:6px; padding:7px 12px calc(7px + var(--safe-b));
+  background:linear-gradient(180deg, rgba(14,20,36,.6), rgba(10,15,28,.98) 45%);
+  border-top:1px solid rgba(255,255,255,.08);
+}
+.nav-btn{
+  flex:1; display:flex; flex-direction:column; align-items:center; gap:2px;
+  padding:6px 0 4px; border-radius:14px; font-size:9.5px; font-weight:800; color:#A79BC0;
+  transition:.2s;
+}
+.nav-ico{ font-size:16px; line-height:1; filter:grayscale(.5); transition:.2s; }
+.nav-btn:active{ background:rgba(255,255,255,.08); }
+.nav-btn.is-on{ color:#FFD79A; background:rgba(255,180,110,.14); }
+.nav-btn.is-on .nav-ico{ filter:none; transform:translateY(-1px) scale(1.1); }
+
+/* ================== 모달 ================== */
+.modal-back{
+  position:absolute; inset:0; z-index:60;
+  background:rgba(8,12,22,.72); backdrop-filter:blur(6px);
+  display:flex; align-items:center; justify-content:center; padding:20px 16px;
+  animation:fadeIn .22s ease;
+}
+.modal-back[hidden]{ display:none; }
+@keyframes fadeIn{ from{ opacity:0; } }
+.modal{
+  position:relative; width:100%; max-width:360px; max-height:76dvh;
+  background:linear-gradient(170deg,#FFF8EB,#FBEBDA);
+  border-radius:24px; padding:18px 16px;
+  box-shadow:0 14px 44px rgba(0,0,0,.5); border:2px solid rgba(255,255,255,.8);
+  overflow-y:auto; animation:modalUp .3s cubic-bezier(.22,1.3,.5,1);
+}
+@keyframes modalUp{ from{ transform:translateY(24px) scale(.94); opacity:0; } }
+.modal-close{
+  position:absolute; top:10px; right:10px; width:28px; height:28px; border-radius:50%;
+  background:rgba(0,0,0,.07); display:grid; place-items:center; font-size:12px; color:#7A6A58;
+}
+.modal-body h2{ margin:0 0 3px; font-size:16px; font-weight:900; color:var(--navy); }
+.modal-body .m-sub{ font-size:10px; color:#A08A74; font-weight:800; margin:0 0 11px; }
+.howto-item{ display:flex; gap:9px; padding:9px; border-radius:13px; background:#fff; margin-bottom:7px; box-shadow:0 2px 0 rgba(0,0,0,.06); }
+.ht-ico{ flex:0 0 34px; height:34px; border-radius:11px; display:grid; place-items:center; font-size:17px; background:linear-gradient(160deg,#FFE7C8,#FFD08F); }
+.ht-txt{ flex:1; }
+.ht-txt h4{ margin:0 0 2px; font-size:11.5px; font-weight:900; color:var(--navy); }
+.ht-txt p{ margin:0; font-size:9.5px; line-height:1.55; color:#6A5A4A; font-weight:700; }
+.howto-note{ font-size:9.5px; line-height:1.6; color:#7A6650; font-weight:700; background:#FFF1DE; border-radius:11px; padding:9px 11px; margin-top:4px; }
+.howto-note b{ color:var(--festa); }
+
+/* 상세 카드(모달) */
+.detail-hero{ display:flex; align-items:center; gap:12px; margin-bottom:10px; }
+.detail-kanji{ font-size:52px; font-weight:900; color:var(--navy); line-height:1; }
+.detail-hero-meta{ display:flex; flex-direction:column; gap:2px; }
+.detail-hero-meta .dh-mean{ font-size:13px; font-weight:900; color:var(--festa); }
+.detail-hero-meta .dh-read{ font-size:9.5px; color:#8B7A6A; font-weight:800; line-height:1.5; }
+.d-row{ display:flex; gap:8px; font-size:10.5px; line-height:1.6; margin-bottom:5px; }
+.d-row .k{ flex:0 0 52px; font-weight:900; color:var(--festa); }
+.d-row .v{ flex:1; color:#3E3628; font-weight:700; }
+.d-ex{ background:#fff; border-radius:11px; padding:8px 10px; margin:7px 0; box-shadow:0 2px 0 rgba(0,0,0,.05); }
+.d-ex .ex-ja{ font-size:12px; font-weight:800; color:var(--navy); }
+.d-ex .ex-ko{ font-size:10px; color:#8B7A6A; font-weight:700; margin-top:2px; }
+.d-tip{ background:#FFF1DE; border-radius:11px; padding:9px 11px; font-size:10px; line-height:1.6; color:#8A5A20; font-weight:800; margin-top:7px; }
+.d-tip b{ color:var(--festa-d); }
+.d-conf{ display:inline-flex; align-items:center; gap:4px; font-size:10px; font-weight:900; color:#B0512A; background:#FFE6DC; border-radius:8px; padding:3px 8px; margin-top:6px; }
+
+/* ================== 토스트 ================== */
+.toast{
+  position:absolute; left:50%; bottom:calc(88px + var(--safe-b)); transform:translate(-50%,14px);
+  background:rgba(20,28,48,.96); color:#FFF0DC; font-size:11px; font-weight:800;
+  padding:9px 16px; border-radius:999px; opacity:0; pointer-events:none; z-index:80;
+  transition:opacity .25s, transform .25s; box-shadow:0 8px 20px rgba(0,0,0,.4);
+  border:1px solid rgba(255,255,255,.14); white-space:nowrap;
+}
+.toast.on{ opacity:1; transform:translate(-50%,0); }
+
+/* ================== 유틸 ================== */
+.hidden{ display:none !important; }
+@media (max-height:700px){
+  .home-head{ padding:2px 4px 6px; }
+  .home-title{ font-size:17px; }
+  .mascot-zone{ min-height:80px; padding-top:8px; }
+  .mascot{ height:78px; flex-basis:66px; }
+  .quest-main{ font-size:34px; }
+  .stall-art{ height:54px; flex-basis:66px; }
+}
+@media (prefers-reduced-motion:reduce){
+  *{ animation-duration:.001s !important; animation-iteration-count:1 !important; }
+}
+
+/* ================== 오늘의 한자 카드 ================== */
+.daily-card{
+  display:block; width:100%; margin-top:11px; text-align:left;
+  padding:9px 12px 10px; border-radius:var(--r-md);
+  background:linear-gradient(150deg, rgba(255,255,255,.96), rgba(255,240,222,.94));
+  box-shadow:var(--shadow); border:2px solid rgba(255,255,255,.75);
+  transition:transform .14s;
+}
+.daily-card:active{ transform:scale(.977); }
+.daily-tag{ display:block; font-size:8.5px; font-weight:900; letter-spacing:.09em; color:var(--festa); margin-bottom:5px; }
+.daily-body{ display:flex; align-items:center; gap:10px; }
+.daily-kanji{
+  flex:0 0 auto; font-size:30px; font-weight:900; color:var(--navy); line-height:1;
+  width:46px; height:46px; display:grid; place-items:center;
+  background:#FFF; border-radius:13px; box-shadow:0 3px 0 rgba(0,0,0,.08), inset 0 0 0 2px rgba(255,143,163,.25);
+}
+.daily-meta{ flex:1; display:flex; flex-direction:column; gap:1px; min-width:0; }
+.daily-read{ font-size:8.5px; font-weight:800; color:#8B7A6A; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.daily-mean{ font-size:12px; font-weight:900; color:var(--navy); }
+.daily-ex{ font-size:9px; font-weight:700; color:#A5917C; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.daily-arrow{ flex:0 0 auto; font-size:20px; color:#C9B49E; font-weight:900; }
+
+/* 게임 화면에서는 배경 등불을 흐리게 (HUD 가독성) */
+.app.in-game .bg-lanterns{ opacity:.28; }
+.app.in-game .bg-moon{ opacity:.4; }
+
+/* 결과 화면: 카드가 화면을 채우도록 */
+#screen-result{ display:flex; flex-direction:column; }
+#screen-result .result-card{ display:flex; flex-direction:column; }
+#screen-result .result-actions{ margin-top:14px; }
+/* 복습 카드는 결과 화면 전체 스크롤에 맡긴다 (내부 잘림 방지) */
+#screen-result .review-list{ max-height:none; overflow:visible; }
+
+/* 홈: 마스코트 영역이 남는 공간을 흡수 */
+#screen-home{ display:flex; flex-direction:column; }
+#screen-home .home-head,
+#screen-home .level-picker,
+#screen-home .stalls,
+#screen-home .daily-card{ flex:0 0 auto; }
+#screen-home .mascot-zone{ flex:1 1 auto; min-height:96px; align-items:flex-end; padding-bottom:6px; }
+
+</style>
+</head>
+<body>
+<div id="app" class="app">
+
+  <!-- ===== 배경: 여름 축제 밤하늘 ===== -->
+  <div class="bg-layer">
+    <div class="bg-sky"></div>
+    <canvas id="fireworks" class="bg-fireworks"></canvas>
+    <div class="bg-moon"></div>
+    <div class="bg-lanterns" id="bgLanterns"></div>
+    <div class="bg-stalls"></div>
+  </div>
+
+  <!-- ===== 상단 헤더 ===== -->
+  <header class="hdr" id="hdr">
+    <div class="hdr-left">
+      <div class="logo">
+        <span class="logo-jp">漢字</span>
+        <span class="logo-en">KANJI FESTIVAL</span>
+      </div>
+    </div>
+    <div class="hdr-mid">
+      <div class="lv-row">
+        <span class="lv-badge" id="lvBadge">Lv.1</span>
+        <div class="exp-track"><div class="exp-fill" id="expFill"></div></div>
+        <span class="coin-badge"><span class="coin-ico">🪙</span><span id="coinVal">0</span></span>
+      </div>
+    </div>
+    <div class="hdr-right">
+      <button class="icon-btn" id="btnSound" aria-label="사운드 켜기/끄기"><span id="soundIco">🔊</span></button>
+      <button class="icon-btn" id="btnHome" aria-label="홈으로"><span>🏮</span></button>
+    </div>
+  </header>
+
+  <!-- ===== 화면 스택 ===== -->
+  <main class="stage" id="stage">
+
+    <!-- ---------- 홈 ---------- -->
+    <section class="screen is-active" id="screen-home">
+      <div class="home-head">
+        <p class="home-eyebrow">夏祭り · 漢字あそび</p>
+        <h1 class="home-title">여름 축제에 어서 오세요!</h1>
+        <p class="home-desc">급수를 고르고 노점에 입장해 한자를 잡아 보세요</p>
+      </div>
+
+      <!-- 급수 선택 -->
+      <div class="level-picker" id="levelPicker" role="tablist" aria-label="JLPT 급수 선택">
+        <button class="lv-btn is-on" data-level="N5" role="tab" aria-selected="true">
+          <span class="lv-btn-top">N5</span><span class="lv-btn-sub">入門 · 50字</span>
+        </button>
+        <button class="lv-btn" data-level="N4" role="tab" aria-selected="false">
+          <span class="lv-btn-top">N4</span><span class="lv-btn-sub">初級 · 25字</span>
+        </button>
+        <button class="lv-btn" data-level="N3" role="tab" aria-selected="false">
+          <span class="lv-btn-top">N3</span><span class="lv-btn-sub">中級 · 25字</span>
+        </button>
+        <div class="lv-indicator" id="lvIndicator"></div>
+      </div>
+
+      <!-- 노점 3개 -->
+      <div class="stalls" id="stalls">
+        <button class="stall-card" data-game="goldfish">
+          <div class="stall-art art-goldfish">
+            <div class="tank">
+              <div class="tank-water"></div>
+              <span class="fish f1">人</span>
+              <span class="fish f2">入</span>
+              <span class="fish f3">大</span>
+            </div>
+          </div>
+          <div class="stall-info">
+            <span class="stall-jp">金魚すくい</span>
+            <span class="stall-ko">금붕어 잡기</span>
+            <span class="stall-rule">같은 한자 금붕어를 터치</span>
+          </div>
+          <span class="stall-best" data-best="goldfish">최고 0</span>
+        </button>
+
+        <button class="stall-card" data-game="yoyo">
+          <div class="stall-art art-yoyo">
+            <span class="yy yy1">待</span>
+            <span class="yy yy2">持</span>
+            <span class="yy yy3">侍</span>
+          </div>
+          <div class="stall-info">
+            <span class="stall-jp">ヨーヨー釣り</span>
+            <span class="stall-ko">요요 낚시</span>
+            <span class="stall-rule">뜻에 맞는 한자를 낚기</span>
+          </div>
+          <span class="stall-best" data-best="yoyo">최고 0</span>
+        </button>
+
+        <button class="stall-card" data-game="balloon">
+          <div class="stall-art art-balloon">
+            <span class="bl bn1">議</span>
+            <span class="bl bn2">儀</span>
+            <span class="bl bn3">義</span>
+          </div>
+          <div class="stall-info">
+            <span class="stall-jp">漢字風船割り</span>
+            <span class="stall-ko">한자 풍선 터뜨리기</span>
+            <span class="stall-rule">목표 한자 풍선만 터뜨리기</span>
+          </div>
+          <span class="stall-best" data-best="balloon">최고 0</span>
+        </button>
+      </div>
+
+      <!-- 오늘의 한자 -->
+      <button class="daily-card" id="dailyCard">
+        <span class="daily-tag">今日の漢字 · 오늘의 한자</span>
+        <span class="daily-body">
+          <span class="daily-kanji" id="dailyKanji">人</span>
+          <span class="daily-meta">
+            <span class="daily-read" id="dailyRead">ひと / ジン・ニン</span>
+            <span class="daily-mean" id="dailyMean">사람</span>
+            <span class="daily-ex" id="dailyEx">人がいます。</span>
+          </span>
+          <span class="daily-arrow">›</span>
+        </span>
+      </button>
+
+      <!-- 여우 마스코트 -->
+      <div class="mascot-zone" id="mascotZone">
+        <div class="bubble" id="bubble">안녕! 나는 축제를 여행하는 여우야 🦊<br />오늘은 어떤 한자를 잡아 볼까?</div>
+        <div class="mascot" id="mascot"><!-- SVG injected --></div>
+      </div>
+    </section>
+
+    <!-- ---------- 게임 플레이 ---------- -->
+    <section class="screen" id="screen-game">
+      <div class="game-top">
+        <button class="icon-btn small" id="btnQuit" aria-label="그만두기">✕</button>
+        <div class="hud">
+          <div class="hud-item"><span class="hud-k">점수</span><span class="hud-v" id="hudScore">0</span></div>
+          <div class="hud-item"><span class="hud-k">콤보</span><span class="hud-v hot" id="hudCombo">0</span></div>
+          <div class="hud-item"><span class="hud-k">시간</span><span class="hud-v" id="hudTime">30</span></div>
+        </div>
+        <div class="timer-ring" id="timerRing"></div>
+      </div>
+
+      <div class="quest-card" id="questCard">
+        <span class="quest-label" id="questLabel">목표 한자</span>
+        <div class="quest-main" id="questMain">人</div>
+        <span class="quest-hint" id="questHint">같은 한자를 찾아 터치!</span>
+      </div>
+
+      <div class="playfield" id="playfield">
+        <!-- game specific -->
+      </div>
+
+      <div class="combo-flash" id="comboFlash"></div>
+      <div class="fx-layer" id="fxLayer"></div>
+
+      <div class="game-foot">
+        <div class="foot-mascot" id="footMascot"></div>
+        <div class="foot-msg" id="footMsg">여우: 금붕어를 잘 노려봐!</div>
+      </div>
+    </section>
+
+    <!-- ---------- 결과 ---------- -->
+    <section class="screen" id="screen-result">
+      <div class="result-card">
+        <div class="result-mascot" id="resultMascot"></div>
+        <h2 class="result-title" id="resultTitle">수고했어요!</h2>
+        <p class="result-sub" id="resultSub">금붕어 잡기 · JLPT N5</p>
+
+        <div class="score-big"><span id="resScore">0</span><small>점</small></div>
+        <div class="best-line" id="resBest">최고 점수 0</div>
+
+        <div class="res-stats">
+          <div class="res-stat ok"><span class="rs-k">정답</span><span class="rs-v" id="resOk">0</span></div>
+          <div class="res-stat ng"><span class="rs-k">오답</span><span class="rs-v" id="resNg">0</span></div>
+          <div class="res-stat cb"><span class="rs-k">최고 콤보</span><span class="rs-v" id="resCombo">0</span></div>
+        </div>
+
+        <div class="rewards">
+          <div class="reward"><span class="rw-ico">🪙</span><span id="resCoin">+0</span><small>축제 코인</small></div>
+          <div class="reward"><span class="rw-ico">✨</span><span id="resExp">+0</span><small>경험치</small></div>
+        </div>
+
+        <div class="review" id="reviewWrap">
+          <h3 class="review-title">오답 복습 카드 <small>틀린 한자를 눌러 자세히 보기</small></h3>
+          <div class="review-list" id="reviewList"></div>
+        </div>
+
+        <div class="result-actions">
+          <button class="btn btn-primary" id="btnRetry">다시 플레이</button>
+          <button class="btn btn-ghost" id="btnToHome">축제 메인으로</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- 한자 도감 ---------- -->
+    <section class="screen" id="screen-dex">
+      <div class="sheet-head">
+        <h2>한자 도감 <small>漢字図鑑</small></h2>
+        <p>급수별 한자의 읽기·뜻·예문·구별 포인트를 확인하세요</p>
+      </div>
+      <div class="dex-tabs" id="dexTabs">
+        <button class="dex-tab is-on" data-level="N5">N5</button>
+        <button class="dex-tab" data-level="N4">N4</button>
+        <button class="dex-tab" data-level="N3">N3</button>
+      </div>
+      <div class="dex-meta" id="dexMeta">학습 0 / 50</div>
+      <div class="dex-grid" id="dexGrid"></div>
+    </section>
+
+    <!-- ---------- 보상 / 기록 ---------- -->
+    <section class="screen" id="screen-records">
+      <div class="sheet-head">
+        <h2>보상 · 기록 <small>記録</small></h2>
+        <p>급수별 최고 점수와 획득 뱃지를 확인하세요</p>
+      </div>
+      <div class="rec-summary">
+        <div class="rec-sum-item"><span id="recPlays">0</span><small>누적 플레이</small></div>
+        <div class="rec-sum-item"><span id="recOkTotal">0</span><small>누적 정답</small></div>
+        <div class="rec-sum-item"><span id="recCoins">0</span><small>보유 코인</small></div>
+        <div class="rec-sum-item"><span id="recBadges">0</span><small>획득 뱃지</small></div>
+      </div>
+      <div class="rec-block">
+        <h3>급수별 최고 점수</h3>
+        <div class="best-table" id="bestTable"></div>
+      </div>
+      <div class="rec-block">
+        <h3>뱃지 컬렉션</h3>
+        <div class="badge-grid" id="badgeGrid"></div>
+      </div>
+      <div class="rec-block">
+        <h3>오답 노트</h3>
+        <div class="wrong-list" id="wrongList"></div>
+      </div>
+      <button class="btn btn-danger ghost-danger" id="btnResetAll">기록 초기화</button>
+    </section>
+
+  </main>
+
+  <!-- ===== 하단 내비게이션 ===== -->
+  <nav class="nav" id="nav">
+    <button class="nav-btn" data-nav="howto"><span class="nav-ico">📖</span><span>게임 방법</span></button>
+    <button class="nav-btn" data-nav="dex"><span class="nav-ico">📚</span><span>한자 도감</span></button>
+    <button class="nav-btn" data-nav="records"><span class="nav-ico">🏆</span><span>보상/기록</span></button>
+  </nav>
+
+  <!-- ===== 모달 ===== -->
+  <div class="modal-back" id="modalBack" hidden>
+    <div class="modal" id="modal" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose" aria-label="닫기">✕</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- ===== 토스트 ===== -->
+  <div class="toast" id="toast"></div>
+
+</div>
+
+<script>
+/* ============================================================
+ * KANJI FESTIVAL — JLPT 漢字データセット
+ * 출처: P_한자.xlsx (원본 데이터 무손실 변환)
+ * N5:50字 / N4:25字 / N3:25字  총 100字
+ * fields: kanji, kun(훈독), on(음독), mean(뜻), ex(예문), exKo(해석),
+ *         conf(혼동한자), confMean(혼동한자 뜻), similar(추가 유사 한자), tip(구별 포인트)
+ * ⚠️ 이 파일은 tools_build_data.py 로 엑셀에서 자동 생성됩니다. 직접 수정 금지.
+ * ============================================================ */
+window.KANJI_DATA = {
+  N5: [
+    { kanji:'人', kun:'ひと', on:'ジン・ニン', mean:'사람', ex:'人がいます。', exKo:'사람이 있습니다.', conf:'入', confMean:'들어가다', similar:['入'], tip:'人은 사람의 옆모습, 入은 안으로 들어가는 모양' },
+    { kanji:'入', kun:'はいる・いれる', on:'ニュウ', mean:'들어가다, 넣다', ex:'部屋に入ります。', exKo:'방에 들어갑니다.', conf:'人', confMean:'사람', similar:['人'], tip:'入은 안으로 파고드는 모양' },
+    { kanji:'大', kun:'おおきい', on:'ダイ・タイ', mean:'크다', ex:'大きい犬です。', exKo:'큰 개입니다.', conf:'太', confMean:'굵다, 지나치다', similar:['犬'], tip:'大는 팔과 다리를 벌린 사람 모양' },
+    { kanji:'太', kun:'ふとい', on:'タイ', mean:'굵다, 두껍다', ex:'太い木があります。', exKo:'굵은 나무가 있습니다.', conf:'大', confMean:'크다', similar:['犬'], tip:'太에는 점이 하나 더 있음' },
+    { kanji:'犬', kun:'いぬ', on:'ケン', mean:'개', ex:'犬が走っています。', exKo:'개가 달리고 있습니다.', conf:'大', confMean:'크다', similar:['天'], tip:'犬은 大에 점이 하나 더 있음' },
+    { kanji:'天', kun:'あめ・あま', on:'テン', mean:'하늘', ex:'今日は天気がいいです。', exKo:'오늘은 날씨가 좋습니다.', conf:'犬', confMean:'개', similar:['大'], tip:'天은 위쪽 가로획이 강조된 모양' },
+    { kanji:'土', kun:'つち', on:'ド・ト', mean:'흙', ex:'土の上に花があります。', exKo:'흙 위에 꽃이 있습니다.', conf:'士', confMean:'선비', similar:['王'], tip:'土는 아래 가로획이 더 김' },
+    { kanji:'士', kun:'さむらい', on:'シ', mean:'무사, 선비', ex:'士のような人です。', exKo:'무사 같은 사람입니다.', conf:'土', confMean:'흙', similar:['土'], tip:'士는 위 가로획이 더 김' },
+    { kanji:'王', kun:'おう', on:'オウ', mean:'왕', ex:'王さまがいます。', exKo:'왕이 있습니다.', conf:'玉', confMean:'구슬', similar:['主'], tip:'玉은 王에 점이 하나 더 있음' },
+    { kanji:'玉', kun:'たま', on:'ギョク', mean:'구슬, 보석', ex:'きれいな玉です。', exKo:'아름다운 구슬입니다.', conf:'王', confMean:'왕', similar:['王'], tip:'玉에는 오른쪽에 점이 있음' },
+    { kanji:'日', kun:'ひ・か', on:'ニチ・ジツ', mean:'날, 해', ex:'日曜日に休みます。', exKo:'일요일에 쉽니다.', conf:'目', confMean:'눈', similar:['白'], tip:'日은 안쪽 가로획 하나' },
+    { kanji:'目', kun:'め', on:'モク', mean:'눈', ex:'目が大きいです。', exKo:'눈이 큽니다.', conf:'日', confMean:'날, 해', similar:['自'], tip:'目는 세로로 길고 안쪽 가로획 두 개' },
+    { kanji:'白', kun:'しろい', on:'ハク・ビャク', mean:'희다', ex:'白い猫がいます。', exKo:'흰 고양이가 있습니다.', conf:'百', confMean:'백', similar:['日'], tip:'白은 위쪽에 짧은 삐침' },
+    { kanji:'百', kun:'ひゃく', on:'ヒャク', mean:'백', ex:'百円あります。', exKo:'100엔이 있습니다.', conf:'白', confMean:'희다', similar:['自'], tip:'百은 白 위에 가로획이 추가됨' },
+    { kanji:'木', kun:'き', on:'モク・ボク', mean:'나무', ex:'木の下で休みます。', exKo:'나무 아래에서 쉽니다.', conf:'本', confMean:'책, 근본', similar:['末'], tip:'木은 가운데 세로획이 아래로 뻗음' },
+    { kanji:'本', kun:'もと', on:'ホン', mean:'책, 근본', ex:'本を読みます。', exKo:'책을 읽습니다.', conf:'木', confMean:'나무', similar:['末'], tip:'本은 木 아래쪽에 짧은 가로획' },
+    { kanji:'末', kun:'すえ', on:'マツ', mean:'끝, 마지막', ex:'週末は休みます。', exKo:'주말에는 쉽니다.', conf:'未', confMean:'아직', similar:['本'], tip:'末은 위 가로획이 더 김' },
+    { kanji:'未', kun:'まだ', on:'ミ', mean:'아직', ex:'まだ食べていません。', exKo:'아직 먹지 않았습니다.', conf:'末', confMean:'끝', similar:['木'], tip:'未는 아래 가로획이 더 김' },
+    { kanji:'千', kun:'せん', on:'セン', mean:'천', ex:'千円です。', exKo:'1000엔입니다.', conf:'干', confMean:'방패, 말리다', similar:['午'], tip:'千은 삐침이 왼쪽 위에서 시작' },
+    { kanji:'牛', kun:'うし', on:'ギュウ', mean:'소', ex:'牛がいます。', exKo:'소가 있습니다.', conf:'午', confMean:'정오', similar:['半'], tip:'牛는 가운데 세로획이 위 가로획을 뚫고 올라감' },
+    { kanji:'午', kun:'うま', on:'ゴ', mean:'정오, 낮', ex:'午後三時です。', exKo:'오후 3시입니다.', conf:'牛', confMean:'소', similar:['牛'], tip:'午는 가운데 세로획이 위 가로획을 뚫지 않음' },
+    { kanji:'口', kun:'くち', on:'コウ・ク', mean:'입', ex:'口を開けます。', exKo:'입을 엽니다.', conf:'回', confMean:'돌다, 회', similar:['日'], tip:'口는 안이 비어 있는 네모' },
+    { kanji:'田', kun:'た', on:'デン', mean:'논', ex:'田んぼがあります。', exKo:'논이 있습니다.', conf:'由', confMean:'이유', similar:['申'], tip:'田은 안쪽 세로획이 위아래에 닿음' },
+    { kanji:'力', kun:'ちから', on:'リョク・リキ', mean:'힘', ex:'力があります。', exKo:'힘이 있습니다.', conf:'刀', confMean:'칼', similar:['九'], tip:'力은 오른쪽 아래가 굽어 나감' },
+    { kanji:'小', kun:'ちいさい', on:'ショウ', mean:'작다', ex:'小さい犬です。', exKo:'작은 개입니다.', conf:'少', confMean:'적다', similar:['水'], tip:'小는 가운데 세로획 양옆에 점' },
+    { kanji:'少', kun:'すくない', on:'ショウ', mean:'적다', ex:'人が少ないです。', exKo:'사람이 적습니다.', conf:'小', confMean:'작다', similar:['小'], tip:'少는 오른쪽 아래에 삐침이 추가됨' },
+    { kanji:'上', kun:'うえ・あがる', on:'ジョウ', mean:'위, 오르다', ex:'上を見てください。', exKo:'위를 봐 주세요.', conf:'下', confMean:'아래', similar:['止'], tip:'上은 가로 기준선 위에 짧은 세로획' },
+    { kanji:'下', kun:'した・さがる', on:'カ・ゲ', mean:'아래, 내리다', ex:'下にあります。', exKo:'아래에 있습니다.', conf:'上', confMean:'위', similar:['不'], tip:'下는 가로 기준선 아래에 짧은 세로획' },
+    { kanji:'右', kun:'みぎ', on:'ウ・ユウ', mean:'오른쪽', ex:'右に曲がります。', exKo:'오른쪽으로 돕니다.', conf:'石', confMean:'돌', similar:['左'], tip:'右는 위쪽 삐침과 口' },
+    { kanji:'石', kun:'いし', on:'セキ・シャク', mean:'돌', ex:'石があります。', exKo:'돌이 있습니다.', conf:'右', confMean:'오른쪽', similar:['左'], tip:'石은 口 위에 삐침이 있음' },
+    { kanji:'月', kun:'つき', on:'ゲツ・ガツ', mean:'달, 월', ex:'月がきれいです。', exKo:'달이 아름답습니다.', conf:'用', confMean:'사용하다', similar:['目'], tip:'月은 안쪽 획이 두 개' },
+    { kanji:'女', kun:'おんな', on:'ジョ', mean:'여자', ex:'女の人です。', exKo:'여자입니다.', conf:'母', confMean:'어머니', similar:['父'], tip:'女는 아래쪽이 교차하는 모양' },
+    { kanji:'母', kun:'はは', on:'ボ', mean:'어머니', ex:'母は元気です。', exKo:'어머니는 건강하십니다.', conf:'女', confMean:'여자', similar:['毎'], tip:'母는 안쪽에 점 두 개' },
+    { kanji:'子', kun:'こ', on:'シ', mean:'아이', ex:'子どもがいます。', exKo:'아이가 있습니다.', conf:'字', confMean:'글자', similar:['了'], tip:'子는 윗부분이 둥글고 아래 갈고리' },
+    { kanji:'字', kun:'あざ', on:'ジ', mean:'글자', ex:'漢字を勉強します。', exKo:'한자를 공부합니다.', conf:'子', confMean:'아이', similar:['学'], tip:'字는 宀(갓머리)가 위에 있음' },
+    { kanji:'山', kun:'やま', on:'サン', mean:'산', ex:'山に登ります。', exKo:'산에 오릅니다.', conf:'出', confMean:'나오다', similar:['川'], tip:'山은 봉우리 세 개' },
+    { kanji:'出', kun:'でる・だす', on:'シュツ', mean:'나오다, 내다', ex:'家を出ます。', exKo:'집을 나갑니다.', conf:'山', confMean:'산', similar:['山'], tip:'出는 산 모양이 겹친 구조' },
+    { kanji:'川', kun:'かわ', on:'セン', mean:'강', ex:'川で泳ぎます。', exKo:'강에서 수영합니다.', conf:'州', confMean:'주', similar:['山'], tip:'川은 세로 물줄기 세 개' },
+    { kanji:'中', kun:'なか', on:'チュウ', mean:'안, 가운데', ex:'箱の中にあります。', exKo:'상자 안에 있습니다.', conf:'申', confMean:'말하다, 신청하다', similar:['田'], tip:'中은 口를 세로획이 관통' },
+    { kanji:'申', kun:'もうす', on:'シン', mean:'말하다, 신청하다', ex:'名前を申します。', exKo:'이름을 말씀드립니다.', conf:'中', confMean:'가운데', similar:['由'], tip:'申은 가운데 세로획이 위아래로 더 뻗음' },
+    { kanji:'夕', kun:'ゆう', on:'セキ', mean:'저녁', ex:'夕ご飯を食べます。', exKo:'저녁밥을 먹습니다.', conf:'多', confMean:'많다', similar:['外'], tip:'夕은 짧은 삐침 하나' },
+    { kanji:'多', kun:'おおい', on:'タ', mean:'많다', ex:'人が多いです。', exKo:'사람이 많습니다.', conf:'夕', confMean:'저녁', similar:['名'], tip:'多는 夕이 두 개 겹친 구조' },
+    { kanji:'九', kun:'ここの', on:'キュウ・ク', mean:'아홉', ex:'九時に会います。', exKo:'9시에 만납니다.', conf:'丸', confMean:'둥글다', similar:['力'], tip:'九는 마지막 획이 굽음' },
+    { kanji:'丸', kun:'まる', on:'ガン', mean:'둥글다, 동그라미', ex:'丸い石です。', exKo:'둥근 돌입니다.', conf:'九', confMean:'아홉', similar:['九'], tip:'丸은 九에 점이 추가됨' },
+    { kanji:'火', kun:'ひ', on:'カ', mean:'불', ex:'火を使います。', exKo:'불을 사용합니다.', conf:'水', confMean:'물', similar:['木'], tip:'火는 양옆으로 불꽃이 뻗는 모양' },
+    { kanji:'水', kun:'みず', on:'スイ', mean:'물', ex:'水を飲みます。', exKo:'물을 마십니다.', conf:'火', confMean:'불', similar:['氷'], tip:'水는 가운데 세로획과 양쪽 삐침' },
+    { kanji:'左', kun:'ひだり', on:'サ', mean:'왼쪽', ex:'左に曲がります。', exKo:'왼쪽으로 돕니다.', conf:'右', confMean:'오른쪽', similar:['右'], tip:'左는 工 위에 삐침이 있음' },
+    { kanji:'父', kun:'ちち', on:'フ', mean:'아버지', ex:'父は会社員です。', exKo:'아버지는 회사원입니다.', conf:'交', confMean:'교차하다', similar:['文'], tip:'父는 위쪽이 八 모양' },
+    { kanji:'文', kun:'ふみ', on:'ブン・モン', mean:'문장, 글', ex:'文を書きます。', exKo:'글을 씁니다.', conf:'父', confMean:'아버지', similar:['交'], tip:'文은 가운데 점과 교차하는 획' },
+    { kanji:'名', kun:'な', on:'メイ・ミョウ', mean:'이름', ex:'名前を書きます。', exKo:'이름을 씁니다.', conf:'多', confMean:'많다', similar:['各'], tip:'名은 夕 아래에 口' }
+  ],
+  N4: [
+    { kanji:'待', kun:'まつ', on:'タイ', mean:'기다리다', ex:'駅で友達を待ちます。', exKo:'역에서 친구를 기다립니다.', conf:'持', confMean:'가지다', similar:['侍'], tip:'待는 彳(두인변), 持는 扌(손수변)' },
+    { kanji:'持', kun:'もつ', on:'ジ', mean:'가지다, 들다', ex:'かばんを持ちます。', exKo:'가방을 듭니다.', conf:'待', confMean:'기다리다', similar:['特'], tip:'持는 손을 뜻하는 扌' },
+    { kanji:'住', kun:'すむ', on:'ジュウ', mean:'살다', ex:'東京に住んでいます。', exKo:'도쿄에 살고 있습니다.', conf:'往', confMean:'왕래하다', similar:['注'], tip:'住는 사람 인변 亻' },
+    { kanji:'往', kun:'いく', on:'オウ', mean:'가다, 왕래하다', ex:'学校へ往復します。', exKo:'학교를 왕복합니다.', conf:'住', confMean:'살다', similar:['住'], tip:'往은 彳(두인변)' },
+    { kanji:'問', kun:'とう', on:'モン', mean:'묻다, 질문', ex:'先生に質問します。', exKo:'선생님께 질문합니다.', conf:'聞', confMean:'듣다', similar:['間'], tip:'問은 門 안에 口' },
+    { kanji:'聞', kun:'きく', on:'ブン・モン', mean:'듣다', ex:'音楽を聞きます。', exKo:'음악을 듣습니다.', conf:'問', confMean:'묻다', similar:['間'], tip:'聞은 門 안에 耳' },
+    { kanji:'間', kun:'あいだ・ま', on:'カン・ケン', mean:'사이, 동안', ex:'休み時間です。', exKo:'쉬는 시간입니다.', conf:'開', confMean:'열다', similar:['問'], tip:'間은 門 안에 日' },
+    { kanji:'開', kun:'あく・ひらく', on:'カイ', mean:'열다', ex:'ドアを開けます。', exKo:'문을 엽니다.', conf:'間', confMean:'사이', similar:['閉'], tip:'開는 門 안쪽에 開의 구성 요소' },
+    { kanji:'映', kun:'うつる', on:'エイ', mean:'비치다, 상영하다', ex:'映画を見ます。', exKo:'영화를 봅니다.', conf:'英', confMean:'영국, 뛰어나다', similar:['影'], tip:'映은 日 부수' },
+    { kanji:'英', kun:'はなぶさ', on:'エイ', mean:'영국, 뛰어나다', ex:'英語を勉強します。', exKo:'영어를 공부합니다.', conf:'映', confMean:'비치다', similar:['央'], tip:'英은 艹가 위에 있음' },
+    { kanji:'旅', kun:'たび', on:'リョ', mean:'여행', ex:'日本へ旅行します。', exKo:'일본으로 여행합니다.', conf:'族', confMean:'가족, 무리', similar:['旗'], tip:'旅는 方과 사람 모양의 구성' },
+    { kanji:'族', kun:'ぞく', on:'ゾク', mean:'가족, 무리', ex:'家族と住んでいます。', exKo:'가족과 살고 있습니다.', conf:'旅', confMean:'여행', similar:['旅'], tip:'族은 方 옆에 矢가 있음' },
+    { kanji:'借', kun:'かりる', on:'シャク', mean:'빌리다', ex:'本を借ります。', exKo:'책을 빌립니다.', conf:'貸', confMean:'빌려주다', similar:['惜'], tip:'借는 亻(사람 인변)' },
+    { kanji:'貸', kun:'かす', on:'タイ', mean:'빌려주다', ex:'友達にお金を貸します。', exKo:'친구에게 돈을 빌려줍니다.', conf:'借', confMean:'빌리다', similar:['貴'], tip:'貸는 貝(조개 패)가 아래에 있음' },
+    { kanji:'使', kun:'つかう', on:'シ', mean:'사용하다', ex:'箸を使います。', exKo:'젓가락을 사용합니다.', conf:'便', confMean:'편리하다, 용변', similar:['吏'], tip:'使는 亻(사람 인변)' },
+    { kanji:'便', kun:'たより・べん', on:'ベン・ビン', mean:'편리하다, 우편', ex:'この道は便利です。', exKo:'이 길은 편리합니다.', conf:'使', confMean:'사용하다', similar:['硬'], tip:'便은 亻와 更' },
+    { kanji:'洗', kun:'あらう', on:'セン', mean:'씻다', ex:'手を洗います。', exKo:'손을 씻습니다.', conf:'酒', confMean:'술', similar:['先'], tip:'洗은 氵(삼수변)' },
+    { kanji:'酒', kun:'さけ', on:'シュ', mean:'술', ex:'父はお酒を飲みます。', exKo:'아버지는 술을 마십니다.', conf:'洗', confMean:'씻다', similar:['洒'], tip:'酒는 氵 옆에 酉' },
+    { kanji:'語', kun:'かたる', on:'ゴ', mean:'말, 언어', ex:'日本語を話します。', exKo:'일본어를 말합니다.', conf:'話', confMean:'이야기하다', similar:['読'], tip:'語는 言 옆에 五口' },
+    { kanji:'話', kun:'はなす', on:'ワ', mean:'말하다, 이야기', ex:'友達と話します。', exKo:'친구와 이야기합니다.', conf:'語', confMean:'언어', similar:['活'], tip:'話는 言 옆에 舌' },
+    { kanji:'海', kun:'うみ', on:'カイ', mean:'바다', ex:'海で泳ぎます。', exKo:'바다에서 수영합니다.', conf:'毎', confMean:'매번', similar:['梅'], tip:'海는 氵(삼수변)' },
+    { kanji:'毎', kun:'ごと', on:'マイ', mean:'매번, 매', ex:'毎日勉強します。', exKo:'매일 공부합니다.', conf:'海', confMean:'바다', similar:['母'], tip:'毎는 母와 비슷하지만 위에 삐침' },
+    { kanji:'銀', kun:'ぎん', on:'ギン', mean:'은', ex:'銀の指輪です。', exKo:'은반지입니다.', conf:'鉄', confMean:'철', similar:['根'], tip:'銀은 金(쇠금변) + 艮' },
+    { kanji:'鉄', kun:'てつ', on:'テツ', mean:'철', ex:'鉄の橋です。', exKo:'철로 만든 다리입니다.', conf:'銀', confMean:'은', similar:['失'], tip:'鉄은 金(쇠금변) + 失' },
+    { kanji:'姉', kun:'あね', on:'シ', mean:'언니, 누나', ex:'姉は学生です。', exKo:'언니는 학생입니다.', conf:'妹', confMean:'여동생', similar:['姐'], tip:'姉는 女 옆에 市' }
+  ],
+  N3: [
+    { kanji:'議', kun:'—', on:'ギ', mean:'의논, 회의', ex:'会議に参加します。', exKo:'회의에 참석합니다.', conf:'儀', confMean:'의식, 예절', similar:['義'], tip:'議는 言(말씀언변), 儀는 亻(사람인변)' },
+    { kanji:'儀', kun:'—', on:'ギ', mean:'의식, 예절', ex:'結婚式の儀式です。', exKo:'결혼식 의식입니다.', conf:'議', confMean:'의논', similar:['義'], tip:'儀는 亻 옆에 義' },
+    { kanji:'講', kun:'—', on:'コウ', mean:'강의, 강연', ex:'講義を聞きます。', exKo:'강의를 듣습니다.', conf:'構', confMean:'구조, 짜다', similar:['購'], tip:'講은 言(말씀언변)' },
+    { kanji:'構', kun:'かまえる', on:'コウ', mean:'구조, 짜다', ex:'計画を構成します。', exKo:'계획을 구성합니다.', conf:'講', confMean:'강의', similar:['購'], tip:'構은 木(나무목변)' },
+    { kanji:'経', kun:'へる', on:'ケイ・キョウ', mean:'경과하다, 경제', ex:'経験があります。', exKo:'경험이 있습니다.', conf:'軽', confMean:'가볍다', similar:['径'], tip:'経은 糸(실사변)' },
+    { kanji:'軽', kun:'かるい', on:'ケイ', mean:'가볍다', ex:'この荷物は軽いです。', exKo:'이 짐은 가볍습니다.', conf:'経', confMean:'경과하다', similar:['径'], tip:'軽은 車(수레거변)' },
+    { kanji:'険', kun:'けわしい', on:'ケン', mean:'험하다', ex:'険しい山道です。', exKo:'험한 산길입니다.', conf:'検', confMean:'검사하다', similar:['剣'], tip:'険은 阝(언덕부)' },
+    { kanji:'検', kun:'しらべる', on:'ケン', mean:'검사하다', ex:'荷物を検査します。', exKo:'짐을 검사합니다.', conf:'険', confMean:'험하다', similar:['験'], tip:'検은 木(나무목변)' },
+    { kanji:'増', kun:'ふえる・ます', on:'ゾウ', mean:'늘다, 증가하다', ex:'人口が増えています。', exKo:'인구가 증가하고 있습니다.', conf:'憎', confMean:'미워하다', similar:['贈'], tip:'増는 土(흙토변)' },
+    { kanji:'憎', kun:'にくむ', on:'ゾウ', mean:'미워하다', ex:'人を憎んではいけません。', exKo:'사람을 미워해서는 안 됩니다.', conf:'増', confMean:'늘다', similar:['贈'], tip:'憎은 忄(마음심변)' },
+    { kanji:'領', kun:'—', on:'リョウ', mean:'영역, 거느리다', ex:'領収書をください。', exKo:'영수증을 주세요.', conf:'額', confMean:'이마, 금액', similar:['頑'], tip:'領은 令 + 頁' },
+    { kanji:'額', kun:'ひたい', on:'ガク', mean:'이마, 금액', ex:'金額を確認します。', exKo:'금액을 확인합니다.', conf:'領', confMean:'영역', similar:['頬'], tip:'額은 客 + 頁' },
+    { kanji:'職', kun:'—', on:'ショク', mean:'직업, 직무', ex:'職場で働きます。', exKo:'직장에서 일합니다.', conf:'識', confMean:'지식, 식별', similar:['織'], tip:'職은 耳(귀이) + 戠' },
+    { kanji:'識', kun:'しるす', on:'シキ', mean:'지식, 식별', ex:'知識を増やします。', exKo:'지식을 늘립니다.', conf:'職', confMean:'직업', similar:['織'], tip:'識은 言(말씀언변)' },
+    { kanji:'満', kun:'みちる', on:'マン', mean:'가득 차다', ex:'水が満ちています。', exKo:'물이 가득 차 있습니다.', conf:'漫', confMean:'질질 끌다, 만화', similar:[], tip:'満은 氵(삼수변)' },
+    { kanji:'漫', kun:'—', on:'マン', mean:'만화, 되는대로', ex:'漫画を読みます。', exKo:'만화를 읽습니다.', conf:'満', confMean:'가득 차다', similar:['慢'], tip:'漫은 氵 대신 氵와 曼 구성' },
+    { kanji:'確', kun:'たしか', on:'カク', mean:'확실하다', ex:'確かな情報です。', exKo:'확실한 정보입니다.', conf:'硬', confMean:'단단하다', similar:['礎'], tip:'確은 石(돌석변)' },
+    { kanji:'硬', kun:'かたい', on:'コウ', mean:'단단하다', ex:'硬いパンです。', exKo:'딱딱한 빵입니다.', conf:'確', confMean:'확실하다', similar:['便'], tip:'硬은 石 옆에 更' },
+    { kanji:'資', kun:'—', on:'シ', mean:'자본, 자료', ex:'資料を準備します。', exKo:'자료를 준비합니다.', conf:'姿', confMean:'모습', similar:['貴'], tip:'資는 貝(조개패)가 아래' },
+    { kanji:'姿', kun:'すがた', on:'シ', mean:'모습', ex:'彼女の姿が見えます。', exKo:'그녀의 모습이 보입니다.', conf:'資', confMean:'자본, 자료', similar:['次'], tip:'姿는 女가 아래에 있음' },
+    { kanji:'適', kun:'てきする', on:'テキ', mean:'적합하다', ex:'自分に適した仕事です。', exKo:'자신에게 적합한 일입니다.', conf:'滴', confMean:'물방울', similar:['敵'], tip:'適은 辶(책받침)' },
+    { kanji:'滴', kun:'しずく', on:'テキ', mean:'물방울', ex:'水が一滴落ちました。', exKo:'물이 한 방울 떨어졌습니다.', conf:'適', confMean:'적합하다', similar:['摘'], tip:'滴은 氵(삼수변)' },
+    { kanji:'複', kun:'—', on:'フク', mean:'겹치다, 복잡하다', ex:'複雑な問題です。', exKo:'복잡한 문제입니다.', conf:'腹', confMean:'배', similar:['復'], tip:'複는 衤(옷의변)' },
+    { kanji:'腹', kun:'はら', on:'フク', mean:'배', ex:'お腹が痛いです。', exKo:'배가 아픕니다.', conf:'複', confMean:'겹치다', similar:['復'], tip:'腹은 月(육달월변)' },
+    { kanji:'輸', kun:'—', on:'ユ', mean:'수송하다, 나르다', ex:'車で輸送します。', exKo:'차로 수송합니다.', conf:'諭', confMean:'타이르다', similar:['愉'], tip:'輸는 車(수레거변)' }
+  ]
+};
+
+/* 급수 메타 정보 */
+window.LEVEL_META = {
+  N5: { label: 'JLPT N5', sub: '入門 · 50字', color: '#FF8FA3' },
+  N4: { label: 'JLPT N4', sub: '初級 · 25字', color: '#FFB347' },
+  N3: { label: 'JLPT N3', sub: '中級 · 25字', color: '#6BC5D2' }
+};
+
+</script>
+<script>
+/* ============================================================
+ * KANJI FESTIVAL — Web Audio 효과음 엔진 (외부 파일 의존성 0)
+ * ============================================================ */
+(function () {
+  'use strict';
+
+  let ctx = null;
+  let master = null;
+  let muted = false;
+  let started = false;
+  let noiseBuf = null;
+
+  function init() {
+    if (ctx) return ctx;
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return null;
+    ctx = new AC();
+    master = ctx.createGain();
+    master.gain.value = 0.5;
+    master.connect(ctx.destination);
+    // white noise buffer (타격/폭발/물소리용)
+    const len = Math.floor(ctx.sampleRate * 1.2);
+    noiseBuf = ctx.createBuffer(1, len, ctx.sampleRate);
+    const d = noiseBuf.getChannelData(0);
+    for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+    return ctx;
+  }
+
+  function resume() {
+    init();
+    if (ctx && ctx.state === 'suspended') ctx.resume();
+    started = true;
+  }
+
+  function now() { return ctx.currentTime; }
+
+  /* 기본 톤 */
+  function tone(freq, dur, type, vol, glideTo, delay) {
+    if (!ctx || muted) return;
+    const t0 = now() + (delay || 0);
+    const osc = ctx.createOscillator();
+    const g = ctx.createGain();
+    osc.type = type || 'sine';
+    osc.frequency.setValueAtTime(freq, t0);
+    if (glideTo) osc.frequency.exponentialRampToValueAtTime(Math.max(30, glideTo), t0 + dur);
+    g.gain.setValueAtTime(0.0001, t0);
+    g.gain.exponentialRampToValueAtTime(vol || 0.22, t0 + Math.min(0.02, dur * 0.3));
+    g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+    osc.connect(g); g.connect(master);
+    osc.start(t0); osc.stop(t0 + dur + 0.03);
+  }
+
+  /* 노이즈 버스트 (물첨벙/팡) */
+  function noise(dur, vol, filterType, freq, q, delay, sweepTo) {
+    if (!ctx || muted || !noiseBuf) return;
+    const t0 = now() + (delay || 0);
+    const src = ctx.createBufferSource();
+    src.buffer = noiseBuf;
+    const f = ctx.createBiquadFilter();
+    f.type = filterType || 'bandpass';
+    f.frequency.setValueAtTime(freq || 1200, t0);
+    if (sweepTo) f.frequency.exponentialRampToValueAtTime(Math.max(60, sweepTo), t0 + dur);
+    f.Q.value = q || 1;
+    const g = ctx.createGain();
+    g.gain.setValueAtTime(0.0001, t0);
+    g.gain.exponentialRampToValueAtTime(vol || 0.3, t0 + 0.012);
+    g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+    src.connect(f); f.connect(g); g.connect(master);
+    src.start(t0); src.stop(t0 + dur + 0.02);
+  }
+
+  const SFX = {
+    /* 버튼 UI */
+    tap() { tone(880, 0.05, 'triangle', 0.14, 1100); },
+    tapSoft() { tone(660, 0.045, 'sine', 0.10, 780); },
+
+    /* 화면 전환 */
+    whoosh() { noise(0.26, 0.11, 'bandpass', 500, 0.8, 0, 2400); },
+
+    /* 정답 — 종소리 3음 */
+    correct() {
+      tone(1046.5, 0.11, 'sine', 0.20);
+      tone(1318.5, 0.13, 'sine', 0.17, null, 0.07);
+      tone(1568, 0.20, 'sine', 0.15, null, 0.14);
+    },
+    /* 콤보 벨 (콤보 단계별 음 상승) */
+    combo(step) {
+      const steps = [1046.5, 1174.7, 1318.5, 1396.9, 1568, 1760, 1975.5, 2093];
+      const f = steps[Math.min(steps.length - 1, Math.max(0, (step || 1) - 1))];
+      tone(f, 0.16, 'triangle', 0.20);
+      tone(f * 2, 0.12, 'sine', 0.09, null, 0.04);
+    },
+    /* 오답 — 낮은 버즈 */
+    wrong() {
+      tone(220, 0.14, 'sawtooth', 0.13, 150);
+      tone(160, 0.20, 'square', 0.07, 110, 0.05);
+    },
+    /* 물첨벙 */
+    splash() {
+      noise(0.22, 0.24, 'lowpass', 2400, 1, 0, 400);
+      tone(420, 0.12, 'sine', 0.10, 180);
+    },
+    /* 금붕어 획득 */
+    fishCatch() {
+      SFX.splash();
+      tone(1180, 0.10, 'sine', 0.16, 1600, 0.06);
+    },
+    /* 낚싯줄 */
+    reel() {
+      noise(0.30, 0.09, 'highpass', 2200, 1, 0, 1200);
+      for (let i = 0; i < 4; i++) tone(1500 + i * 90, 0.03, 'square', 0.05, null, i * 0.05);
+    },
+    /* 풍선 팡 */
+    pop() {
+      noise(0.09, 0.42, 'bandpass', 1900, 1.6, 0, 500);
+      tone(320, 0.06, 'square', 0.14, 120);
+    },
+    /* 불꽃놀이 (배경) */
+    firework() {
+      noise(0.5, 0.10, 'lowpass', 1400, 0.7, 0, 200);
+      noise(0.14, 0.16, 'bandpass', 3200, 1.2, 0.02, 900);
+    },
+    /* 게임 시작 */
+    gameStart() {
+      [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => tone(f, 0.14, 'triangle', 0.16, null, i * 0.085));
+    },
+    /* 게임 종료 */
+    gameEnd() {
+      [1046.5, 880, 698.46, 523.25].forEach((f, i) => tone(f, 0.18, 'sine', 0.15, null, i * 0.10));
+    },
+    /* 실패(시간종료 직전) */
+    tick() { tone(1200, 0.04, 'square', 0.06); },
+    tickUrgent() { tone(1600, 0.05, 'square', 0.11); },
+    /* 레벨업 */
+    levelUp() {
+      [783.99, 987.77, 1174.66, 1567.98, 1975.53].forEach((f, i) => tone(f, 0.16, 'triangle', 0.16, null, i * 0.075));
+    },
+    /* 코인 */
+    coin() {
+      tone(1318.5, 0.06, 'square', 0.10);
+      tone(1760, 0.11, 'square', 0.09, null, 0.055);
+    }
+  };
+
+  window.SFX = {
+    resume,
+    get muted() { return muted; },
+    setMuted(v) {
+      muted = !!v;
+      if (master && ctx) master.gain.value = muted ? 0 : 0.5;
+    },
+    toggle() { this.setMuted(!muted); return muted; },
+    play(name, arg) {
+      if (muted) return;
+      init();
+      if (!ctx) return;
+      if (!started) resume();
+      const fn = SFX[name];
+      if (fn) { try { fn(arg); } catch (e) { /* ignore */ } }
+    }
+  };
+})();
+
+</script>
+<script>
+/* ============================================================
+ * KANJI FESTIVAL — 여행하는 여우 마스코트 SVG (표정 5종)
+ * emotion: idle | happy | cheer | sad | wow | think
+ * ============================================================ */
+(function () {
+  'use strict';
+
+  const FACE = {
+    idle: {
+      eyes: `
+        <ellipse cx="39" cy="47" rx="4.1" ry="4.6" fill="#2A1B12"/>
+        <ellipse cx="61" cy="47" rx="4.1" ry="4.6" fill="#2A1B12"/>
+        <circle cx="40.6" cy="45.4" r="1.5" fill="#fff" opacity=".95"/>
+        <circle cx="62.6" cy="45.4" r="1.5" fill="#fff" opacity=".95"/>`,
+      brows: `<path d="M33 39.5q6-2.6 11 .4" stroke="#C9662F" stroke-width="2" fill="none" stroke-linecap="round"/>
+              <path d="M67 39.5q-6-2.6-11 .4" stroke="#C9662F" stroke-width="2" fill="none" stroke-linecap="round"/>`,
+      mouth: `<path d="M46 57.5q4 3.6 8 0" stroke="#8A3E1E" stroke-width="2.2" fill="none" stroke-linecap="round"/>`,
+      blush: 0.35
+    },
+    happy: {
+      eyes: `
+        <path d="M34.5 48q4.5-6 9 0" stroke="#2A1B12" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M56.5 48q4.5-6 9 0" stroke="#2A1B12" stroke-width="3" fill="none" stroke-linecap="round"/>`,
+      brows: `<path d="M33 40q6-3.4 11 0" stroke="#C9662F" stroke-width="2" fill="none" stroke-linecap="round"/>
+              <path d="M67 40q-6-3.4-11 0" stroke="#C9662F" stroke-width="2" fill="none" stroke-linecap="round"/>`,
+      mouth: `<path d="M44 55.5q6 7.4 12 0q-6 2.6-12 0z" fill="#8A3E1E"/>`,
+      blush: 0.7
+    },
+    cheer: {
+      eyes: `
+        <path d="M34 47q4.5-5.6 9 0" stroke="#2A1B12" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M57 47q4.5-5.6 9 0" stroke="#2A1B12" stroke-width="3" fill="none" stroke-linecap="round"/>`,
+      brows: `<path d="M32.5 38.5q6-3.8 11.5-.6" stroke="#C9662F" stroke-width="2" fill="none" stroke-linecap="round"/>
+              <path d="M67.5 38.5q-6-3.8-11.5-.6" stroke="#C9662F" stroke-width="2" fill="none" stroke-linecap="round"/>`,
+      mouth: `<path d="M43 54q7 10 14 0q-7 4-14 0z" fill="#8A3E1E"/>
+              <ellipse cx="50" cy="59.4" rx="3.1" ry="2" fill="#FF8A8A"/>`,
+      blush: 0.9,
+      sparkle: true
+    },
+    sad: {
+      eyes: `
+        <ellipse cx="39" cy="48.4" rx="4.1" ry="4" fill="#2A1B12"/>
+        <ellipse cx="61" cy="48.4" rx="4.1" ry="4" fill="#2A1B12"/>
+        <circle cx="40.6" cy="47" r="1.4" fill="#fff" opacity=".9"/>
+        <circle cx="62.6" cy="47" r="1.4" fill="#fff" opacity=".9"/>`,
+      brows: `<path d="M33 41.5q6 2 11-1" stroke="#C9662F" stroke-width="2" fill="none" stroke-linecap="round"/>
+              <path d="M67 41.5q-6 2-11-1" stroke="#C9662F" stroke-width="2" fill="none" stroke-linecap="round"/>`,
+      mouth: `<path d="M45.5 59q4.5-3.6 9 0" stroke="#8A3E1E" stroke-width="2.2" fill="none" stroke-linecap="round"/>`,
+      blush: 0.25,
+      sweat: true
+    },
+    wow: {
+      eyes: `
+        <circle cx="39" cy="47" r="5.4" fill="#2A1B12"/>
+        <circle cx="61" cy="47" r="5.4" fill="#2A1B12"/>
+        <circle cx="40.8" cy="44.8" r="2" fill="#fff"/>
+        <circle cx="62.8" cy="44.8" r="2" fill="#fff"/>`,
+      brows: `<path d="M32.5 37q6-4.6 12-1.4" stroke="#C9662F" stroke-width="2" fill="none" stroke-linecap="round"/>
+              <path d="M67.5 37q-6-4.6-12-1.4" stroke="#C9662F" stroke-width="2" fill="none" stroke-linecap="round"/>`,
+      mouth: `<ellipse cx="50" cy="58" rx="4.2" ry="5" fill="#8A3E1E"/>
+              <ellipse cx="50" cy="60.4" rx="2.6" ry="2" fill="#FF9B9B"/>`,
+      blush: 0.45
+    },
+    think: {
+      eyes: `
+        <ellipse cx="39" cy="47" rx="4.1" ry="4.4" fill="#2A1B12"/>
+        <path d="M56 46.2q4.4 1.4 9 .4" stroke="#2A1B12" stroke-width="3.2" fill="none" stroke-linecap="round"/>`,
+      brows: `<path d="M33 39.5q6-2 11 1" stroke="#C9662F" stroke-width="2" fill="none" stroke-linecap="round"/>
+              <path d="M67 38.5q-6-1.4-10 1.6" stroke="#C9662F" stroke-width="2" fill="none" stroke-linecap="round"/>`,
+      mouth: `<path d="M46 58q4.4 2 8-1" stroke="#8A3E1E" stroke-width="2.2" fill="none" stroke-linecap="round"/>`,
+      blush: 0.3
+    }
+  };
+
+  function fox(emotion, opts) {
+    const o = opts || {};
+    const f = FACE[emotion] || FACE.idle;
+    const uid = 'fx' + Math.random().toString(36).slice(2, 8);
+    const armRaise = (emotion === 'cheer' || emotion === 'happy') && o.arms !== false;
+
+    return `
+<svg viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg" class="fox-svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="${uid}fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFB064"/><stop offset="1" stop-color="#F0812F"/>
+    </linearGradient>
+    <linearGradient id="${uid}body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A4A78"/><stop offset="1" stop-color="#26325A"/>
+    </linearGradient>
+    <linearGradient id="${uid}obi" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF8FA3"/><stop offset="1" stop-color="#E5677F"/>
+    </linearGradient>
+    <radialGradient id="${uid}cheek" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FF9F9F"/><stop offset="1" stop-color="#FF9F9F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 여행 보따리 (후로시키) -->
+  <g>
+    <path d="M76 74q14-4 16 8t-11 12q-9 1-9-8z" fill="#6FBF8E"/>
+    <path d="M80 73q5-1 7 2t-3 4-6-2z" fill="#57A977"/>
+    <path d="M78 84q10-4 15 3" stroke="#4E9C6E" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- 꼬리 -->
+  <path d="M24 88q-16-2-18-16 6 12 19 12z" fill="url(#${uid}fur)"/>
+  <path d="M8 74q0-10 10-7-6 3-3 9z" fill="#FFF3E2"/>
+
+  <!-- 몸통 (유카타) -->
+  <path d="M34 66q16-6 32 0l7 30q-23 7-46 0z" fill="url(#${uid}body)"/>
+  <!-- 유카타 무늬 -->
+  <g opacity=".55" fill="#FFC8D6">
+    <circle cx="40" cy="80" r="1.7"/><circle cx="56" cy="76" r="1.5"/>
+    <circle cx="50" cy="90" r="1.6"/><circle cx="62" cy="88" r="1.4"/>
+    <circle cx="38" cy="92" r="1.3"/>
+  </g>
+  <!-- 깃(옷깃) -->
+  <path d="M50 68l-9 5 9 12 9-12z" fill="#FFF6E6"/>
+  <path d="M50 68l-9 5 9-3 9 3z" fill="#E9DCC8"/>
+  <!-- 오비 -->
+  <rect x="31" y="86" width="38" height="7.4" rx="3.4" fill="url(#${uid}obi)"/>
+  <rect x="45.6" y="85" width="8.8" height="9.4" rx="2.6" fill="#FFD07A"/>
+
+  <!-- 팔 -->
+  ${armRaise
+      ? `<path d="M35 74q-10 2-12-9" stroke="#F79A48" stroke-width="8" fill="none" stroke-linecap="round"/>
+         <path d="M65 74q10 2 12-9" stroke="#F79A48" stroke-width="8" fill="none" stroke-linecap="round"/>
+         <circle cx="22.6" cy="63" r="5" fill="#FFF3E2"/>
+         <circle cx="77.4" cy="63" r="5" fill="#FFF3E2"/>`
+      : `<path d="M35 76q-9 6-8 16" stroke="#F79A48" stroke-width="8" fill="none" stroke-linecap="round"/>
+         <path d="M65 76q9 6 8 16" stroke="#F79A48" stroke-width="8" fill="none" stroke-linecap="round"/>
+         <circle cx="27.4" cy="92.6" r="4.8" fill="#FFF3E2"/>
+         <circle cx="72.6" cy="92.6" r="4.8" fill="#FFF3E2"/>`}
+
+  <!-- 발 -->
+  <ellipse cx="41" cy="107" rx="7" ry="4.2" fill="#F79A48"/>
+  <ellipse cx="59" cy="107" rx="7" ry="4.2" fill="#F79A48"/>
+
+  <!-- 귀 -->
+  <path d="M27 26q-6-14 4-16 7-1 9 12z" fill="url(#${uid}fur)"/>
+  <path d="M73 26q6-14-4-16-7-1-9 12z" fill="url(#${uid}fur)"/>
+  <path d="M29.6 23.5q-3.4-9 2.2-10.6 4.4-.8 5.8 8z" fill="#FFC9C9"/>
+  <path d="M70.4 23.5q3.4-9-2.2-10.6-4.4-.8-5.8 8z" fill="#FFC9C9"/>
+
+  <!-- 얼굴 -->
+  <path d="M28 30q22-10 44 0 5 5 4 13-3 16-26 18T24 43q-1-8 4-13z" fill="url(#${uid}fur)"/>
+  <!-- 흰 주둥이 -->
+  <path d="M50 40q13 2 13 13t-13 12-13-12 13-13z" fill="#FFF6E6"/>
+  <!-- 볼터치 -->
+  <ellipse cx="31" cy="53" rx="6" ry="4" fill="url(#${uid}cheek)" opacity="${f.blush}"/>
+  <ellipse cx="69" cy="53" rx="6" ry="4" fill="url(#${uid}cheek)" opacity="${f.blush}"/>
+
+  ${f.brows}
+  ${f.eyes}
+
+  <!-- 코 -->
+  <path d="M47.4 52.4q2.6-2 5.2 0-2.6 2.6-5.2 0z" fill="#8A3E1E"/>
+
+  <!-- 입 -->
+  ${f.mouth}
+
+  ${f.sweat ? `<path d="M72 34q3 5 0 7t-3-2.4 3-4.6z" fill="#8FD0F0" opacity=".9"/>` : ''}
+
+  <!-- 머리띠 (하치마키) -->
+  <path d="M24.5 32q25.5-11 51 0" stroke="#FF6B35" stroke-width="5.6" fill="none" stroke-linecap="round"/>
+  <path d="M24.5 32q25.5-11 51 0" stroke="#FF9A6A" stroke-width="2" fill="none" stroke-linecap="round" opacity=".7"/>
+  <rect x="43" y="25.4" width="14" height="11" rx="2.6" fill="#FFF6E6" transform="rotate(-2 50 31)"/>
+  <text x="50" y="34" text-anchor="middle" font-size="9" font-weight="900" fill="#E4551F"
+        font-family="'Hiragino Maru Gothic ProN',sans-serif" transform="rotate(-2 50 31)">祭</text>
+  <!-- 띠 끝자락 -->
+  <path d="M76 30q6 2 7 7" stroke="#FF6B35" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  <path d="M76 30q5 4 4 9" stroke="#FF6B35" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+
+  <!-- 여우 가면 (옆에 걸친 미니 가면) -->
+  <g transform="translate(6 50) rotate(-12) scale(.42)" opacity=".95">
+    <path d="M0 6q14-8 28 6 2 14-14 16T-2 20z" fill="#FFF6E6" stroke="#E4551F" stroke-width="3"/>
+    <path d="M2 6q-3-9 3-10 4 0 5 8z" fill="#FFF6E6" stroke="#E4551F" stroke-width="3"/>
+    <path d="M24 6q3-9-3-10-4 0-5 8z" fill="#FFF6E6" stroke="#E4551F" stroke-width="3"/>
+    <path d="M4 16q4-3 8 0" stroke="#E4551F" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M18 16q4-3 8 0" stroke="#E4551F" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  </g>
+
+  ${f.sparkle ? `
+  <g fill="#FFD176">
+    <path d="M13 30l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+    <path d="M87 40l1.6 4 4 1.6-4 1.6-1.6 4-1.6-4-4-1.6 4-1.6z"/>
+  </g>` : ''}
+</svg>`;
+  }
+
+  window.foxSVG = fox;
+})();
+
+</script>
+<script>
+/* ============================================================
+ * KANJI FESTIVAL — localStorage 상태 저장
+ * ============================================================ */
+(function () {
+  'use strict';
+  const KEY = 'kanjiFestival.v1';
+
+  const DEFAULT = {
+    level: 1,
+    exp: 0,
+    coins: 0,
+    sound: true,
+    level_choice: 'N5',
+    best: {},          // best[game][lv] = score
+    plays: 0,
+    totalOk: 0,
+    totalNg: 0,
+    badges: {},        // badgeId: true
+    learned: {},       // kanji: {ok:n, ng:n, last:ts}
+    wrongNote: [],     // [{kanji, lv, ts, count}]
+    history: []        // [{game,lv,score,ts}]
+  };
+
+  function deepMerge(base, patch) {
+    const out = Array.isArray(base) ? base.slice() : Object.assign({}, base);
+    Object.keys(patch || {}).forEach((k) => {
+      const v = patch[k];
+      if (v && typeof v === 'object' && !Array.isArray(v) && base && typeof base[k] === 'object' && !Array.isArray(base[k])) {
+        out[k] = deepMerge(base[k], v);
+      } else {
+        out[k] = v;
+      }
+    });
+    return out;
+  }
+
+  let state = load();
+
+  function load() {
+    try {
+      const raw = localStorage.getItem(KEY);
+      if (!raw) return JSON.parse(JSON.stringify(DEFAULT));
+      return deepMerge(DEFAULT, JSON.parse(raw));
+    } catch (e) {
+      return JSON.parse(JSON.stringify(DEFAULT));
+    }
+  }
+
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { /* quota */ }
+  }
+
+  /* ---- 레벨/경험치 ---- */
+  function expNeeded(lv) { return 100 + (lv - 1) * 60; }
+
+  function addExp(n) {
+    state.exp += Math.max(0, Math.round(n));
+    let ups = 0;
+    while (state.exp >= expNeeded(state.level)) {
+      state.exp -= expNeeded(state.level);
+      state.level++;
+      ups++;
+    }
+    save();
+    return ups;
+  }
+
+  /* ---- 최고점 ---- */
+  function getBest(game, lv) {
+    return (state.best[game] && state.best[game][lv]) || 0;
+  }
+  function setBest(game, lv, score) {
+    state.best[game] = state.best[game] || {};
+    const prev = state.best[game][lv] || 0;
+    const isNew = score > prev;
+    if (isNew) state.best[game][lv] = score;
+    save();
+    return isNew;
+  }
+
+  /* ---- 학습/오답 ---- */
+  function markLearned(kanji, correct) {
+    const rec = state.learned[kanji] || { ok: 0, ng: 0 };
+    if (correct) rec.ok++; else rec.ng++;
+    rec.last = Date.now();
+    state.learned[kanji] = rec;
+    if (correct) state.totalOk++; else state.totalNg++;
+    save();
+  }
+
+  function addWrongNote(k) {
+    const item = state.wrongNote.find((w) => w.kanji === k.kanji);
+    if (item) { item.count++; item.ts = Date.now(); }
+    else state.wrongNote.unshift({ kanji: k.kanji, lv: k.lv || '', ts: Date.now(), count: 1 });
+    state.wrongNote = state.wrongNote.slice(0, 60);
+    save();
+  }
+
+  function learnedStat(kanji) {
+    return state.learned[kanji] || null;
+  }
+
+  /* ---- 뱃지 ---- */
+  const BADGES = [
+    { id: 'first', ico: '🎀', name: '첫 참가' },
+    { id: 'score200', ico: '🎯', name: '200점' },
+    { id: 'score400', ico: '🔥', name: '400점' },
+    { id: 'combo10', ico: '⚡', name: '10콤보' },
+    { id: 'combo20', ico: '💫', name: '20콤보' },
+    { id: 'perfect', ico: '🌸', name: '무결점' },
+    { id: 'allgames', ico: '🏮', name: '노점 마스터' },
+    { id: 'alllv', ico: '👑', name: '급수 정복' },
+    { id: 'coin300', ico: '🪙', name: '부자 여우' },
+    { id: 'dex30', ico: '📚', name: '한자 수집가' },
+    { id: 'lv5', ico: '🌟', name: '여우 Lv.5' },
+    { id: 'review', ico: '🧠', name: '복습의 달인' }
+  ];
+
+  function award(id) {
+    if (state.badges[id]) return false;
+    state.badges[id] = true;
+    save();
+    return true;
+  }
+
+  function autoBadges(ctx) {
+    const gained = [];
+    if (state.plays >= 1 && award('first')) gained.push('first');
+    if (ctx && ctx.score >= 200 && award('score200')) gained.push('score200');
+    if (ctx && ctx.score >= 400 && award('score400')) gained.push('score400');
+    if (ctx && ctx.maxCombo >= 10 && award('combo10')) gained.push('combo10');
+    if (ctx && ctx.maxCombo >= 20 && award('combo20')) gained.push('combo20');
+    if (ctx && ctx.ng === 0 && ctx.ok >= 8 && award('perfect')) gained.push('perfect');
+    const gs = Object.keys(state.best);
+    if (gs.length >= 3 && gs.every((g) => Object.keys(state.best[g]).length >= 1) && award('allgames')) gained.push('allgames');
+    const lvs = new Set();
+    Object.values(state.best).forEach((m) => Object.keys(m).forEach((l) => lvs.add(l)));
+    if (lvs.size >= 3 && award('alllv')) gained.push('alllv');
+    if (state.coins >= 300 && award('coin300')) gained.push('coin300');
+    const learnedCount = Object.keys(state.learned).length;
+    if (learnedCount >= 30 && award('dex30')) gained.push('dex30');
+    if (state.level >= 5 && award('lv5')) gained.push('lv5');
+    if (state.wrongNote.length > 0 && state.totalOk >= 40 && award('review')) gained.push('review');
+    return gained;
+  }
+
+  window.Store = {
+    get state() { return state; },
+    save,
+    addExp,
+    expNeeded,
+    getBest,
+    setBest,
+    markLearned,
+    addWrongNote,
+    learnedStat,
+    BADGES,
+    autoBadges,
+    reset() {
+      state = JSON.parse(JSON.stringify(DEFAULT));
+      save();
+    },
+    setLevelChoice(lv) { state.level_choice = lv; save(); }
+  };
+})();
+
+</script>
+<script>
+/* ============================================================
+ * KANJI FESTIVAL — 미니게임 엔진 (금붕어 / 요요 / 풍선)
+ * ============================================================ */
+(function () {
+  'use strict';
+
+  const rand = (a, b) => a + Math.random() * (b - a);
+  const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
+  function shuffle(a) {
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      const t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  const META = {
+    goldfish: { name: '금붕어 잡기', jp: '金魚すくい', ico: '🐟', hint: '수조에서 같은 한자를 찾아 터치!' },
+    yoyo:     { name: '요요 낚시',   jp: 'ヨーヨー釣り', ico: '🎈', hint: '뜻에 맞는 한자를 낚아 올려!' },
+    balloon:  { name: '한자 풍선 터뜨리기', jp: '漢字風船割り', ico: '🎏', hint: '목표 한자 풍선만 터뜨려!' }
+  };
+
+  const DURATION = 30;
+  const BASE = 10;   // 정답
+  const PENALTY = 5; // 오답
+
+  /* ---------- 유틸 ---------- */
+  function allItems() {
+    const out = [];
+    ['N5', 'N4', 'N3'].forEach((lv) => {
+      (window.KANJI_DATA[lv] || []).forEach((k) => out.push(Object.assign({ lv }, k)));
+    });
+    return out;
+  }
+  function findItem(kanji) {
+    return allItems().find((k) => k.kanji === kanji) || null;
+  }
+  function poolOf(level) {
+    return (window.KANJI_DATA[level] || []).map((k) => Object.assign({ lv: level }, k));
+  }
+
+  /* 혼동 한자 우선 오답 후보 */
+  function distractors(level, target, n) {
+    const all = poolOf(level).filter((k) => k.kanji !== target.kanji);
+    const keys = new Set([target.conf].concat(target.similar || []).filter(Boolean));
+    const pref = [], rest = [];
+    all.forEach((k) => (keys.has(k.kanji) ? pref : rest).push(k));
+    const out = [];
+    const used = new Set([target.kanji]);
+    shuffle(pref).forEach((k) => { if (out.length < n && !used.has(k.kanji)) { used.add(k.kanji); out.push(k); } });
+    shuffle(rest).forEach((k) => { if (out.length < n && !used.has(k.kanji)) { used.add(k.kanji); out.push(k); } });
+    return out;
+  }
+
+  /* 혼동/유사 한자 글자만 뽑기(데이터에 없는 글자 포함), 정답 글자는 항상 제외 */
+  function confChars(target, n) {
+    const chars = [];
+    const seen = new Set([target.kanji]);
+    [target.conf].concat(target.similar || []).forEach((c) => {
+      if (c && c !== target.kanji && !seen.has(c)) { seen.add(c); chars.push(c); }
+    });
+    // 부족하면 같은 급수 다른 한자 글자로 채움
+    const fill = shuffle(poolOf(target.lv || 'N5').filter((k) => !seen.has(k.kanji) && k.kanji !== target.kanji));
+    let i = 0;
+    while (chars.length < n && i < fill.length) { chars.push(fill[i].kanji); i++; }
+    return shuffle(chars).slice(0, n);
+  }
+
+  /* ---------- 게임 상태 ---------- */
+  let G = null;
+  let rafId = 0;
+  let timerId = 0;
+  let lastTs = 0;
+  let bound = null;
+
+  function el(tag, cls, html) {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (html != null) e.innerHTML = html;
+    return e;
+  }
+
+  function fxFloat(text, color, x, y) {
+    const layer = document.getElementById('fxLayer');
+    if (!layer) return;
+    const t = el('div', 'float-txt', text);
+    t.style.color = color || '#FFD176';
+    t.style.left = x + 'px';
+    t.style.top = y + 'px';
+    layer.appendChild(t);
+    setTimeout(() => t.remove(), 900);
+  }
+
+  function fxSparks(x, y, n, colors) {
+    const layer = document.getElementById('fxLayer');
+    if (!layer) return;
+    const cols = colors || ['#FFD176', '#FF8FA3', '#FF6B35', '#9BEBC0', '#A8E4FF', '#FFF3DD'];
+    for (let i = 0; i < (n || 12); i++) {
+      const s = el('div', 'spark');
+      const ang = Math.random() * Math.PI * 2;
+      const dist = rand(26, 88);
+      s.style.left = x + 'px';
+      s.style.top = y + 'px';
+      s.style.background = pick(cols);
+      s.style.setProperty('--dx', Math.cos(ang) * dist + 'px');
+      s.style.setProperty('--dy', Math.sin(ang) * dist + 'px');
+      s.style.setProperty('--rot', rand(-220, 220) + 'deg');
+      if (Math.random() > 0.5) s.style.borderRadius = '50%';
+      layer.appendChild(s);
+      setTimeout(() => s.remove(), 800);
+    }
+  }
+
+  function ripple(x, y, color) {
+    const layer = document.getElementById('fxLayer');
+    if (!layer) return;
+    const r = el('div', 'pond-ripple');
+    r.style.left = (x - 14) + 'px';
+    r.style.top = (y - 14) + 'px';
+    r.style.width = '28px';
+    r.style.height = '28px';
+    if (color) r.style.borderColor = color;
+    layer.appendChild(r);
+    setTimeout(() => r.remove(), 750);
+  }
+
+  /* ---------- HUD ---------- */
+  function syncHud() {
+    if (!G) return;
+    document.getElementById('hudScore').textContent = G.score;
+    document.getElementById('hudCombo').textContent = G.combo;
+    document.getElementById('hudTime').textContent = Math.max(0, Math.ceil(G.timeLeft));
+    const tEl = document.getElementById('hudTime');
+    if (tEl) tEl.style.color = G.timeLeft <= 6 ? '#FF9C9A' : '#FFF3DD';
+  }
+
+  function showCombo(txt) {
+    const c = document.getElementById('comboFlash');
+    if (!c) return;
+    c.textContent = txt;
+    c.classList.remove('on');
+    void c.offsetWidth;
+    c.classList.add('on');
+  }
+
+  function say(msg) {
+    const f = document.getElementById('footMsg');
+    if (f) f.textContent = '여우: ' + msg;
+  }
+
+  /* ---------- 점수 처리 ---------- */
+  function addScore(ok, target, pos) {
+    if (!G) return;
+    if (ok) {
+      G.combo++;
+      G.maxCombo = Math.max(G.maxCombo, G.combo);
+      const bonus = 2 * Math.max(0, G.combo - 1);
+      const gain = BASE + bonus;
+      G.score += gain;
+      G.ok++;
+      const p = pos || { x: 120, y: 160 };
+      fxFloat('+' + gain, '#FFE28A', p.x, p.y);
+      if (G.combo >= 3) {
+        showCombo(G.combo + ' COMBO!');
+        SFX.play('combo', G.combo);
+      } else {
+        SFX.play('correct');
+      }
+      if (G.combo >= 2) say(G.combo + '콤보! 그대로 가자!');
+      if (target) Store.markLearned(target.kanji, true);
+    } else {
+      G.combo = 0;
+      G.score = Math.max(0, G.score - PENALTY);
+      G.ng++;
+      const p = pos || { x: 120, y: 160 };
+      fxFloat('-' + PENALTY, '#FF9C9A', p.x, p.y);
+      SFX.play('wrong');
+      say('앗, 다시 잘 보자!');
+      if (target) {
+        Store.markLearned(target.kanji, false);
+        Store.addWrongNote({ kanji: target.kanji, lv: target.lv });
+        G.wrongSet.add(target.kanji);
+      }
+    }
+    syncHud();
+  }
+
+  /* ---------- 문제 출제 ---------- */
+  function nextQuestion() {
+    const pool = poolOf(G.level);
+    let candidates = pool.filter((k) => k.kanji !== (G.target && G.target.kanji));
+    if (!candidates.length) candidates = pool;
+    G.target = pick(candidates);
+    const label = document.getElementById('questLabel');
+    const main = document.getElementById('questMain');
+    const hint = document.getElementById('questHint');
+    const card = document.getElementById('questCard');
+    card.classList.remove('meaning');
+    if (G.type === 'yoyo') {
+      label.textContent = '이 뜻의 한자는?';
+      main.textContent = G.target.mean;
+      main.classList.add('meaning');
+      hint.textContent = (G.target.lv || '') + ' · 요요를 낚아 올려요';
+    } else if (G.type === 'goldfish') {
+      label.textContent = '목표 한자';
+      main.textContent = G.target.kanji;
+      main.classList.remove('meaning');
+      hint.textContent = G.target.kun && G.target.kun !== '—' ? G.target.kun + ' / ' + G.target.on : G.target.on;
+    } else {
+      label.textContent = '목표 한자';
+      main.textContent = G.target.kanji;
+      main.classList.remove('meaning');
+      hint.textContent = G.target.mean + (G.target.kun && G.target.kun !== '—' ? ' · ' + G.target.kun : '');
+    }
+    return G.target;
+  }
+
+  /* ============================================================
+   * 1) 금붕어 잡기
+   * ============================================================ */
+  function buildGoldfish(pf) {
+    const pond = el('div', 'pond');
+    pf.appendChild(pond);
+    const W = pond.clientWidth, H = pond.clientHeight;
+    const fishes = [];
+    const colors = ['', 'c-w', 'c-y', 'c-k'];
+
+    function makeSet() {
+      fishes.forEach((f) => f.el.remove());
+      fishes.length = 0;
+      const confs = confChars(G.target, 3);
+      const chars = shuffle([G.target.kanji].concat(confs));
+      // 수조는 border-radius:50%/42% 인 '타원'이다.
+      // 사각 영역 모서리에 스폰하면 타원 밖으로 잘려 보이지도, 터치되지도 않는다.
+      // -> 타원 안쪽에서 '가장 먼 곳'을 골라 겹침 없이 고르게 배치한다.
+      function safeSpot(taken) {
+        const size = 50;
+        const cx0 = W / 2, cy0 = H / 2;
+        const rxMax = Math.max(20, cx0 * 0.76 - size / 2);
+        const ryMax = Math.max(20, cy0 * 0.76 - size / 2);
+        let best = null, bestScore = -1;
+        for (let i = 0; i < 160; i++) {
+          const a = Math.random() * Math.PI * 2;
+          const r = Math.sqrt(Math.random());
+          const x = cx0 + Math.cos(a) * r * rxMax - size / 2;
+          const y = cy0 + Math.sin(a) * r * ryMax - size / 2;
+          if (x < 4 || y < 4 || x > W - size - 4 || y > H - size - 4) continue;
+          // 이미 놓인 물고기와 가장 가까운 거리 (멀수록 좋다)
+          let nearest = Infinity;
+          for (const t of taken) nearest = Math.min(nearest, Math.hypot(x - t.x, y - t.y));
+          if (nearest === Infinity) return { x, y };
+          if (nearest > bestScore) { bestScore = nearest; best = { x, y }; }
+          if (nearest >= size * 1.6) return { x, y };   // 충분히 떨어짐
+        }
+        return best || { x: cx0 - size / 2, y: cy0 - size / 2 };
+      }
+
+      const placed = [];
+      chars.forEach((ch) => {
+        const size = 50;
+        const e = el('div', 'gfish ' + pick(colors), ch);
+        const spot = safeSpot(placed);
+        const x = spot.x, y = spot.y;
+        placed.push({ x, y });
+        e.style.transform = `translate3d(${x}px,${y}px,0)`;
+        pond.appendChild(e);
+        const sp = rand(24, 46) + Math.min(28, G.combo * 3);
+        const ang = rand(0, Math.PI * 2);
+        fishes.push({
+          el: e, char: ch, x, y, size,
+          vx: Math.cos(ang) * sp, vy: Math.sin(ang) * sp,
+          alive: true
+        });
+      });
+    }
+
+    G.entities = fishes;
+    G.onTick = (dt) => {
+      const cx0 = W / 2, cy0 = H / 2;
+      const rx = Math.max(20, cx0 * 0.80), ry = Math.max(20, cy0 * 0.80);
+
+      // 1) 이동
+      for (const f of fishes) {
+        if (!f.alive) continue;
+        f.x += f.vx * dt;
+        f.y += f.vy * dt;
+      }
+
+      // 2) 분리: 물고기끼리 겹치면 서로 밀어낸다 (겹치면 터치 대상이 가려짐)
+      for (let i = 0; i < fishes.length; i++) {
+        const a = fishes[i];
+        if (!a.alive) continue;
+        for (let j = i + 1; j < fishes.length; j++) {
+          const b = fishes[j];
+          if (!b.alive) continue;
+          const dx = (b.x + b.size / 2) - (a.x + a.size / 2);
+          const dy = (b.y + b.size / 2) - (a.y + a.size / 2);
+          const dist = Math.hypot(dx, dy);
+          const minD = a.size * 1.10;               // 여유 간격
+          if (dist > 0 && dist < minD) {
+            const push = (minD - dist) / 2;
+            const ux = dx / dist, uy = dy / dist;
+            a.x -= ux * push; a.y -= uy * push;
+            b.x += ux * push; b.y += uy * push;
+            const tv = (a.vx - b.vx) * ux + (a.vy - b.vy) * uy;
+            if (tv > 0) {
+              a.vx -= tv * ux * 0.6; a.vy -= tv * uy * 0.6;
+              b.vx += tv * ux * 0.6; b.vy += tv * uy * 0.6;
+            }
+          }
+        }
+      }
+
+      // 3) 타원 경계 (분리 이후에 적용해 경계 밖으로 밀려나지 않게)
+      for (const f of fishes) {
+        if (!f.alive) continue;
+        const ccx = f.x + f.size / 2, ccy = f.y + f.size / 2;
+        const nx = (ccx - cx0) / rx, ny = (ccy - cy0) / ry;
+        const d = Math.hypot(nx, ny);
+        if (d > 1) {
+          const bx = cx0 + (nx / d) * rx, by = cy0 + (ny / d) * ry;
+          f.x = bx - f.size / 2;
+          f.y = by - f.size / 2;
+          const len = Math.hypot(nx, ny) || 1;
+          const ux = nx / len, uy = ny / len;
+          const dot = f.vx * ux + f.vy * uy;
+          f.vx -= 2 * dot * ux;
+          f.vy -= 2 * dot * uy;
+        }
+        // 속도 하한/상한 유지 (멈추거나 튀지 않게)
+        const spd = Math.hypot(f.vx, f.vy) || 1;
+        const minSp = 22 + Math.min(26, G.combo * 3);
+        if (spd < minSp) { f.vx = (f.vx / spd) * minSp; f.vy = (f.vy / spd) * minSp; }
+        f.el.style.transform = `translate3d(${f.x}px,${f.y}px,0)`;
+      }
+    };
+
+    pond.addEventListener('pointerdown', (ev) => {
+      const t = ev.target.closest('.gfish');
+      const rect = pf.getBoundingClientRect();
+      const px = ev.clientX - rect.left, py = ev.clientY - rect.top;
+      if (!t) { ripple(px, py); SFX.play('tapSoft'); return; }
+      const f = fishes.find((x) => x.el === t);
+      if (!f || !f.alive) return;
+      const fr = t.getBoundingClientRect();
+      const cx = fr.left - rect.left + fr.width / 2;
+      const cy = fr.top - rect.top + fr.height / 2;
+
+      if (f.char === G.target.kanji) {
+        f.alive = false;
+        f.el.classList.add('caught');
+        ripple(cx, cy, 'rgba(255,240,200,.95)');
+        ripple(cx + 10, cy - 8, 'rgba(160,230,255,.85)');
+        SFX.play('fishCatch');
+        addScore(true, G.target, { x: cx, y: cy });
+        fxSparks(cx, cy, 9, ['#FFD176', '#FFF3DD', '#A8E4FF']);
+        setTimeout(() => f.el.remove(), 460);
+        setTimeout(() => { if (G && G.running) { nextQuestion(); makeSet(); } }, 620);
+      } else {
+        f.el.classList.add('wrong');
+        setTimeout(() => f.el.classList.remove('wrong'), 420);
+        SFX.play('splash');
+        ripple(cx, cy);
+        const wrongItem = findItem(f.char);
+        addScore(false, wrongItem || G.target, { x: cx, y: cy });
+      }
+    });
+
+    makeSet();
+    return { cleanup() {} };
+  }
+
+  /* ============================================================
+   * 2) 요요 낚시
+   * ============================================================ */
+  function buildYoyo(pf) {
+    const surf = el('div', 'water-surface');
+    pf.appendChild(surf);
+    const W = pf.clientWidth, H = pf.clientHeight;
+    const kinds = ['k-pink', 'k-blue', 'k-yellow', 'k-green', 'k-purple'];
+    let items = [];
+    let phase = 0;
+
+    function makeSet() {
+      items.forEach((i) => i.el.remove());
+      items = [];
+      const confs = distractors(G.level, G.target, 5);
+      const set = shuffle([G.target].concat(confs)).slice(0, 6);
+      const cols = 3, size = 62, gapX = (W - 24 - cols * size) / Math.max(1, cols - 1);
+      const rows = Math.ceil(set.length / cols);
+      const gapY = (H - 40 - rows * size) / Math.max(1, rows + 1);
+      set.forEach((k, idx) => {
+        const c = idx % cols, r = Math.floor(idx / cols);
+        const e = el('div', 'yoyo ' + kinds[idx % kinds.length], k.kanji);
+        const bx = 12 + c * (size + gapX);
+        const by = 30 + gapY * (r + 0.6) + r * size;
+        e.style.transform = `translate3d(${bx}px,${by}px,0)`;
+        surf.appendChild(e);
+        items.push({ el: e, item: k, char: k.kanji, bx, by, ph: rand(0, 6.28), amp: rand(4, 9), alive: true });
+      });
+    }
+
+    G.entities = items;
+    G.onTick = (dt, time) => {
+      phase = time;
+      for (const it of items) {
+        if (!it.alive) continue;
+        const dy = Math.sin(phase * 1.5 + it.ph) * it.amp;
+        const rot = Math.sin(phase * 1.1 + it.ph) * 4;
+        it.el.style.transform = `translate3d(${it.bx}px,${it.by + dy}px,0) rotate(${rot}deg)`;
+      }
+    };
+
+    surf.addEventListener('pointerdown', (ev) => {
+      const t = ev.target.closest('.yoyo');
+      const rect = pf.getBoundingClientRect();
+      const px = ev.clientX - rect.left, py = ev.clientY - rect.top;
+      if (!t) { SFX.play('tapSoft'); return; }
+      const it = items.find((x) => x.el === t);
+      if (!it || !it.alive) return;
+      const fr = t.getBoundingClientRect();
+      const cx = fr.left - rect.left + fr.width / 2;
+      const cy = fr.top - rect.top + fr.height / 2;
+
+      // 낚싯줄 연출
+      const line = el('div', 'fishing-line');
+      line.style.left = cx + 'px';
+      line.style.top = '0px';
+      line.style.height = Math.max(10, cy - 2) + 'px';
+      const hook = el('div', 'hook');
+      hook.style.left = (cx - 6) + 'px';
+      hook.style.top = (cy - 4) + 'px';
+      pf.appendChild(line); pf.appendChild(hook);
+      SFX.play('reel');
+      setTimeout(() => { line.remove(); hook.remove(); }, 420);
+
+      if (it.char === G.target.kanji) {
+        it.alive = false;
+        it.el.classList.add('lifted');
+        addScore(true, G.target, { x: cx, y: cy });
+        fxSparks(cx, cy, 11, ['#FFD176', '#A8E4FF', '#FFC2D2', '#FFF3DD']);
+        setTimeout(() => it.el.remove(), 520);
+        setTimeout(() => { if (G && G.running) { nextQuestion(); makeSet(); } }, 660);
+      } else {
+        it.el.classList.add('wrong');
+        setTimeout(() => it.el.classList.remove('wrong'), 420);
+        addScore(false, it.item || G.target, { x: cx, y: cy });
+      }
+    });
+
+    makeSet();
+    return { cleanup() {} };
+  }
+
+  /* ============================================================
+   * 3) 한자 풍선 터뜨리기
+   * ============================================================ */
+  function buildBalloon(pf) {
+    const stage = el('div', 'balloon-stage');
+    pf.appendChild(stage);
+    const W = pf.clientWidth, H = pf.clientHeight;
+    const SIZE_W = 62, SIZE_H = 74;
+    let balloons = [];
+    let need = 0, popped = 0, round = 0;
+
+    /* 화면에 떠 있는 글자 목록 (살아있는 풍선 기준) */
+    function liveChars() {
+      return balloons.filter((b) => b.alive).map((b) => b.char);
+    }
+
+    function spawn(char, isTarget, yPos) {
+      // ⚠️ 최종 방어: 같은 글자가 이미 필드에 있으면 새로 만들지 않는다.
+      //    - 정답 글자: need 개까지만
+      //    - 방해 글자: 1개까지만 (정답/오답이 같은 글자로 동시에 뜨는 것을 원천 차단)
+      const live = liveChars();
+      if (isTarget) {
+        if (live.filter((c) => c === char).length >= need) return null;
+      } else if (char === G.target.kanji || live.indexOf(char) !== -1) {
+        return null;
+      }
+      const e = el('div', 'balloon k' + (1 + Math.floor(Math.random() * 5)), char);
+      const x = rand(8, Math.max(14, W - SIZE_W - 8));
+      const y = (typeof yPos === 'number') ? yPos : rand(12, Math.max(30, H - SIZE_H - 30));
+      e.style.transform = `translate3d(${x}px,${y}px,0)`;
+      stage.appendChild(e);
+      const sp = 30 + round * 6 + Math.min(26, G.combo * 3);
+      balloons.push({
+        el: e, char, isTarget, alive: true,
+        x, y, bx: x, sp, sway: rand(8, 16), ph: rand(0, 6.28)
+      });
+      return e;
+    }
+
+    function newRound() {
+      balloons.forEach((b) => b.el.remove());
+      balloons = [];
+      popped = 0;
+      round++;
+      nextQuestion();
+      need = Math.min(3, 2 + Math.floor(round / 3));
+      // 정답 풍선 need개 + 오답 후보
+      const list = [];
+      const targetChar = G.target.kanji;
+      for (let i = 0; i < need; i++) list.push({ ch: targetChar, ok: true });
+      // ⚠️ 방해 풍선에는 정답 글자가 절대 섞이면 안 된다.
+      //    (같은 글자가 정답/오답으로 동시에 뜨면 학습이 깨진다)
+      const confs = confChars(G.target, 4).filter((c) => c && c !== targetChar);
+      const usedCh = new Set([targetChar]);
+      confs.forEach((c) => {
+        if (usedCh.has(c)) return;      // 방해 글자끼리도 중복 금지
+        usedCh.add(c);
+        list.push({ ch: c, ok: false });
+      });
+      // 필드 전체에 골고루 분산 배치 (하단만 몰리지 않도록)
+      const rows = list.length;
+      const stepY = (H - SIZE_H - 30) / Math.max(1, rows - 1);
+      shuffle(list).forEach((o, i) => {
+        const y = 14 + stepY * i + rand(-10, 10);
+        spawn(o.ch, o.ok, Math.max(10, Math.min(H - SIZE_H - 10, y)));
+      });
+      // 중복 차단으로 자리가 빈 경우, 쓰이지 않은 글자로 채워 필드가 허전하지 않게 한다
+      if (liveChars().length < 6) {
+        const spare = shuffle(poolOf(G.level).map((k) => k.kanji))
+          .filter((c) => c !== targetChar && liveChars().indexOf(c) === -1);
+        for (const c of spare) {
+          if (liveChars().length >= 6) break;
+          spawn(c, false);
+        }
+      }
+      say('목표 한자 풍선 ' + need + '개를 찾아라!');
+    }
+
+    G.entities = balloons;
+    G.onTick = (dt, time) => {
+      for (const b of balloons) {
+        if (!b.alive) continue;
+        b.y -= b.sp * dt;
+        const swayX = Math.sin(time * 1.6 + b.ph) * b.sway;
+        if (b.y < -110) {
+          // 화면 위로 사라지면 아래에서 재등장 (게임 지속성)
+          b.y = H + rand(10, 60);
+          b.bx = rand(8, Math.max(14, W - SIZE_W - 8));
+        }
+        b.el.style.transform = `translate3d(${b.x + swayX}px,${b.y}px,0)`;
+      }
+    };
+
+    stage.addEventListener('pointerdown', (ev) => {
+      const t = ev.target.closest('.balloon');
+      const rect = pf.getBoundingClientRect();
+      const px = ev.clientX - rect.left, py = ev.clientY - rect.top;
+      if (!t) { SFX.play('tapSoft'); return; }
+      const b = balloons.find((x) => x.el === t);
+      if (!b || !b.alive) return;
+      const fr = t.getBoundingClientRect();
+      const cx = fr.left - rect.left + fr.width / 2;
+      const cy = fr.top - rect.top + fr.height / 2;
+
+      if (b.isTarget) {
+        b.alive = false;
+        b.el.classList.add('popped');
+        SFX.play('pop');
+        addScore(true, G.target, { x: cx, y: cy });
+        fxSparks(cx, cy, 16, ['#FFD176', '#FF8FA3', '#FF6B35', '#9BEBC0', '#A8E4FF', '#FFF3DD']);
+        setTimeout(() => b.el.remove(), 300);
+        popped++;
+        if (popped >= need) {
+          say('좋아! 다음 풍선이다!');
+          setTimeout(() => { if (G && G.running) newRound(); }, 420);
+        }
+      } else {
+        b.el.classList.add('wrong');
+        setTimeout(() => b.el.remove(), 380);
+        b.alive = false;
+        SFX.play('wrong');
+        const wrongItem = findItem(b.char);
+        addScore(false, wrongItem || G.target, { x: cx, y: cy });
+        // 오답 풍선 자리에 새 방해 풍선 보충 (중복 글자는 spawn 내부에서 걸러진다)
+        const extra = confChars(G.target, 1)[0];
+        setTimeout(() => { if (G && G.running && extra) spawn(extra, false); }, 380);
+      }
+    });
+
+    newRound();
+    return { cleanup() {} };
+  }
+
+  const BUILDERS = { goldfish: buildGoldfish, yoyo: buildYoyo, balloon: buildBalloon };
+
+  /* ============================================================
+   * 게임 시작 / 종료
+   * ============================================================ */
+  function loop(ts) {
+    if (!G || !G.running) return;
+    if (!lastTs) lastTs = ts;
+    const dt = Math.min(0.05, (ts - lastTs) / 1000);
+    lastTs = ts;
+    G.clock += dt;
+    if (G.onTick) G.onTick(dt, G.clock);
+    rafId = requestAnimationFrame(loop);
+  }
+
+  function start(type, level, onEnd) {
+    stop(true);
+    const pf = document.getElementById('playfield');
+    if (!pf) return;
+    pf.innerHTML = '';
+    document.getElementById('fxLayer').innerHTML = '';
+    document.getElementById('questCard').classList.remove('meaning');
+
+    G = {
+      type, level, onEnd,
+      score: 0, combo: 0, maxCombo: 0, ok: 0, ng: 0,
+      timeLeft: DURATION, clock: 0, running: true,
+      target: null, wrongSet: new Set(), entities: [], onTick: null
+    };
+    lastTs = 0;
+
+    const card = document.getElementById('questCard');
+    card.style.display = '';
+    nextQuestion();
+
+    bound = BUILDERS[type](pf) || { cleanup() {} };
+
+    // 시작 문구
+    say(META[type].hint);
+    SFX.play('gameStart');
+    syncHud();
+
+    rafId = requestAnimationFrame(loop);
+
+    let lastTick = Math.ceil(DURATION);
+    timerId = setInterval(() => {
+      if (!G || !G.running) return;
+      G.timeLeft -= 0.1;
+      const c = Math.ceil(G.timeLeft);
+      if (c !== lastTick) {
+        lastTick = c;
+        if (c <= 5 && c > 0) SFX.play(c <= 3 ? 'tickUrgent' : 'tick');
+      }
+      syncHud();
+      if (G.timeLeft <= 0) finish();
+    }, 100);
+  }
+
+  function finish() {
+    if (!G || !G.running) return;
+    G.running = false;
+    clearInterval(timerId);
+    cancelAnimationFrame(rafId);
+    if (bound && bound.cleanup) { try { bound.cleanup(); } catch (e) {} }
+    const result = {
+      game: G.type,
+      gameName: META[G.type].name,
+      gameJp: META[G.type].jp,
+      level: G.level,
+      score: G.score,
+      ok: G.ok,
+      ng: G.ng,
+      maxCombo: G.maxCombo,
+      wrong: Array.from(G.wrongSet).map((k) => findItem(k)).filter(Boolean),
+      target: G.target
+    };
+    SFX.play('gameEnd');
+    const cb = G.onEnd;
+    G = null;
+    if (cb) cb(result);
+  }
+
+  function stop(silent) {
+    if (G) { G.running = false; }
+    clearInterval(timerId);
+    cancelAnimationFrame(rafId);
+    if (bound && bound.cleanup) { try { bound.cleanup(); } catch (e) {} }
+    bound = null;
+    if (!silent) {
+      const pf = document.getElementById('playfield');
+      if (pf) pf.innerHTML = '';
+    }
+    G = null;
+  }
+
+  window.Game = { start, stop, meta: META, DURATION };
+})();
+
+</script>
+<script>
+/* ============================================================
+ * KANJI FESTIVAL — 앱 컨트롤러
+ * ============================================================ */
+(function () {
+  'use strict';
+
+  const $ = (s, r) => (r || document).querySelector(s);
+  const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
+
+  let curLevel = 'N5';
+  let dexLevel = 'N5';
+  let activeScreen = 'home';
+  let lastResult = null;
+
+  /* ================= 배경: 등불 ================= */
+  function buildLanterns() {
+    const wrap = $('#bgLanterns');
+    if (!wrap) return;
+    wrap.innerHTML = '';
+    const string = document.createElement('div');
+    string.className = 'lantern-string';
+    wrap.appendChild(string);
+    const n = 9;
+    for (let i = 0; i < n; i++) {
+      const l = document.createElement('div');
+      l.className = 'lantern';
+      l.style.left = (4 + i * (92 / (n - 1))) + '%';
+      l.style.animationDelay = (-i * 0.34) + 's';
+      l.style.transform = `scale(${0.8 + Math.random() * 0.4})`;
+      l.innerHTML = '<i></i>';
+      wrap.appendChild(l);
+    }
+  }
+
+  /* ================= 배경: 불꽃놀이 ================= */
+  function initFireworks() {
+    const cv = $('#fireworks');
+    if (!cv) return;
+    const ctx = cv.getContext('2d');
+    let W = 0, H = 0, dpr = Math.min(2, window.devicePixelRatio || 1);
+    const parts = [];
+    let nextAt = 800;
+
+    function resize() {
+      W = cv.clientWidth; H = cv.clientHeight;
+      cv.width = W * dpr; cv.height = H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    const ro = new ResizeObserver(resize);
+    ro.observe(cv);
+    resize();
+
+    const PALETTES = [
+      ['#FFD176', '#FF9F5E', '#FF6B35'],
+      ['#FF8FA3', '#FFC2D2', '#FFE6C0'],
+      ['#A8E4FF', '#6BC5D2', '#DFF6FF'],
+      ['#9BEBC0', '#7FC98A', '#E9FFD9'],
+      ['#CFC2FF', '#8A73E8', '#F1E8FF']
+    ];
+
+    function burst(x, y) {
+      const pal = PALETTES[Math.floor(Math.random() * PALETTES.length)];
+      const n = 34 + Math.floor(Math.random() * 18);
+      const power = 40 + Math.random() * 34;
+      for (let i = 0; i < n; i++) {
+        const a = (Math.PI * 2 * i) / n + Math.random() * 0.2;
+        const sp = power * (0.55 + Math.random() * 0.65);
+        parts.push({
+          x, y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp,
+          life: 1, decay: 0.008 + Math.random() * 0.012,
+          color: pal[Math.floor(Math.random() * pal.length)],
+          size: 1.1 + Math.random() * 1.7
+        });
+      }
+    }
+
+    let last = performance.now();
+    function frame(t) {
+      const dt = Math.min(48, t - last); last = t;
+      ctx.globalCompositeOperation = 'source-over';
+      ctx.clearRect(0, 0, W, H);
+      ctx.globalCompositeOperation = 'lighter';
+
+      if (t > nextAt) {
+        burst(30 + Math.random() * (W - 60), 50 + Math.random() * (H * 0.35));
+        nextAt = t + 2200 + Math.random() * 3600;
+      }
+
+      for (let i = parts.length - 1; i >= 0; i--) {
+        const p = parts[i];
+        p.x += p.vx * (dt / 16);
+        p.y += p.vy * (dt / 16);
+        p.vy += 0.055 * (dt / 16);
+        p.vx *= 0.985; p.vy *= 0.985;
+        p.life -= p.decay * (dt / 16);
+        if (p.life <= 0) { parts.splice(i, 1); continue; }
+        ctx.globalAlpha = Math.max(0, p.life);
+        ctx.fillStyle = p.color;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+
+  /* ================= 토스트 ================= */
+  let toastT = 0;
+  function toast(msg) {
+    const t = $('#toast');
+    if (!t) return;
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(toastT);
+    toastT = setTimeout(() => t.classList.remove('on'), 1800);
+  }
+
+  /* ================= 헤더 ================= */
+  function renderHeader() {
+    const s = Store.state;
+    $('#lvBadge').textContent = 'Lv.' + s.level;
+    const need = Store.expNeeded(s.level);
+    $('#expFill').style.width = Math.min(100, (s.exp / need) * 100) + '%';
+    $('#coinVal').textContent = s.coins;
+    $('#soundIco').textContent = s.sound ? '🔊' : '🔇';
+  }
+
+  /* ================= 화면 전환 ================= */
+  function show(name) {
+    activeScreen = name;
+    $$('.screen').forEach((s) => s.classList.remove('is-active'));
+    const target = $('#screen-' + name);
+    if (target) {
+      target.classList.add('is-active');
+      target.scrollTop = 0;
+    }
+    const inGame = name === 'game';
+    $('#nav').classList.toggle('hidden', inGame);
+    $('#hdr').style.display = inGame ? 'none' : '';
+    document.getElementById('app').classList.toggle('in-game', inGame);
+    const t = $('#screen-' + name);
+    if (t && name === 'home') t.classList.add('is-active');
+  }
+
+  /* ================= 여우 마스코트 ================= */
+  function setMascots() {
+    const home = $('#mascot');
+    if (home) home.innerHTML = foxSVG('idle');
+    const foot = $('#footMascot');
+    if (foot) foot.innerHTML = foxSVG('cheer', { arms: true });
+  }
+
+  const FOX_LINES = [
+    '안녕! 나는 축제를 여행하는 여우야 🦊<br />오늘은 어떤 한자를 잡아 볼까?',
+    '노점 세 개가 열렸어! 하나씩 도전해 보자!',
+    '급수를 바꾸면 더 어려운 한자도 만날 수 있어!',
+    '혼동하기 쉬운 한자가 오답으로 나온다구. 잘 보고 골라!',
+    '한자 도감에서 구별 포인트를 미리 읽어 두면 유리해!'
+  ];
+  let foxLine = 0;
+  function rotateFoxLine() {
+    const b = $('#bubble');
+    if (!b) return;
+    foxLine = (foxLine + 1) % FOX_LINES.length;
+    b.style.animation = 'none';
+    void b.offsetWidth;
+    b.style.animation = '';
+    b.innerHTML = FOX_LINES[foxLine];
+  }
+
+  /* ================= 급수 선택 ================= */
+  // index.html 의 급수 버튼 라벨을 실제 데이터(LEVEL_META)와 항상 일치시킨다.
+  function syncLevelLabels() {
+    const meta = window.LEVEL_META || {};
+    $$('#levelPicker .lv-btn').forEach((b) => {
+      const m = meta[b.dataset.level];
+      if (!m) return;
+      const top = b.querySelector('.lv-btn-top');
+      const sub = b.querySelector('.lv-btn-sub');
+      if (top) top.textContent = b.dataset.level;
+      if (sub) sub.textContent = m.sub;
+      b.setAttribute('aria-label', `${m.label} ${m.sub}`);
+    });
+  }
+
+  function setLevel(lv, silent) {
+    curLevel = lv;
+    Store.setLevelChoice(lv);
+    $$('#levelPicker .lv-btn').forEach((b) => {
+      const on = b.dataset.level === lv;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    positionIndicator();
+    renderBests();
+    renderDaily();
+    if (!silent) {
+      SFX.play('tapSoft');
+      const b = $('#bubble');
+      const meta = window.LEVEL_META[lv];
+      if (b) b.innerHTML = `<b>${meta.label}</b> 선택! ${meta.sub} 한자로 노점에 입장할 수 있어 🎐`;
+    }
+  }
+
+  function positionIndicator() {
+    const on = $('#levelPicker .lv-btn.is-on');
+    const ind = $('#lvIndicator');
+    if (!on || !ind) return;
+    ind.style.left = on.offsetLeft + 'px';
+    ind.style.width = on.offsetWidth + 'px';
+  }
+
+  function renderBests() {
+    $$('[data-best]').forEach((e) => {
+      const g = e.dataset.best;
+      const v = Store.getBest(g, curLevel);
+      e.textContent = '최고 ' + v;
+    });
+  }
+
+  /* ---- 오늘의 한자 (날짜 기반 고정) ---- */
+  function dailyKanji() {
+    const pool = window.KANJI_DATA[curLevel] || [];
+    if (!pool.length) return null;
+    const d = new Date();
+    const seed = d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
+    const k = pool[seed % pool.length];
+    return Object.assign({ lv: curLevel }, k);
+  }
+
+  function renderDaily() {
+    const k = dailyKanji();
+    if (!k) return;
+    const ku = k.kun && k.kun !== '—' ? k.kun : '—';
+    $('#dailyKanji').textContent = k.kanji;
+    $('#dailyRead').textContent = ku + ' / ' + (k.on || '—');
+    $('#dailyMean').textContent = k.mean;
+    $('#dailyEx').textContent = k.ex;
+    $('#dailyCard').dataset.kanji = k.kanji;
+  }
+
+  /* ================= 게임 시작 ================= */
+  function startGame(type) {
+    SFX.resume();
+    SFX.play('whoosh');
+    show('game');
+    Game.start(type, curLevel, onGameEnd);
+    const meta = Game.meta[type];
+    toast(meta.jp + ' 시작!');
+  }
+
+  function onGameEnd(res) {
+    lastResult = res;
+    const s = Store.state;
+    const prevBest = Store.getBest(res.game, res.level);
+    const isNewBest = Store.setBest(res.game, res.level, res.score);
+
+    const coins = Math.max(2, Math.round(res.score / 12) + res.ok);
+    const exp = Math.round(res.score / 2.2) + res.ok * 2;
+    s.coins += coins;
+    s.plays += 1;
+    s.history.unshift({ game: res.game, lv: res.level, score: res.score, ts: Date.now() });
+    s.history = s.history.slice(0, 40);
+    const ups = Store.addExp(exp);
+    Store.save();
+    const badges = Store.autoBadges({ score: res.score, maxCombo: res.maxCombo, ok: res.ok, ng: res.ng });
+
+    renderResult(res, coins, exp, isNewBest, prevBest);
+    renderHeader();
+    show('result');
+    SFX.play('coin');
+    if (ups > 0) {
+      setTimeout(() => { SFX.play('levelUp'); toast('레벨 업! Lv.' + s.level); }, 600);
+    }
+    if (badges.length) {
+      const b = Store.BADGES.find((x) => x.id === badges[0]);
+      if (b) setTimeout(() => toast('새 뱃지: ' + b.ico + ' ' + b.name), ups > 0 ? 1600 : 900);
+    }
+  }
+
+  function renderResult(res, coins, exp, isNewBest, prevBest) {
+    const r = $('#screen-result');
+    const good = res.ok >= res.ng;
+    $('#resultMascot').innerHTML = foxSVG(good ? (res.ng === 0 ? 'cheer' : 'happy') : 'sad');
+    $('#resultTitle').textContent = isNewBest ? '최고 기록 갱신!' : (good ? '잘했어요!' : '다음엔 더 잘할 수 있어!');
+    $('#resultSub').textContent = res.gameName + ' · ' + res.gameJp + ' · JLPT ' + res.level;
+    $('#resScore').textContent = res.score;
+
+    const bestLine = $('#resBest');
+    bestLine.classList.toggle('new', isNewBest);
+    bestLine.textContent = isNewBest
+      ? '🎉 신기록! 이전 최고 ' + prevBest + '점'
+      : '최고 점수 ' + Math.max(prevBest, res.score) + '점';
+
+    $('#resOk').textContent = res.ok;
+    $('#resNg').textContent = res.ng;
+    $('#resCombo').textContent = res.maxCombo;
+    $('#resCoin').textContent = '+' + coins;
+    $('#resExp').textContent = '+' + exp;
+
+    // 오답 복습 카드
+    const wrap = $('#reviewList');
+    wrap.innerHTML = '';
+    if (!res.wrong.length) {
+      wrap.innerHTML = '<div class="review-empty">🎊 이번 판은 오답이 없었어요! 완벽해요</div>';
+      return;
+    }
+    const d = document.createDocumentFragment();
+    res.wrong.forEach((k) => {
+      const item = document.createElement('div');
+      item.className = 'rv-item';
+      const ku = k.kun && k.kun !== '—' ? k.kun : '';
+      const on = k.on ? k.on : '';
+      item.innerHTML = `
+        <button class="rv-head">
+          <span class="rv-kanji">${k.kanji}</span>
+          <span class="rv-mean">${k.mean}</span>
+          <span class="rv-toggle">▾</span>
+        </button>
+        <div class="rv-detail"><div class="rv-detail-in">
+          <div class="rv-row"><span class="k">읽기</span><span class="v">${ku ? '훈독 ' + ku : '훈독 —'}${on ? ' / 음독 ' + on : ''}</span></div>
+          <div class="rv-row"><span class="k">예문</span><span class="v">${k.ex}<br /><span style="color:#9C8A78;font-weight:700">${k.exKo}</span></span></div>
+          <div class="rv-row conf"><span class="k">혼동</span><span class="v">${k.conf} (${k.confMean})</span></div>
+          <div class="rv-row tip"><span class="k">구별점</span><span class="v">${k.tip}</span></div>
+        </div></div>`;
+      item.querySelector('.rv-head').addEventListener('click', () => {
+        item.classList.toggle('open');
+        SFX.play('tapSoft');
+      });
+      d.appendChild(item);
+    });
+    wrap.appendChild(d);
+  }
+
+  /* ================= 도감 ================= */
+  function renderDex(lv) {
+    dexLevel = lv;
+    $$('#dexTabs .dex-tab').forEach((b) => b.classList.toggle('is-on', b.dataset.level === lv));
+    const data = window.KANJI_DATA[lv] || [];
+    const grid = $('#dexGrid');
+    grid.innerHTML = '';
+    let learned = 0;
+    const frag = document.createDocumentFragment();
+    data.forEach((k) => {
+      const st = Store.learnedStat(k.kanji);
+      const ns = Store.state.learned[k.kanji];
+      if (ns && (ns.ok || ns.ng)) learned++;
+      const card = document.createElement('button');
+      card.className = 'dex-card';
+      let flag = '';
+      if (st) {
+        const isNg = (st.ng || 0) > 0 && (st.ok || 0) === 0;
+        flag = `<span class="dc-flag ${isNg ? 'ng' : ''}">${isNg ? '복습' : '학습'}</span>`;
+      }
+      const ku = k.kun && k.kun !== '—' ? k.kun : '';
+      card.innerHTML = `
+        ${flag}
+        <div class="dc-top">
+          <span class="dc-kanji">${k.kanji}</span>
+          <span class="dc-meta">
+            <span class="dc-read">${ku || '—'} ${k.on ? '/ ' + k.on : ''}</span>
+            <span class="dc-mean">${k.mean}</span>
+          </span>
+        </div>
+        <span class="dc-star">${st ? '✦'.repeat(Math.min(3, (st.ok || 0))) : ''}</span>`;
+      card.addEventListener('click', () => { SFX.play('tapSoft'); openKanjiModal(k); });
+      frag.appendChild(card);
+    });
+    grid.appendChild(frag);
+    $('#dexMeta').textContent = `학습 ${learned} / ${data.length}`;
+  }
+
+  function openKanjiModal(k) {
+    const ku = k.kun && k.kun !== '—' ? k.kun : '—';
+    body(`
+      <h2>한자 상세 카드</h2>
+      <p class="m-sub">${k.lv ? 'JLPT ' + k.lv : ''} · ${k.mean}</p>
+      <div class="detail-hero">
+        <div class="detail-kanji">${k.kanji}</div>
+        <div class="detail-hero-meta">
+          <span class="dh-mean">${k.mean}</span>
+          <span class="dh-read">훈독 ${ku}<br />음독 ${k.on || '—'}</span>
+        </div>
+      </div>
+      <div class="d-ex">
+        <div class="ex-ja">${k.ex}</div>
+        <div class="ex-ko">${k.exKo}</div>
+      </div>
+      <div class="d-row"><span class="k">혼동 한자</span><span class="v">${k.conf} (${k.confMean})${k.similar && k.similar.length ? ' · 유사 ' + k.similar.join(', ') : ''}</span></div>
+      <div class="d-tip"><b>구별 포인트</b><br />${k.tip}</div>
+      <div class="d-conf">⚠️ ${k.conf} 와(과) 헷갈리지 않게!</div>
+      <div class="result-actions" style="margin-top:12px">
+        <button class="btn btn-primary" id="mSpeak">읽기 연습</button>
+        <button class="btn btn-ghost" id="mClose">닫기</button>
+      </div>
+    `);
+    const sp = $('#mSpeak');
+    if (sp) sp.addEventListener('click', () => {
+      SFX.play('correct');
+      toast(ku !== '—' ? ku + ' / ' + k.on : k.on);
+    });
+    const cl = $('#mClose');
+    if (cl) cl.addEventListener('click', closeModal);
+  }
+
+  /* ================= 기록 ================= */
+  function renderRecords() {
+    const s = Store.state;
+    $('#recPlays').textContent = s.plays;
+    $('#recOkTotal').textContent = s.totalOk;
+    $('#recCoins').textContent = s.coins;
+    $('#recBadges').textContent = Object.keys(s.badges).length;
+
+    const table = $('#bestTable');
+    table.innerHTML = '';
+    const gameKeys = ['goldfish', 'yoyo', 'balloon'];
+    ['N5', 'N4', 'N3'].forEach((lv) => {
+      gameKeys.forEach((g) => {
+        const row = document.createElement('div');
+        row.className = 'bt-row';
+        const sc = Store.getBest(g, lv);
+        row.innerHTML = `
+          <span class="bt-lv">${lv}</span>
+          <span class="bt-game">${Game.meta[g].ico} ${Game.meta[g].name}</span>
+          <span class="bt-score">${sc}<small>점</small></span>`;
+        table.appendChild(row);
+      });
+    });
+
+    const bg = $('#badgeGrid');
+    bg.innerHTML = '';
+    Store.BADGES.forEach((b) => {
+      const d = document.createElement('div');
+      const got = !!s.badges[b.id];
+      d.className = 'badge' + (got ? ' got' : '');
+      d.innerHTML = `<span class="badge-ico">${b.ico}</span><span class="badge-name">${b.name}</span>`;
+      d.title = b.name;
+      bg.appendChild(d);
+    });
+
+    const wl = $('#wrongList');
+    wl.innerHTML = '';
+    if (!s.wrongNote.length) {
+      wl.innerHTML = '<div class="review-empty" style="background:rgba(255,255,255,.08);color:#BCAFD0">아직 오답 기록이 없어요. 노점에 도전해 보세요!</div>';
+    } else {
+      s.wrongNote.slice(0, 20).forEach((w) => {
+        const k = findKanji(w.kanji);
+        if (!k) return;
+        const item = document.createElement('button');
+        item.className = 'bt-row';
+        item.style.width = '100%';
+        item.innerHTML = `
+          <span class="bt-lv" style="background:#C0453F">${w.lv || k.lv || ''}</span>
+          <span class="bt-game" style="font-size:15px">${k.kanji} <span style="font-size:9.5px;color:#8B7A6A">${k.mean}</span></span>
+          <span class="bt-score" style="font-size:10px;color:#B0512A">${w.count}회</span>`;
+        item.addEventListener('click', () => openKanjiModal(k));
+        wl.appendChild(item);
+      });
+    }
+  }
+
+  function findKanji(kanji) {
+    for (const lv of ['N5', 'N4', 'N3']) {
+      const f = (window.KANJI_DATA[lv] || []).find((k) => k.kanji === kanji);
+      if (f) return Object.assign({ lv }, f);
+    }
+    return null;
+  }
+
+  /* ================= 모달 ================= */
+  function body(html) {
+    $('#modalBody').innerHTML = html;
+    $('#modalBack').hidden = false;
+  }
+  function closeModal() {
+    $('#modalBack').hidden = true;
+    $('#modalBody').innerHTML = '';
+  }
+
+  function openHowto() {
+    body(`
+      <h2>게임 방법 <small style="font-size:10px;color:#A08A74">あそびかた</small></h2>
+      <p class="m-sub">축제 노점 3곳에서 한자를 익혀 보세요</p>
+      <div class="howto-item">
+        <div class="ht-ico">🐟</div>
+        <div class="ht-txt">
+          <h4>금붕어 잡기 · 金魚すくい</h4>
+          <p>위쪽에 표시된 <b>목표 한자</b>와 똑같은 금붕어를 터치! 入·人처럼 닮은 한자가 함께 헤엄쳐요.</p>
+        </div>
+      </div>
+      <div class="howto-item">
+        <div class="ht-ico">🎈</div>
+        <div class="ht-txt">
+          <h4>요요 낚시 · ヨーヨー釣り</h4>
+          <p>제시된 <b>한자의 뜻</b>에 해당하는 요요를 골라 낚아 올려요. 待/持/特처럼 뜻이 다른 한자를 구별!</p>
+        </div>
+      </div>
+      <div class="howto-item">
+        <div class="ht-ico">🎏</div>
+        <div class="ht-txt">
+          <h4>한자 풍선 터뜨리기 · 漢字風船割り</h4>
+          <p><b>목표 한자 풍선</b>만 빠르게 모두 터뜨려요. 議/儀/義 같은 혼동 한자는 건드리면 감점!</p>
+        </div>
+      </div>
+      <div class="howto-note">
+        ⏱ 제한 시간 <b>30초</b> · 정답 <b>+10점</b> · 오답 <b>-5점</b><br />
+        🔥 연속 정답 콤보 보너스 <b>+2점 × 콤보</b><br />
+        🪙 점수에 따라 축제 코인과 경험치를 획득해요<br />
+        📝 틀린 한자는 결과 화면의 <b>오답 복습 카드</b>에서 다시 확인!
+      </div>
+    `);
+  }
+
+  /* ================= 이벤트 바인딩 ================= */
+  function bind() {
+    // 사운드 토글
+    $('#btnSound').addEventListener('click', () => {
+      SFX.resume();
+      const muted = SFX.toggle();
+      Store.state.sound = !muted;
+      Store.save();
+      renderHeader();
+      if (!muted) SFX.play('tap');
+      toast(muted ? '사운드 꺼짐' : '사운드 켜짐');
+    });
+
+    // 홈 버튼
+    $('#btnHome').addEventListener('click', () => {
+      SFX.play('tap');
+      if (activeScreen === 'game') {
+        Game.stop();
+      }
+      safeToHome();
+    });
+
+    // 급수 선택
+    $$('#levelPicker .lv-btn').forEach((b) => {
+      b.addEventListener('click', () => setLevel(b.dataset.level));
+    });
+
+    // 노점 입장
+    $$('.stall-card').forEach((c) => {
+      c.addEventListener('click', () => startGame(c.dataset.game));
+    });
+
+    // 오늘의 한자 → 상세 카드
+    $('#dailyCard').addEventListener('click', () => {
+      SFX.play('tapSoft');
+      const k = dailyKanji();
+      if (k) openKanjiModal(k);
+    });
+
+    // 마스코트 말풍선
+    $('#mascot').addEventListener('click', () => {
+      SFX.play('tapSoft');
+      rotateFoxLine();
+    });
+
+    // 하단 내비
+    $$('.nav-btn').forEach((b) => {
+      b.addEventListener('click', () => {
+        SFX.play('tap');
+        const k = b.dataset.nav;
+        if (k === 'howto') {
+          if (activeScreen === 'game') Game.stop();
+          openHowto();
+          return;
+        }
+        if (k === 'dex') {
+          if (activeScreen === 'game') Game.stop();
+          show('dex');
+          renderDex(dexLevel);
+          return;
+        }
+        if (k === 'records') {
+          if (activeScreen === 'game') Game.stop();
+          show('records');
+          renderRecords();
+        }
+      });
+    });
+
+    // 도감 탭
+    $$('#dexTabs .dex-tab').forEach((b) => {
+      b.addEventListener('click', () => { SFX.play('tapSoft'); renderDex(b.dataset.level); });
+    });
+
+    // 결과 버튼
+    $('#btnRetry').addEventListener('click', () => {
+      SFX.play('tap');
+      if (lastResult) startGame(lastResult.game);
+    });
+    $('#btnToHome').addEventListener('click', () => {
+      SFX.play('tap');
+      safeToHome();
+    });
+
+    // 게임 중 그만두기
+    $('#btnQuit').addEventListener('click', () => {
+      SFX.play('tap');
+      Game.stop();
+      safeToHome();
+      toast('노점에서 나왔어요');
+    });
+
+    // 모달 닫기
+    $('#modalClose').addEventListener('click', () => { SFX.play('tapSoft'); closeModal(); });
+    $('#modalBack').addEventListener('click', (e) => {
+      if (e.target === $('#modalBack')) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    // 기록 초기화
+    $('#btnResetAll').addEventListener('click', () => {
+      body(`
+        <h2>기록을 초기화할까요?</h2>
+        <p class="m-sub">레벨, 코인, 최고 점수, 오답 노트가 모두 사라져요</p>
+        <div class="result-actions" style="margin-top:14px">
+          <button class="btn btn-primary" id="mResetYes">초기화</button>
+          <button class="btn btn-ghost" id="mResetNo">취소</button>
+        </div>
+      `);
+      $('#mResetYes').addEventListener('click', () => {
+        Store.reset();
+        SFX.play('wrong');
+        closeModal();
+        renderHeader();
+        setLevel('N5', true);
+        renderRecords();
+        toast('기록을 초기화했어요');
+      });
+      $('#mResetNo').addEventListener('click', closeModal);
+    });
+
+    // 첫 터치에서 오디오 활성화
+    const unlock = () => { SFX.resume(); document.removeEventListener('pointerdown', unlock); };
+    document.addEventListener('pointerdown', unlock, { passive: true });
+
+    window.addEventListener('resize', () => {
+      positionIndicator();
+    });
+  }
+
+  function safeToHome() {
+    show('home');
+    setLevel(Store.state.level_choice || 'N5', true);
+    renderHeader();
+    const b = $('#bubble');
+    if (b) b.innerHTML = FOX_LINES[0];
+    foxLine = 0;
+  }
+
+  /* ================= 초기화 ================= */
+  function boot() {
+    syncLevelLabels();
+    buildLanterns();
+    initFireworks();
+    setMascots();
+    bind();
+    setLevel(Store.state.level_choice || 'N5', true);
+    renderHeader();
+    renderBests();
+    const s = Store.state;
+    SFX.setMuted(!s.sound);
+    show('home');
+    // 말풍선 순환
+    setInterval(() => {
+      if (activeScreen === 'home') rotateFoxLine();
+    }, 7000);
+    setTimeout(positionIndicator, 60);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', boot);
+  } else {
+    boot();
+  }
+})();
+
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"08b344934bdd416db94053d34eb889d8","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
